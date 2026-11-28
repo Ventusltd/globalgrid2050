@@ -1,12 +1,12 @@
 {
  "schema": "globalgrid2050.news.pipeline-headlines.v1",
- "generated_at": "2026-11-28T13:32:06Z",
+ "generated_at": "2026-11-28T22:35:56Z",
  "status": "partial",
  "counts": {
   "items": 128,
   "with_possible_match": 3,
-  "feeds_ok": 67,
-  "feeds_failed": 2,
+  "feeds_ok": 65,
+  "feeds_failed": 4,
   "by_category": {
    "planning_decision": 8,
    "consent": 3,
@@ -31,17 +31,17 @@
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 27,
+   "entries": 33,
    "kept": 0,
-   "newest": "2026-11-28T13:02:39Z"
+   "newest": "2026-11-29T09:00:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 27,
+   "entries": 30,
    "kept": 0,
-   "newest": "2026-11-28T12:09:09Z"
+   "newest": "2026-11-28T22:23:48Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -49,7 +49,7 @@
    "status": "ok",
    "entries": 53,
    "kept": 1,
-   "newest": "2026-11-28T12:09:09Z"
+   "newest": "2026-11-28T15:05:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -57,15 +57,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "newest": "2026-11-28T13:02:10Z"
+   "newest": "2026-11-28T16:01:09Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "source": "BBC News",
    "status": "ok",
    "entries": 42,
-   "kept": 2,
-   "newest": "2026-11-28T07:57:30Z"
+   "kept": 1,
+   "newest": "2026-11-28T21:24:22Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -73,39 +73,39 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "newest": "2026-11-27T20:42:44Z"
+   "newest": "2026-11-28T16:18:15Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 22,
+   "entries": 25,
    "kept": 0,
-   "newest": "2026-11-28T12:50:26Z"
+   "newest": "2026-11-28T22:23:48Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 38,
+   "entries": 31,
    "kept": 0,
-   "newest": "2026-11-28T14:00:00Z"
+   "newest": "2026-11-28T22:28:25Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 27,
+   "entries": 29,
    "kept": 0,
-   "newest": "2026-11-28T12:30:41Z"
+   "newest": "2026-11-28T22:33:50Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 29,
+   "entries": 30,
    "kept": 0,
-   "newest": "2026-11-28T13:02:10Z"
+   "newest": "2026-11-28T21:27:16Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
@@ -119,9 +119,9 @@
    "url": "https://feeds.bbci.co.uk/news/england/lincolnshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 18,
+   "entries": 17,
    "kept": 0,
-   "newest": "2026-11-28T10:12:17Z"
+   "newest": "2026-11-28T13:43:29Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
@@ -135,9 +135,9 @@
    "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 22,
+   "entries": 24,
    "kept": 0,
-   "newest": "2026-11-28T13:24:16Z"
+   "newest": "2026-11-28T21:31:21Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
@@ -151,9 +151,9 @@
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 37,
+   "entries": 38,
    "kept": 0,
-   "newest": "2026-11-28T10:38:23Z"
+   "newest": "2026-11-28T16:23:52Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
@@ -161,7 +161,7 @@
    "status": "ok",
    "entries": 25,
    "kept": 0,
-   "newest": "2026-11-28T09:19:26Z"
+   "newest": "2026-11-28T17:02:52Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
@@ -177,29 +177,29 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-11-28T09:31:17Z"
+   "newest": "2026-11-28T19:27:38Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 23,
+   "entries": 20,
    "kept": 0,
-   "newest": "2026-11-28T13:23:55Z"
+   "newest": "2026-11-28T18:31:02Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 19,
+   "entries": 18,
    "kept": 0,
-   "newest": "2026-11-28T12:17:08Z"
+   "newest": "2026-11-28T18:12:53Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/somerset/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 36,
+   "entries": 34,
    "kept": 0,
    "newest": "2026-11-28T13:28:36Z"
   },
@@ -209,7 +209,7 @@
    "status": "ok",
    "entries": 40,
    "kept": 0,
-   "newest": "2026-11-28T07:44:51Z"
+   "newest": "2026-11-28T18:37:44Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml",
@@ -217,13 +217,13 @@
    "status": "ok",
    "entries": 34,
    "kept": 0,
-   "newest": "2026-11-28T07:57:30Z"
+   "newest": "2026-11-28T14:25:51Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/york_and_north_yorkshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 19,
+   "entries": 18,
    "kept": 0,
    "newest": "2026-11-28T09:54:33Z"
   },
@@ -233,23 +233,23 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T12:50:26Z"
+   "newest": "2026-11-28T13:45:49Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 18,
+   "entries": 17,
    "kept": 0,
-   "newest": "2026-11-28T09:48:31Z"
+   "newest": "2026-11-28T16:30:20Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 22,
+   "entries": 23,
    "kept": 0,
-   "newest": "2026-11-28T13:30:50Z"
+   "newest": "2026-11-28T22:33:50Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
@@ -257,7 +257,7 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T11:58:12Z"
+   "newest": "2026-11-28T21:08:03Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/shropshire/rss.xml",
@@ -297,7 +297,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-11-28T10:41:27Z"
+   "newest": "2026-11-28T18:18:11Z"
   },
   {
    "url": "https://www.energy-storage.news/feed/",
@@ -375,7 +375,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 1,
-   "newest": "2026-11-28T12:00:47Z"
+   "newest": "2026-11-28T18:00:42Z"
   },
   {
    "url": "https://datacentrereview.com/feed/",
@@ -389,7 +389,7 @@
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 11,
+   "entries": 5,
    "kept": 0,
    "newest": "2026-11-28T12:53:54Z"
   },
@@ -397,17 +397,17 @@
    "url": "https://www.bloomberg.com/feeds/markets/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 20,
-   "kept": 1,
-   "newest": "2026-11-28T13:04:58Z"
+   "entries": 10,
+   "kept": 0,
+   "newest": "2026-11-28T16:16:58Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/industries/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 15,
+   "entries": 4,
    "kept": 0,
-   "newest": "2026-11-28T07:00:17Z"
+   "newest": "2026-11-28T18:00:00Z"
   },
   {
    "url": "https://www.pv-magazine.com/feed/",
@@ -485,23 +485,19 @@
    "status": "ok",
    "entries": 30,
    "kept": 0,
-   "newest": "2026-11-27T15:22:00Z"
+   "newest": "2026-11-28T12:01:00Z"
   },
   {
    "url": "https://www.dnv.com/energy/news/",
    "source": "DNV Energy",
-   "status": "ok",
-   "entries": 1,
-   "kept": 0,
-   "newest": null
+   "status": "failed",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "url": "https://www.dnv.com/news/",
    "source": "DNV",
-   "status": "ok",
-   "entries": 8,
-   "kept": 0,
-   "newest": null
+   "status": "failed",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "url": "https://feeds.feedburner.com/GlobalPressRoom",

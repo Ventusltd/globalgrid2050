@@ -1,10 +1,10 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-11-28T14:21:15Z",
+ "generated_at": "2026-11-28T22:51:42Z",
  "status": "ok",
  "counts": {
-  "items": 65,
-  "capex": 56,
+  "items": 66,
+  "capex": 57,
   "politics": 11,
   "with_register_site": 0,
   "feeds_ok": 9,
@@ -28,7 +28,7 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "cd208e6ce16b3963bd323c5bb3e0543cb196d29a995048009078c8bb5a436471"
+   "sha256": "776379d045d20fc40ed0bf1eb1a47041d8826bbca9c8c136312403e9b9ce1337"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -36,7 +36,7 @@
    "status": "ok",
    "entries": 53,
    "kept": 0,
-   "sha256": "031f669fb179bf10adac9446f280afd2a5c39b11c322e305117cd6070a1f465c"
+   "sha256": "8d7cda137e6b16e5399187c60cb889dc05153297dd96ca71b89c76d20e1f0a2c"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "de055c7b09f5a7bc54d3ee87d9a459cb743ea33dc09acecde80c39571b4317b0"
+   "sha256": "0946334047f6cee7e6d4e662da578b9db3adb5fd49c5d2fe42ff30c04f3c5ef7"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "dfe8482514e7cd2663f9e4a8b30bc58b8ba87d84de7baa9e93d3a50031eed720"
+   "sha256": "6389cc04b1c6c2e7a6923510a3117b020171e62f671e67aadaed640cfde73ea6"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "9da8e61f1115d8c70cef66ba2bbcbff0434b50c9501128c9c8ceb2e8639e5fd1"
+   "sha256": "5bf82fa3e42d0bc4398236d4db3c47fad1a5b4d311303b950a10b008118cfb49"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,42 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "0ee500ef9bf15f2c9e79d354cd365a83962d57a4521eaf9d7e81638a7e893218"
+   "sha256": "c311a0e3461d94b8f3c70ae41ba78c1a87eadfa20eb54a63369d7e1a483f4d52"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 5,
-   "sha256": "0f5a83fc59265c13344a4c413b2ed9543d5e3ffad0d3a9f5c5f96295c83cdaaa"
+   "kept": 4,
+   "sha256": "2b4bb6f219a4e89c79c7ab0d4e3e7c0f4b6bcae3d6b989431bf75f18fc9f7544"
   }
  ],
  "items": [
+  {
+   "title": "Construction begins on AI data center for Leipzig University, Germany",
+   "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-28T18:00:42Z",
+   "first_seen": "2026-11-28T22:51:42Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "The silicone advantage: why next-gen data centers need a breathable skin",
    "link": "https://www.datacenterdynamics.com/en/opinions/the-silicone-advantage-why-next-gen-data-centers-need-a-breathable-skin/",

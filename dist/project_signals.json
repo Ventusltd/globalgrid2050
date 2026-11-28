@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-11-28T14:25:13Z",
- "run_at": "2026-11-28T14:51:09Z",
+ "generated_at": "2026-11-28T22:56:46Z",
+ "run_at": "2026-11-28T23:24:05Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-11-28T14:20:38Z",
+   "collected_at": "2026-11-28T22:52:17Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-11-28T14:24:54Z",
+   "collected_at": "2026-11-28T22:56:35Z",
    "items": 193,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-11-28T14:25:13Z",
+   "collected_at": "2026-11-28T22:56:46Z",
    "items": 18,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-11-28T14:45:12Z",
+   "collected_at": "2026-11-28T23:17:58Z",
    "items": 200,
    "note": ""
   }
@@ -229,9 +229,9 @@
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
    "requests": 51,
-   "failures": 36,
-   "items": 2,
-   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "failures": 40,
+   "items": 10,
+   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {
@@ -7181,7 +7181,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S21/1018",
-    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
+    "url": "https://www.southkesteven.gov.uk/",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S21/1018."
@@ -8394,7 +8394,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S20/1433",
-    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
+    "url": "https://www.southkesteven.gov.uk/",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S20/1433."

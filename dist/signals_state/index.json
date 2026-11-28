@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "index",
- "generated_at": "2026-11-28T14:25:13Z",
+ "generated_at": "2026-11-28T22:56:46Z",
  "items": [
   {
    "repd_ref": "8007",
@@ -105,10 +105,20 @@
   },
   {
    "repd_ref": "17494",
+   "title": "Norfolk solar summit planned amid solar farm applications",
+   "link": "https://www.edp24.co.uk/news/26514613.norfolk-solar-summit-planned-amid-solar-farm-applications/",
+   "publisher": "edp24.co.uk",
+   "date": null,
+   "family": "regional",
+   "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name",
+   "confidence": "uncertain"
+  },
+  {
+   "repd_ref": "17494",
    "title": "Huge data centre solar farm plan revealed for west Norfolk",
    "link": "https://www.edp24.co.uk/news/26639401.huge-data-centre-solar-farm-plan-revealed-west-norfolk/",
    "publisher": "edp24.co.uk",
-   "date": "2026-10-15",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name",
    "confidence": "uncertain"
@@ -118,17 +128,7 @@
    "title": "MP warns Norfolk facing a wall of solar farms across A47",
    "link": "https://www.eveningnews24.co.uk/news/26523813.mp-warns-norfolk-facing-wall-solar-farms-across-a47/",
    "publisher": "eveningnews24.co.uk",
-   "date": "2026-09-05",
-   "family": "regional",
-   "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name",
-   "confidence": "uncertain"
-  },
-  {
-   "repd_ref": "17494",
-   "title": "Norfolk solar summit planned amid solar farm applications",
-   "link": "https://www.edp24.co.uk/news/26514613.norfolk-solar-summit-planned-amid-solar-farm-applications/",
-   "publisher": "edp24.co.uk",
-   "date": "2026-09-02",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name",
    "confidence": "uncertain"
@@ -208,9 +208,9 @@
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
    "requests": 51,
-   "failures": 36,
-   "items": 2,
-   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "failures": 40,
+   "items": 10,
+   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "coverage": {
@@ -230,16 +230,16 @@
   {
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 33,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-28",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 30,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -269,29 +269,11 @@
    "entries": 62,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-27",
+   "newest": "2026-11-28",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
-   "status": "ok",
-   "entries": 20,
-   "solar": 0,
-   "kept": 0,
-   "newest": "2026-11-28",
-   "error": ""
-  },
-  {
-   "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
-   "status": "ok",
-   "entries": 38,
-   "solar": 0,
-   "kept": 0,
-   "newest": "2026-11-28",
-   "error": ""
-  },
-  {
-   "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "status": "ok",
    "entries": 25,
    "solar": 0,
@@ -300,9 +282,27 @@
    "error": ""
   },
   {
-   "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
+   "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
+   "status": "ok",
+   "entries": 31,
+   "solar": 0,
+   "kept": 0,
+   "newest": "2026-11-28",
+   "error": ""
+  },
+  {
+   "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "status": "ok",
    "entries": 29,
+   "solar": 0,
+   "kept": 0,
+   "newest": "2026-11-28",
+   "error": ""
+  },
+  {
+   "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
+   "status": "ok",
+   "entries": 30,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -356,7 +356,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "status": "ok",
-   "entries": 37,
+   "entries": 38,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -437,7 +437,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/tees/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -446,7 +446,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/tyne_and_wear/rss.xml",
    "status": "ok",
-   "entries": 17,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -476,7 +476,7 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-27",
+   "newest": "2026-11-28",
    "error": ""
   },
   {
@@ -509,7 +509,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
    "status": "ok",
-   "entries": 20,
+   "entries": 19,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -554,7 +554,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -572,7 +572,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -581,10 +581,10 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 24,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-27",
+   "newest": "2026-11-28",
    "error": ""
   },
   {
@@ -599,7 +599,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
    "status": "ok",
-   "entries": 19,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -635,7 +635,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -644,7 +644,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 24,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -689,7 +689,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/berkshire/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-28",
@@ -761,32 +761,40 @@
  ],
  "gdelt": {
   "requests": 51,
-  "answered": 15,
-  "cache_hits": 100,
-  "http_429": 36,
+  "answered": 11,
+  "cache_hits": 105,
+  "http_429": 40,
   "errors": 0,
-  "empty": 13,
-  "articles": 9,
-  "stopped": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run",
+  "empty": 6,
+  "articles": 22,
+  "stopped": "time budget for GDELT reached; the rest are asked on later runs",
   "window": "since 2017",
   "error_samples": [
    "HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   ],
-  "not_asked": 103,
-  "refused_queries": 14,
+  "not_asked": 98,
+  "refused_queries": 17,
   "dropped": {
    "no title or link": 0,
    "excluded source": 0,
    "exclude phrase": 0,
-   "headline has neither the name nor solar": 55,
-   "headline says solar but neither the name nor the county": 7,
+   "headline has neither the name nor solar": 58,
+   "headline says solar but neither the name nor the county": 8,
    "headline names another of the 200": 0
   },
-  "projects_asked": 104,
-  "projects_with_articles": 16,
-  "projects_with_kept": 1,
-  "projects_with_strong": 0,
+  "projects_asked": 105,
+  "projects_with_articles": 19,
+  "projects_with_kept": 3,
+  "projects_with_strong": 1,
   "domains": [
+   [
+    "edp24.co.uk",
+    5
+   ],
+   [
+    "eveningnews24.co.uk",
+    2
+   ],
    [
     "eadt.co.uk",
     1
@@ -794,140 +802,78 @@
    [
     "ipswichstar.co.uk",
     1
+   ],
+   [
+    "lynnnews.co.uk",
+    1
    ]
   ],
   "per_project": {
-   "8065": {
-    "phrase": "Hilfield",
+   "8529": {
+    "phrase": "Burtree Lane",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "8089": {
-    "phrase": "Bramley Frith",
+   "8843": {
+    "phrase": "Moreton Lane",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "8097": {
-    "phrase": "Fobbing",
+   "15149": {
+    "phrase": "Great North Road Solar and Biodiversity Park",
+    "returned": 1,
+    "kept": 0,
+    "strong": 0
+   },
+   "15866": {
+    "phrase": "Meridian Solar Farm",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "8357": {
-    "phrase": "Crouch",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8528": {
-    "phrase": "Doverdale",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8834": {
-    "phrase": "Canon Barns",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8889": {
-    "phrase": "Longlands",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8892": {
-    "phrase": "Marley Lane",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8904": {
-    "phrase": "Kingston",
-    "returned": 7,
-    "kept": 0,
-    "strong": 0
-   },
-   "8918": {
-    "phrase": "Crudwell Road",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "9069": {
-    "phrase": "Felsted",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "13043": {
-    "phrase": "Springwell",
+   "14806": {
+    "phrase": "One Earth",
     "returned": 2,
     "kept": 0,
     "strong": 0
    },
-   "7862": {
-    "phrase": "Elwy Solar Farm",
+   "7188": {
+    "phrase": "Sunnica",
+    "returned": 1,
+    "kept": 0,
+    "strong": 0
+   },
+   "15793": {
+    "phrase": "Green Hill Solar Farm",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "9050": {
-    "phrase": "Bypass",
+   "17494": {
+    "phrase": "East Pye",
     "returned": 8,
-    "kept": 0,
+    "kept": 3,
     "strong": 0
    },
-   "9365": {
-    "phrase": "Graveley Lane",
+   "15000": {
+    "phrase": "Peartree Hill",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "9456": {
-    "phrase": "Coldharbour",
-    "returned": 2,
-    "kept": 0,
-    "strong": 0
-   },
-   "9729": {
-    "phrase": "Low Horton",
+   "12281": {
+    "phrase": "Tillbridge",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "9739": {
-    "phrase": "Burnt House",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "11329": {
-    "phrase": "Cutbush",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "12162": {
-    "phrase": "Winterton Road",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "15180": {
-    "phrase": "Mareham Lane",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "15247": {
-    "phrase": "Worset Lane",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
+   "17560": {
+    "phrase": "Droves",
+    "returned": 10,
+    "kept": 5,
+    "strong": 2
    },
    "15551": {
     "phrase": "Mynydd Ty talwyn",
@@ -1417,6 +1363,78 @@
    },
    "8813": {
     "phrase": "Cawarden",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "13043": {
+    "phrase": "Springwell",
+    "returned": 2,
+    "kept": 0,
+    "strong": 0
+   },
+   "8065": {
+    "phrase": "Hilfield",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8089": {
+    "phrase": "Bramley Frith",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8097": {
+    "phrase": "Fobbing",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8357": {
+    "phrase": "Crouch",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8528": {
+    "phrase": "Doverdale",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8834": {
+    "phrase": "Canon Barns",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8889": {
+    "phrase": "Longlands",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8892": {
+    "phrase": "Marley Lane",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8904": {
+    "phrase": "Kingston",
+    "returned": 7,
+    "kept": 0,
+    "strong": 0
+   },
+   "8918": {
+    "phrase": "Crudwell Road",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "9069": {
+    "phrase": "Felsted",
     "returned": 0,
     "kept": 0,
     "strong": 0

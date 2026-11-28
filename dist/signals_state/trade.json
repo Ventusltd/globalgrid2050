@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-11-28T00:40:20Z",
+ "generated_at": "2026-11-28T14:24:54Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -1984,7 +1984,7 @@
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 1,
    "error": "",
@@ -2012,8 +2012,8 @@
      "newest": "2026-11-27"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": []
   },
@@ -2046,7 +2046,7 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-11-27"
+     "newest": "2026-11-28"
     }
    ],
    "searched": 0,
@@ -2058,7 +2058,7 @@
    "id": "energy-storage-news",
    "url": "https://www.energy-storage.news",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 2,
    "error": "",
@@ -2086,8 +2086,8 @@
      "newest": "2026-11-27"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": [
     "robots.txt www.energy-storage.news: HTTP 403 (treated as no rules)"
@@ -2126,7 +2126,7 @@
      "url": "https://www.current-news.co.uk/?s=solar+farm",
      "status": "not search results (0 of 22 links say solar)",
      "content_type": "text/html",
-     "bytes": 514181,
+     "bytes": 516376,
      "results": 22,
      "dated": 1,
      "summaries": 0,
@@ -2218,7 +2218,7 @@
      "url": "https://www.planningresource.co.uk/search?q=solar+farm",
      "status": "not search results (0 of 8 links say solar)",
      "content_type": "text/html",
-     "bytes": 41713,
+     "bytes": 42422,
      "results": 8,
      "dated": 0,
      "summaries": 0,

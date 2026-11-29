@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-11-28T22:56:35Z",
+ "generated_at": "2026-11-29T14:28:39Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -2032,12 +2032,12 @@
      "url": "https://www.pv-magazine.com/wp-json/wp/v2/posts?search=solar+farm&per_page=20&orderby=relevance&_fields=title,link,date,excerpt",
      "status": "ok",
      "content_type": "application/json",
-     "bytes": 10643,
+     "bytes": 10234,
      "results": 20,
      "dated": 20,
      "summaries": 20,
-     "relevant": 20,
-     "sample": "Ireland energizes first SRESS solar farm, opening new revenue opportunities for farmers and landowners"
+     "relevant": 16,
+     "sample": "China: Largest thin film solar farm to be built in Inner Mongolia"
     }
    ],
    "feeds": [
@@ -2126,7 +2126,7 @@
      "url": "https://www.current-news.co.uk/?s=solar+farm",
      "status": "not search results (0 of 22 links say solar)",
      "content_type": "text/html",
-     "bytes": 514184,
+     "bytes": 515278,
      "results": 22,
      "dated": 1,
      "summaries": 0,

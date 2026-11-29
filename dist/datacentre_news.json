@@ -1,10 +1,10 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-11-28T22:51:42Z",
+ "generated_at": "2026-11-29T14:23:13Z",
  "status": "ok",
  "counts": {
-  "items": 66,
-  "capex": 57,
+  "items": 67,
+  "capex": 58,
   "politics": 11,
   "with_register_site": 0,
   "feeds_ok": 9,
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "776379d045d20fc40ed0bf1eb1a47041d8826bbca9c8c136312403e9b9ce1337"
+   "sha256": "94e705e84ad032c63942ab5617a76d4cc356758a9a7cebe73043eb05c7fcb811"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 53,
+   "entries": 54,
    "kept": 0,
-   "sha256": "8d7cda137e6b16e5399187c60cb889dc05153297dd96ca71b89c76d20e1f0a2c"
+   "sha256": "afebd9979486d63aa9b0244d7acba69f7865cf35188fb0076e34d245d082322b"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "0946334047f6cee7e6d4e662da578b9db3adb5fd49c5d2fe42ff30c04f3c5ef7"
+   "sha256": "13bb8d671cb0cf82ee3ad1af973756158c7a93707d87baef28396b2a844fe38c"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "6389cc04b1c6c2e7a6923510a3117b020171e62f671e67aadaed640cfde73ea6"
+   "sha256": "ae4d9e271df85e5fba07fb30f11a976eedbecec1e45f3c075ed09df093a9eb17"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "5bf82fa3e42d0bc4398236d4db3c47fad1a5b4d311303b950a10b008118cfb49"
+   "sha256": "2ebda989f9a27bc649fb8d8bef64247e2fd2f3efcb19a92608e10e666053f65e"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,42 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "c311a0e3461d94b8f3c70ae41ba78c1a87eadfa20eb54a63369d7e1a483f4d52"
+   "sha256": "455b570a801aa392d68c6c63495a91b537c060cc02998db0160bbbcade939c83"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 4,
-   "sha256": "2b4bb6f219a4e89c79c7ab0d4e3e7c0f4b6bcae3d6b989431bf75f18fc9f7544"
+   "kept": 5,
+   "sha256": "35d8ac4107fe76b6707068e35f4a02d0aa666db6a82215beb2e9307639071e37"
   }
  ],
  "items": [
+  {
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-29T06:00:42Z",
+   "first_seen": "2026-11-29T14:23:13Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "Construction begins on AI data center for Leipzig University, Germany",
    "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",

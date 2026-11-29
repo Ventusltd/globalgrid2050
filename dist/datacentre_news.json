@@ -1,6 +1,6 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-11-29T14:23:13Z",
+ "generated_at": "2026-11-29T23:12:31Z",
  "status": "ok",
  "counts": {
   "items": 67,
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "94e705e84ad032c63942ab5617a76d4cc356758a9a7cebe73043eb05c7fcb811"
+   "sha256": "05a892703e0f8a843dc70a9f20613ef3c6bb06433807a6bc8bcfd05a61ba1c8a"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 54,
+   "entries": 55,
    "kept": 0,
-   "sha256": "afebd9979486d63aa9b0244d7acba69f7865cf35188fb0076e34d245d082322b"
+   "sha256": "aabd93cba7f3b01a3f9bfe6e0022064dabbee9b84316fe6ea610b0962209ecfd"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "13bb8d671cb0cf82ee3ad1af973756158c7a93707d87baef28396b2a844fe38c"
+   "sha256": "f1cc95713a8002b9fc60c3ac3d409a785a51a6ab30c2e321de3062b9984d5853"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "ae4d9e271df85e5fba07fb30f11a976eedbecec1e45f3c075ed09df093a9eb17"
+   "sha256": "c5284254d980a5de6ffc344a74fb5892823ca70bacbe1007587b23bca2787ced"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "2ebda989f9a27bc649fb8d8bef64247e2fd2f3efcb19a92608e10e666053f65e"
+   "sha256": "511c6bf3385a700e62d9bffec1b2767766463ec11a2e1a3a0374a4a5eb2c3471"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,15 +84,15 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "455b570a801aa392d68c6c63495a91b537c060cc02998db0160bbbcade939c83"
+   "sha256": "fa75efbe3b6bce32381789cab9b51a0070242659fc5445cd18cac1584fad20fc"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 5,
-   "sha256": "35d8ac4107fe76b6707068e35f4a02d0aa666db6a82215beb2e9307639071e37"
+   "kept": 4,
+   "sha256": "b17026044d5bceb4830b4b0b0d46e3ea700ffafaf1f10c49b27bca631dee2093"
   }
  ],
  "items": [

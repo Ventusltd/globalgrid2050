@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "index",
- "generated_at": "2026-11-29T14:28:53Z",
+ "generated_at": "2026-11-29T23:17:33Z",
  "items": [
   {
    "repd_ref": "8007",
@@ -18,17 +18,17 @@
    "title": "Botley West campaigners delighted as solar farm refused",
    "link": "https://www.thisisoxfordshire.co.uk/news/26717729.botley-west-campaigners-delighted-solar-farm-refused/",
    "publisher": "thisisoxfordshire.co.uk",
-   "date": "2026-11-11",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: alias 'Botley West' in title with 'solar'",
    "confidence": "confirmed"
   },
   {
    "repd_ref": "12588",
-   "title": "Councillor backs plans for controversial solar farm in Oxfordshire",
-   "link": "https://www.heraldseries.co.uk/news/26590615.councillor-backs-plans-controversial-solar-farm-oxfordshire/",
+   "title": "Solar farm almost as big as Heathrow proposed in Oxfordshire",
+   "link": "https://www.heraldseries.co.uk/news/26522785.solar-farm-almost-big-heathrow-proposed-oxfordshire/",
    "publisher": "heraldseries.co.uk",
-   "date": "2026-09-29",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name",
    "confidence": "uncertain"
@@ -38,7 +38,17 @@
    "title": "Fears as massive 2, 800 - acre Oxfordshire solar farm proposed",
    "link": "https://www.heraldseries.co.uk/news/26547398.fears-massive-2-800-acre-oxfordshire-solar-farm-proposed/",
    "publisher": "heraldseries.co.uk",
-   "date": "2026-09-20",
+   "date": null,
+   "family": "regional",
+   "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name",
+   "confidence": "uncertain"
+  },
+  {
+   "repd_ref": "12588",
+   "title": "Councillor backs plans for controversial solar farm in Oxfordshire",
+   "link": "https://www.heraldseries.co.uk/news/26590615.councillor-backs-plans-controversial-solar-farm-oxfordshire/",
+   "publisher": "heraldseries.co.uk",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name",
    "confidence": "uncertain"
@@ -48,17 +58,7 @@
    "title": "Oxfordshire solar farm campaigners furious at decision delay",
    "link": "https://www.oxfordmail.co.uk/news/26523432.oxfordshire-solar-farm-campaigners-furious-decision-delay/",
    "publisher": "oxfordmail.co.uk",
-   "date": "2026-09-07",
-   "family": "regional",
-   "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name",
-   "confidence": "uncertain"
-  },
-  {
-   "repd_ref": "12588",
-   "title": "Solar farm almost as big as Heathrow proposed in Oxfordshire",
-   "link": "https://www.heraldseries.co.uk/news/26522785.solar-farm-almost-big-heathrow-proposed-oxfordshire/",
-   "publisher": "heraldseries.co.uk",
-   "date": "2026-09-04",
+   "date": null,
    "family": "regional",
    "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name",
    "confidence": "uncertain"
@@ -207,9 +207,9 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 28,
-   "failures": 23,
-   "items": 10,
+   "requests": 36,
+   "failures": 31,
+   "items": 18,
    "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
@@ -230,16 +230,16 @@
   {
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 28,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-29",
+   "newest": "2026-11-30",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "status": "ok",
-   "entries": 24,
+   "entries": 28,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -248,7 +248,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "status": "ok",
-   "entries": 54,
+   "entries": 55,
    "solar": 1,
    "kept": 0,
    "newest": "2026-11-29",
@@ -275,7 +275,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -284,7 +284,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
    "status": "ok",
-   "entries": 32,
+   "entries": 34,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -293,7 +293,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -302,7 +302,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
    "status": "ok",
-   "entries": 31,
+   "entries": 33,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -401,7 +401,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
    "status": "ok",
-   "entries": 17,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -437,7 +437,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/tees/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -464,10 +464,10 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml",
    "status": "ok",
-   "entries": 20,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-28",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -476,7 +476,7 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-28",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -527,7 +527,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/wales/south_east_wales/rss.xml",
    "status": "ok",
-   "entries": 4,
+   "entries": 5,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -536,10 +536,10 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml",
    "status": "ok",
-   "entries": 23,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-27",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -548,7 +548,7 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-28",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -563,10 +563,10 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-28",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -581,7 +581,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 28,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -608,10 +608,10 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
    "status": "ok",
-   "entries": 20,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-11-27",
+   "newest": "2026-11-29",
    "error": ""
   },
   {
@@ -662,7 +662,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 24,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -707,7 +707,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/dorset/rss.xml",
    "status": "ok",
-   "entries": 27,
+   "entries": 28,
    "solar": 0,
    "kept": 0,
    "newest": "2026-11-29",
@@ -760,36 +760,44 @@
   }
  ],
  "gdelt": {
-  "requests": 28,
+  "requests": 36,
   "answered": 5,
-  "cache_hits": 106,
-  "http_429": 23,
+  "cache_hits": 100,
+  "http_429": 31,
   "errors": 0,
-  "empty": 5,
-  "articles": 0,
+  "empty": 4,
+  "articles": 12,
   "stopped": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run",
   "window": "since 2017",
   "error_samples": [
    "HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   ],
-  "not_asked": 109,
-  "refused_queries": 10,
+  "not_asked": 107,
+  "refused_queries": 15,
   "dropped": {
    "no title or link": 0,
    "excluded source": 0,
    "exclude phrase": 0,
-   "headline has neither the name nor solar": 55,
-   "headline says solar but neither the name nor the county": 8,
+   "headline has neither the name nor solar": 50,
+   "headline says solar but neither the name nor the county": 10,
    "headline names another of the 200": 0
   },
-  "projects_asked": 100,
-  "projects_with_articles": 18,
-  "projects_with_kept": 3,
-  "projects_with_strong": 1,
+  "projects_asked": 95,
+  "projects_with_articles": 17,
+  "projects_with_kept": 4,
+  "projects_with_strong": 2,
   "domains": [
    [
     "edp24.co.uk",
     5
+   ],
+   [
+    "heraldseries.co.uk",
+    3
+   ],
+   [
+    "oxfordmail.co.uk",
+    3
    ],
    [
     "eveningnews24.co.uk",
@@ -806,95 +814,43 @@
    [
     "lynnnews.co.uk",
     1
+   ],
+   [
+    "thisisoxfordshire.co.uk",
+    1
+   ],
+   [
+    "witneygazette.co.uk",
+    1
    ]
   ],
   "per_project": {
-   "8503": {
-    "phrase": "Tuxford Road",
+   "12588": {
+    "phrase": "Botley West",
+    "returned": 12,
+    "kept": 8,
+    "strong": 1
+   },
+   "9806": {
+    "phrase": "Heckington Fen",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "9053": {
-    "phrase": "World s End",
+   "14098": {
+    "phrase": "Fenwick",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "10914": {
-    "phrase": "Cottam",
+   "17779": {
+    "phrase": "Bowshiel",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "10916": {
-    "phrase": "West Burton",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "11678": {
-    "phrase": "East Yorkshire Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "19975": {
-    "phrase": "North Ray",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "9441": {
-    "phrase": "Ashorne Hill",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "10529": {
-    "phrase": "Red House Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "12017": {
-    "phrase": "Carlton",
-    "returned": 2,
-    "kept": 0,
-    "strong": 0
-   },
-   "18174": {
-    "phrase": "Red House Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "19452": {
-    "phrase": "Yew Tree",
-    "returned": 5,
-    "kept": 0,
-    "strong": 0
-   },
-   "5186": {
-    "phrase": "Awre Peninsula",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "6561": {
-    "phrase": "Cayton",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "7425": {
-    "phrase": "Hatherden",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "7561": {
-    "phrase": "Tiln Solar Farm",
+   "13599": {
+    "phrase": "Beacon Fen",
     "returned": 0,
     "kept": 0,
     "strong": 0
@@ -1405,6 +1361,36 @@
    },
    "8843": {
     "phrase": "Moreton Lane",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "10914": {
+    "phrase": "Cottam",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "10916": {
+    "phrase": "West Burton",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "11678": {
+    "phrase": "East Yorkshire Solar Farm",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8503": {
+    "phrase": "Tuxford Road",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "9053": {
+    "phrase": "World s End",
     "returned": 0,
     "kept": 0,
     "strong": 0

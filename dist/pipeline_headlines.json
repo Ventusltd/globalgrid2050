@@ -1,12 +1,12 @@
 {
  "schema": "globalgrid2050.news.pipeline-headlines.v1",
- "generated_at": "2026-11-28T22:35:56Z",
+ "generated_at": "2026-11-29T13:43:51Z",
  "status": "partial",
  "counts": {
   "items": 128,
   "with_possible_match": 3,
-  "feeds_ok": 65,
-  "feeds_failed": 4,
+  "feeds_ok": 67,
+  "feeds_failed": 2,
   "by_category": {
    "planning_decision": 8,
    "consent": 3,
@@ -31,25 +31,25 @@
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 33,
+   "entries": 26,
    "kept": 0,
-   "newest": "2026-11-29T09:00:00Z"
+   "newest": "2026-11-29T13:38:36Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 30,
+   "entries": 23,
    "kept": 0,
-   "newest": "2026-11-28T22:23:48Z"
+   "newest": "2026-11-29T13:38:36Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 53,
+   "entries": 54,
    "kept": 1,
-   "newest": "2026-11-28T15:05:00Z"
+   "newest": "2026-11-29T10:42:17Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -65,7 +65,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 1,
-   "newest": "2026-11-28T21:24:22Z"
+   "newest": "2026-11-29T12:31:23Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -73,39 +73,39 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "newest": "2026-11-28T16:18:15Z"
+   "newest": "2026-11-29T13:38:36Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 25,
+   "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T22:23:48Z"
+   "newest": "2026-11-29T13:23:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 31,
+   "entries": 34,
    "kept": 0,
-   "newest": "2026-11-28T22:28:25Z"
+   "newest": "2026-11-29T13:11:09Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 29,
+   "entries": 28,
    "kept": 0,
-   "newest": "2026-11-28T22:33:50Z"
+   "newest": "2026-11-29T12:48:26Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 30,
+   "entries": 31,
    "kept": 0,
-   "newest": "2026-11-28T21:27:16Z"
+   "newest": "2026-11-29T12:13:42Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
@@ -113,7 +113,7 @@
    "status": "ok",
    "entries": 29,
    "kept": 0,
-   "newest": "2026-11-28T11:28:31Z"
+   "newest": "2026-11-29T08:35:07Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/lincolnshire/rss.xml",
@@ -121,7 +121,7 @@
    "status": "ok",
    "entries": 17,
    "kept": 0,
-   "newest": "2026-11-28T13:43:29Z"
+   "newest": "2026-11-29T11:48:42Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
@@ -129,15 +129,15 @@
    "status": "ok",
    "entries": 17,
    "kept": 0,
-   "newest": "2026-11-28T10:38:23Z"
+   "newest": "2026-11-29T06:23:30Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 24,
+   "entries": 25,
    "kept": 0,
-   "newest": "2026-11-28T21:31:21Z"
+   "newest": "2026-11-29T08:38:30Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
@@ -151,17 +151,17 @@
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 38,
+   "entries": 40,
    "kept": 0,
-   "newest": "2026-11-28T16:23:52Z"
+   "newest": "2026-11-29T13:31:21Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 25,
+   "entries": 26,
    "kept": 0,
-   "newest": "2026-11-28T17:02:52Z"
+   "newest": "2026-11-29T10:21:09Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
@@ -169,7 +169,7 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "newest": "2026-11-28T08:13:48Z"
+   "newest": "2026-11-29T13:32:30Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
@@ -177,15 +177,15 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-11-28T19:27:38Z"
+   "newest": "2026-11-29T10:21:34Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 20,
+   "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T18:31:02Z"
+   "newest": "2026-11-29T08:27:27Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
@@ -193,7 +193,7 @@
    "status": "ok",
    "entries": 18,
    "kept": 0,
-   "newest": "2026-11-28T18:12:53Z"
+   "newest": "2026-11-29T12:05:28Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/somerset/rss.xml",
@@ -201,7 +201,7 @@
    "status": "ok",
    "entries": 34,
    "kept": 0,
-   "newest": "2026-11-28T13:28:36Z"
+   "newest": "2026-11-29T10:22:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/gloucestershire/rss.xml",
@@ -209,7 +209,7 @@
    "status": "ok",
    "entries": 40,
    "kept": 0,
-   "newest": "2026-11-28T18:37:44Z"
+   "newest": "2026-11-29T10:57:13Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml",
@@ -217,7 +217,7 @@
    "status": "ok",
    "entries": 34,
    "kept": 0,
-   "newest": "2026-11-28T14:25:51Z"
+   "newest": "2026-11-29T07:13:53Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/york_and_north_yorkshire/rss.xml",
@@ -225,7 +225,7 @@
    "status": "ok",
    "entries": 18,
    "kept": 0,
-   "newest": "2026-11-28T09:54:33Z"
+   "newest": "2026-11-29T09:40:50Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/humberside/rss.xml",
@@ -233,7 +233,7 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T13:45:49Z"
+   "newest": "2026-11-29T10:54:08Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
@@ -241,7 +241,7 @@
    "status": "ok",
    "entries": 17,
    "kept": 0,
-   "newest": "2026-11-28T16:30:20Z"
+   "newest": "2026-11-29T12:17:19Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
@@ -249,7 +249,7 @@
    "status": "ok",
    "entries": 23,
    "kept": 0,
-   "newest": "2026-11-28T22:33:50Z"
+   "newest": "2026-11-29T07:19:03Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
@@ -257,15 +257,15 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-11-28T21:08:03Z"
+   "newest": "2026-11-29T12:33:34Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/shropshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 22,
+   "entries": 23,
    "kept": 0,
-   "newest": "2026-11-28T09:50:10Z"
+   "newest": "2026-11-29T13:18:29Z"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=planning-inspectorate",
@@ -297,7 +297,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-11-28T18:18:11Z"
+   "newest": "2026-11-29T08:52:41Z"
   },
   {
    "url": "https://www.energy-storage.news/feed/",
@@ -374,8 +374,8 @@
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 1,
-   "newest": "2026-11-28T18:00:42Z"
+   "kept": 2,
+   "newest": "2026-11-29T12:00:43Z"
   },
   {
    "url": "https://datacentrereview.com/feed/",
@@ -389,23 +389,23 @@
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 5,
+   "entries": 2,
    "kept": 0,
-   "newest": "2026-11-28T12:53:54Z"
+   "newest": "2026-11-29T09:06:56Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/markets/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 10,
+   "entries": 19,
    "kept": 0,
-   "newest": "2026-11-28T16:16:58Z"
+   "newest": "2026-11-29T12:57:44Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/industries/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 4,
+   "entries": 1,
    "kept": 0,
    "newest": "2026-11-28T18:00:00Z"
   },
@@ -455,7 +455,7 @@
    "status": "ok",
    "entries": 60,
    "kept": 0,
-   "newest": "2026-11-28T12:02:00Z"
+   "newest": "2026-11-29T10:30:00Z"
   },
   {
    "url": "https://www.deloitte.com/ch/en/about/press-room.html",
@@ -490,14 +490,18 @@
   {
    "url": "https://www.dnv.com/energy/news/",
    "source": "DNV Energy",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "entries": 1,
+   "kept": 0,
+   "newest": null
   },
   {
    "url": "https://www.dnv.com/news/",
    "source": "DNV",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "entries": 8,
+   "kept": 0,
+   "newest": null
   },
   {
    "url": "https://feeds.feedburner.com/GlobalPressRoom",
@@ -573,6 +577,16 @@
   }
  ],
  "items": [
+  {
+   "title": "AI data center developer Lian plans $500m IPO in London, UK",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-29T06:00:42Z",
+   "first_seen": "2026-11-29T13:43:51Z",
+   "category": "datacentre",
+   "technology": null,
+   "possible_match": null
+  },
   {
    "title": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
    "link": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
@@ -713,16 +727,6 @@
    "source": "Planning Resource",
    "date": "2026-11-26T12:57:37Z",
    "first_seen": "2026-11-27T00:47:26Z",
-   "category": "datacentre",
-   "technology": null,
-   "possible_match": null
-  },
-  {
-   "title": "India's state-owned natural gas company seeks investment partner for data center project",
-   "link": "https://www.datacenterdynamics.com/en/news/indias-state-owned-natural-gas-company-seeks-investment-partner-for-data-center-project/",
-   "source": "DatacenterDynamics",
-   "date": "2026-11-26T12:45:09Z",
-   "first_seen": "2026-11-26T14:21:25Z",
    "category": "datacentre",
    "technology": null,
    "possible_match": null

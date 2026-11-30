@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-11-29T23:17:33Z",
- "run_at": "2026-11-29T23:38:31Z",
+ "generated_at": "2026-11-30T17:11:54Z",
+ "run_at": "2026-11-30T17:35:59Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-11-29T23:13:01Z",
+   "collected_at": "2026-11-30T17:07:23Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-11-29T23:17:20Z",
+   "collected_at": "2026-11-30T17:11:40Z",
    "items": 193,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-11-29T23:17:33Z",
+   "collected_at": "2026-11-30T17:11:54Z",
    "items": 18,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-11-29T23:32:42Z",
+   "collected_at": "2026-11-30T17:30:34Z",
    "items": 200,
    "note": ""
   }
@@ -61,8 +61,8 @@
    "archive": 365
   },
   "planning_file": {
-   "verified_direct": 61,
-   "unverified_direct": 10,
+   "verified_direct": 62,
+   "unverified_direct": 9,
    "register_search": 129,
    "register_finder": 0
   }
@@ -228,8 +228,8 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 36,
-   "failures": 31,
+   "requests": 45,
+   "failures": 37,
    "items": 18,
    "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
@@ -12311,13 +12311,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Newark and Sherwood",
     "reference": "21/01577/FULM",
     "url": "https://publicaccess.newark-sherwooddc.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=QWA9CJLBGJ900",
     "kind": "application",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },

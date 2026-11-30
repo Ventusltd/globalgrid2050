@@ -1,12 +1,12 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-11-29T23:12:31Z",
+ "generated_at": "2026-11-30T17:06:05Z",
  "status": "ok",
  "counts": {
-  "items": 67,
-  "capex": 58,
-  "politics": 11,
-  "with_register_site": 0,
+  "items": 75,
+  "capex": 64,
+  "politics": 14,
+  "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
  },
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "05a892703e0f8a843dc70a9f20613ef3c6bb06433807a6bc8bcfd05a61ba1c8a"
+   "sha256": "f1a71717110a5ddf0c6485a00e90c948cf748bb11eaf1e7f4f584de6daee8cbd"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 55,
+   "entries": 53,
    "kept": 0,
-   "sha256": "aabd93cba7f3b01a3f9bfe6e0022064dabbee9b84316fe6ea610b0962209ecfd"
+   "sha256": "c1b588a7c7b1d5edd36c887bb8d5df18ac1b43c3eadabb8df62abe3ac938eca7"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 62,
+   "entries": 60,
    "kept": 0,
-   "sha256": "f1cc95713a8002b9fc60c3ac3d409a785a51a6ab30c2e321de3062b9984d5853"
+   "sha256": "354c15cfb9aa7beb4333577582af8ca65ef2077d617540ae05a795d168c6477c"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "c5284254d980a5de6ffc344a74fb5892823ca70bacbe1007587b23bca2787ced"
+   "sha256": "650a832793c8a9bba22f356195c17378ff7753cd66e68207b54aa33550829215"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "20a2dba29fd82c1a36a09f4883eb439dd31c9feade16a98378c71bfa0e766020"
+   "sha256": "83d95bd9c5e3b6d26c5caf484558f4a6480a0a5c80659fd8cbf4512567316646"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "511c6bf3385a700e62d9bffec1b2767766463ec11a2e1a3a0374a4a5eb2c3471"
+   "sha256": "8961bb1f734cc385820637b9636a96d59c546cd5d3e2b11811bafe44c8451ac9"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,244 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "fa75efbe3b6bce32381789cab9b51a0070242659fc5445cd18cac1584fad20fc"
+   "sha256": "9fcfb348746719a925fd387e8b703453779c3ce17da8e45ad772b1b4aa25e68d"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 4,
-   "sha256": "b17026044d5bceb4830b4b0b0d46e3ea700ffafaf1f10c49b27bca631dee2093"
+   "kept": 8,
+   "sha256": "d805fd933ce53798b83915098512908482565068af40c59f621aae6c8e6b4ffb"
   }
  ],
  "items": [
+  {
+   "title": "From servers to racks: how agentic AI is reshaping data centers",
+   "link": "https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T17:00:54Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Latos proposes £120m AI data center in Cumbria, UK",
+   "link": "https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T17:00:53Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Core Scientific closes $1 billion+ credit agreement",
+   "link": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T16:38:29Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion",
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
+   "link": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T16:37:07Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex",
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion"
+    ],
+    "politics": [
+     "planning"
+    ]
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
+   "link": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T12:58:38Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre",
+     "register site"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [
+    {
+     "id": "dcuk-78ce9d2a8b4a0851",
+     "name": "Iron Mountain",
+     "status": "operational",
+     "matched_on": "site_name",
+     "matched_text": "Iron Mountain",
+     "repd_nearby": {
+      "radius_km": 10,
+      "projects": 46,
+      "mw_stated": 246.94,
+      "projects_mw_unknown": 1,
+      "mw_stated_by_technology": {
+       "battery": 208.4,
+       "solar": 38.54,
+       "wind_offshore": 0.0,
+       "wind_onshore": 0.0
+      }
+     }
+    }
+   ],
+   "operator_sites": [
+    {
+     "id": "dcuk-7302b41cb53b8bc5",
+     "name": "Iron Mountain London LON-1",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Iron Mountain"
+    }
+   ],
+   "site_matches": 2
+  },
+  {
+   "title": "EIA opens consultation on mandatory data center energy reporting in US market",
+   "link": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T12:50:34Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "consultation"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "GPX Global Systems to sell Egyptian data center portfolio for $145m",
+   "link": "https://www.datacenterdynamics.com/en/news/gpx-global-systems-to-sell-egyptian-data-center-portfolio-for-145m/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T11:30:25Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "UK government declines to hold public consultation on AI data centers after petition",
+   "link": "https://www.datacenterdynamics.com/en/news/uk-government-declines-to-hold-public-consultation-on-ai-data-centers-after-petition/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T10:51:14Z",
+   "first_seen": "2026-11-30T17:06:05Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "consultation",
+     "minister"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "AI data center developer Lian plans $500m IPO in London, UK",
    "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",

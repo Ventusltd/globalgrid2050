@@ -1,10 +1,10 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-11-30T17:06:05Z",
+ "generated_at": "2026-12-01T07:47:22Z",
  "status": "ok",
  "counts": {
-  "items": 75,
-  "capex": 64,
+  "items": 76,
+  "capex": 65,
   "politics": 14,
   "with_register_site": 1,
   "feeds_ok": 9,
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "f1a71717110a5ddf0c6485a00e90c948cf748bb11eaf1e7f4f584de6daee8cbd"
+   "sha256": "a8d978416033f72d42e9e7e72e534a02a0c23e8979309709f5e3fbbe37a24bdf"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 53,
+   "entries": 51,
    "kept": 0,
-   "sha256": "c1b588a7c7b1d5edd36c887bb8d5df18ac1b43c3eadabb8df62abe3ac938eca7"
+   "sha256": "c53cc0b89d9872ec882d90d41b78bd04365d2fddfa5ee98a5158d773db8905c2"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 60,
+   "entries": 62,
    "kept": 0,
-   "sha256": "354c15cfb9aa7beb4333577582af8ca65ef2077d617540ae05a795d168c6477c"
+   "sha256": "b8c930b3c347ae24fe10d47b9681d1e0426ffb6b77091c11d8a65ffa172582a3"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "650a832793c8a9bba22f356195c17378ff7753cd66e68207b54aa33550829215"
+   "sha256": "ab2fd94bed477bd8ba45bd826ed4aa54c54148561e9a7dd55e824173f495a179"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "83d95bd9c5e3b6d26c5caf484558f4a6480a0a5c80659fd8cbf4512567316646"
+   "sha256": "5827a344fde2515b9c06dee867eec13e36a289884d5482fac1ccf9069a68b250"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "8961bb1f734cc385820637b9636a96d59c546cd5d3e2b11811bafe44c8451ac9"
+   "sha256": "9a5999f1078d416b0deb9ec26afde2e53fbb12822f1f564edcc338bb70411533"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,7 +84,7 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "9fcfb348746719a925fd387e8b703453779c3ce17da8e45ad772b1b4aa25e68d"
+   "sha256": "d7c1f4cd0357024834da2dee3a7dc1c26fb72fe9b2c0ebb557668a3e1db18bb3"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
@@ -92,10 +92,37 @@
    "status": "ok",
    "entries": 20,
    "kept": 8,
-   "sha256": "d805fd933ce53798b83915098512908482565068af40c59f621aae6c8e6b4ffb"
+   "sha256": "cec0f85bddcbf3ba2115d5d9122bba549ad31c32c2f9bc5bfd4aaceb86896b40"
   }
  ],
  "items": [
+  {
+   "title": "Granite attracts $1.6 million backing from Danish sovereign investment fund",
+   "link": "https://www.datacenterdynamics.com/en/news/granite-attracts-16-million-backing-from-danish-sovereign-investment-fund/",
+   "source": "DatacenterDynamics",
+   "date": "2026-11-30T17:30:29Z",
+   "first_seen": "2026-12-01T07:47:22Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "AI infrastructure"
+    ],
+    "capex": [
+     "build",
+     "funding",
+     "investment",
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "From servers to racks: how agentic AI is reshaping data centers",
    "link": "https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/",

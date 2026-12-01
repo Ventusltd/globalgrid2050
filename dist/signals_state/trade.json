@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-11-30T17:11:40Z",
+ "generated_at": "2026-12-01T07:53:00Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -1025,16 +1025,6 @@
   },
   {
    "repd_ref": "6502",
-   "title": "Largest UK solar plant goes online",
-   "link": "https://www.pv-magazine.com/2025/07/02/largest-uk-solar-plant-goes-online/",
-   "publisher": "pv magazine",
-   "date": "2025-07-02",
-   "family": "trade",
-   "basis": "pv magazine search: alias phrase 'Cleve Hill' in the summary with developer 'Quinbrook'; the headline does not name the project",
-   "confidence": "uncertain"
-  },
-  {
-   "repd_ref": "6502",
    "title": "Cleve Hill solar park begins commercial operations",
    "link": "https://www.renews.biz/solar/cleve-hill-solar-park-begins-commercial-operations/",
    "publisher": "reNEWS",
@@ -1052,16 +1042,6 @@
    "family": "trade",
    "basis": "Solar Power Portal feed archive: alias phrase 'Cleve Hill' in title",
    "confidence": "confirmed"
-  },
-  {
-   "repd_ref": "6502",
-   "title": "UK’s largest solar and storage project secures financial close",
-   "link": "https://www.pv-magazine.com/2025/03/17/uks-largest-solar-and-storage-project-secures-financial-close/",
-   "publisher": "pv magazine",
-   "date": "2025-03-17",
-   "family": "trade",
-   "basis": "pv magazine search: alias phrase 'Cleve Hill' in the summary with developer 'Quinbrook'; the headline does not name the project",
-   "confidence": "uncertain"
   },
   {
    "repd_ref": "6502",
@@ -2009,7 +1989,7 @@
      "status": "ok",
      "entries": 300,
      "matched": 0,
-     "newest": "2026-11-30"
+     "newest": "2026-12-01"
     }
    ],
    "searched": 0,
@@ -2021,9 +2001,9 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
-   "items": 9,
+   "items": 7,
    "error": "",
    "route": "wp_posts /wp-json/wp/v2/posts?search={q}&per_page=20&orderby=relevance&_fields=title,link,date,excerpt",
    "routes": [
@@ -2046,11 +2026,11 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-11-30"
+     "newest": "2026-12-01"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2083,15 +2063,13 @@
      "status": "ok",
      "entries": 300,
      "matched": 0,
-     "newest": "2026-11-30"
+     "newest": "2026-12-01"
     }
    ],
    "searched": 0,
    "cached": 45,
    "skipped": 0,
-   "notes": [
-    "robots.txt www.energy-storage.news: HTTP 403 (treated as no rules)"
-   ]
+   "notes": []
   },
   {
    "id": "current",
@@ -2126,12 +2104,12 @@
      "url": "https://www.current-news.co.uk/?s=solar+farm",
      "status": "not search results (0 of 22 links say solar)",
      "content_type": "text/html",
-     "bytes": 513510,
+     "bytes": 513281,
      "results": 22,
-     "dated": 2,
+     "dated": 3,
      "summaries": 0,
      "relevant": 0,
-     "sample": "China's XPeng cuts 10-80% EV charging time to 10.7 minutes with over-the-air update"
+     "sample": "Gridserve secures £420m financing to expand EV charging beyond motorways"
     },
     {
      "route": "wp_search",
@@ -2158,7 +2136,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 4,
+   "requests": 49,
    "failures": 0,
    "items": 79,
    "error": "",
@@ -2186,8 +2164,8 @@
      "newest": "2026-11-30"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2206,7 +2184,7 @@
      "url": "https://www.planningresource.co.uk/search/articles?KeyWords=solar+farm",
      "status": "not search results (0 of 8 links say solar)",
      "content_type": "text/html",
-     "bytes": 41713,
+     "bytes": 42422,
      "results": 8,
      "dated": 0,
      "summaries": 0,
@@ -2218,7 +2196,7 @@
      "url": "https://www.planningresource.co.uk/search?q=solar+farm",
      "status": "not search results (0 of 8 links say solar)",
      "content_type": "text/html",
-     "bytes": 41713,
+     "bytes": 42422,
      "results": 8,
      "dated": 0,
      "summaries": 0,
@@ -2244,7 +2222,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2269,11 +2247,11 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-11-27"
+     "newest": "2026-11-30"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2281,7 +2259,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 2,
+   "requests": 47,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2307,8 +2285,8 @@
      "error": "refused by robots.txt"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   }

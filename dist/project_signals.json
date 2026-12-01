@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-11-30T17:11:54Z",
- "run_at": "2026-11-30T17:35:59Z",
+ "generated_at": "2026-12-01T07:56:04Z",
+ "run_at": "2026-12-01T08:23:33Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-11-30T17:07:23Z",
+   "collected_at": "2026-12-01T07:48:44Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-11-30T17:11:40Z",
-   "items": 193,
+   "collected_at": "2026-12-01T07:53:00Z",
+   "items": 191,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-11-30T17:11:54Z",
+   "collected_at": "2026-12-01T07:56:04Z",
    "items": 18,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-11-30T17:30:34Z",
+   "collected_at": "2026-12-01T08:17:47Z",
    "items": 200,
    "note": ""
   }
@@ -138,9 +138,9 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
-   "items": 9,
+   "items": 7,
    "error": ""
   },
   {
@@ -168,7 +168,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 4,
+   "requests": 49,
    "failures": 0,
    "items": 79,
    "error": ""
@@ -188,7 +188,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -198,7 +198,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 2,
+   "requests": 47,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -228,10 +228,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 45,
-   "failures": 37,
+   "requests": 51,
+   "failures": 43,
    "items": 18,
-   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {

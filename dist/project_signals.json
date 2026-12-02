@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-01T07:56:04Z",
- "run_at": "2026-12-01T08:23:33Z",
+ "generated_at": "2026-12-02T14:38:49Z",
+ "run_at": "2026-12-02T15:05:09Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-01T07:48:44Z",
+   "collected_at": "2026-12-02T14:31:32Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-01T07:53:00Z",
+   "collected_at": "2026-12-02T14:35:48Z",
    "items": 191,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-01T07:56:04Z",
+   "collected_at": "2026-12-02T14:38:49Z",
    "items": 18,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-01T08:17:47Z",
+   "collected_at": "2026-12-02T15:00:04Z",
    "items": 200,
    "note": ""
   }
@@ -56,8 +56,8 @@
   "with_archive": 157,
   "with_possible_recent_news": 4,
   "items": {
-   "recent_news": 20,
-   "official": 120,
+   "recent_news": 19,
+   "official": 121,
    "archive": 365
   },
   "planning_file": {
@@ -128,7 +128,7 @@
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 1,
    "error": ""
@@ -138,7 +138,7 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 7,
    "error": ""
@@ -148,7 +148,7 @@
    "id": "energy-storage-news",
    "url": "https://www.energy-storage.news",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 2,
    "error": ""
@@ -168,7 +168,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 49,
+   "requests": 4,
    "failures": 0,
    "items": 79,
    "error": ""
@@ -188,7 +188,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -198,7 +198,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 47,
+   "requests": 2,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -228,9 +228,9 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 51,
-   "failures": 43,
-   "items": 18,
+   "requests": 54,
+   "failures": 34,
+   "items": 19,
    "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
@@ -2521,22 +2521,6 @@
      "confidence": "possible",
      "freshness": "recent",
      "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
-    },
-    {
-     "title": "Norfolk solar summit planned amid solar farm applications",
-     "link": "https://www.edp24.co.uk/news/26514613.norfolk-solar-summit-planned-amid-solar-farm-applications/",
-     "publisher": "edp24.co.uk",
-     "date": "2026-09-02",
-     "year": 2026,
-     "tier": "recent_news",
-     "event": null,
-     "obtained": "fetched",
-     "source": "index",
-     "family": "regional",
-     "collected_at": "2026-11-16T13:53:58Z",
-     "confidence": "possible",
-     "freshness": "recent",
-     "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
     }
    ],
    "official": [
@@ -2558,6 +2542,22 @@
     }
    ],
    "archive": [
+    {
+     "title": "Norfolk solar summit planned amid solar farm applications",
+     "link": "https://www.edp24.co.uk/news/26514613.norfolk-solar-summit-planned-amid-solar-farm-applications/",
+     "publisher": "edp24.co.uk",
+     "date": "2026-09-02",
+     "year": 2026,
+     "tier": "archive",
+     "event": null,
+     "obtained": "fetched",
+     "source": "index",
+     "family": "regional",
+     "collected_at": "2026-11-16T13:53:58Z",
+     "confidence": "possible",
+     "freshness": "older",
+     "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
+    },
     {
      "title": "East Pye solar farm - which could be built near Long Stratton",
      "link": "https://www.dissexpress.co.uk/news/astronomical-price-for-proposed-solar-farm-revealed-9479967/",
@@ -2621,22 +2621,6 @@
      "confidence": "confirmed",
      "freshness": "older",
      "basis": "reviewed 2026-11-14"
-    },
-    {
-     "title": "Island Green Power launches second consultation for 500MW solar NSIP",
-     "link": "https://www.solarpowerportal.co.uk/solar-planning/island-green-power-launches-second-consultation-for-500mw-solar-nsip",
-     "publisher": "Solar Power Portal",
-     "date": "2025-06-19",
-     "year": 2025,
-     "tier": "archive",
-     "event": null,
-     "obtained": "fetched",
-     "source": "trade",
-     "family": "trade",
-     "collected_at": "2026-11-16T13:52:14Z",
-     "confidence": "possible",
-     "freshness": "older",
-     "basis": "Solar Power Portal feed archive: alias phrase 'East Pye' in the summary with developer 'Island Green'; the headline does not name the project"
     }
    ],
    "planning_file": {
@@ -4764,6 +4748,22 @@
     }
    ],
    "official": [
+    {
+     "title": "Oaklands Farm Solar Park: non-material change, Planning Act 2008",
+     "link": "https://www.gov.uk/government/publications/oaklands-farm-solar-park-non-material-change-planning-act-2008",
+     "publisher": "Department for Energy Security and Net Zero",
+     "date": "2026-12-01",
+     "year": 2026,
+     "tier": "official",
+     "event": null,
+     "obtained": "fetched",
+     "source": "official",
+     "family": "official",
+     "collected_at": "2026-12-02T14:31:32Z",
+     "confidence": "possible",
+     "freshness": "recent",
+     "basis": "GOV.UK search for \"Oaklands Farm Solar Park\": alias 'Oaklands Farm Solar Park' in the title; kept as uncertain: shared name without a project-specific developer, capacity or reference"
+    },
     {
      "title": "Oaklands Farm Solar Park Order 2025: correction of errors, Planning Act 2008",
      "link": "https://www.gov.uk/government/publications/oaklands-farm-solar-park-order-2025-correction-of-errors-planning-act-2008",

@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-01T07:47:22Z",
+ "generated_at": "2026-12-02T09:08:08Z",
  "status": "ok",
  "counts": {
-  "items": 76,
-  "capex": 65,
-  "politics": 14,
+  "items": 78,
+  "capex": 66,
+  "politics": 15,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "a8d978416033f72d42e9e7e72e534a02a0c23e8979309709f5e3fbbe37a24bdf"
+   "sha256": "8c5f621914a66fbfe5a054a58021e3b60253fa7cf0c4a69f0e6bdefa5777c07c"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 51,
+   "entries": 55,
    "kept": 0,
-   "sha256": "c53cc0b89d9872ec882d90d41b78bd04365d2fddfa5ee98a5158d773db8905c2"
+   "sha256": "2cebadb5110e6d5d8e63e5641846c4cb979e26ad3e52aca7e5c9c0f002b0abba"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "b8c930b3c347ae24fe10d47b9681d1e0426ffb6b77091c11d8a65ffa172582a3"
+   "sha256": "b0b115bb8e637da0e410213cb4d097ce13115ed5078e039d74839ffc6fc90537"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "ab2fd94bed477bd8ba45bd826ed4aa54c54148561e9a7dd55e824173f495a179"
+   "sha256": "b47790d9ac9ca00efaa5ed68b869f17b418f5eaaf7b99ea2f71a6f58846dbf10"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "5827a344fde2515b9c06dee867eec13e36a289884d5482fac1ccf9069a68b250"
+   "sha256": "328399931e68241bdfcbb210dfe1e36b88d6aedf12429585766c021226ada26e"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "9a5999f1078d416b0deb9ec26afde2e53fbb12822f1f564edcc338bb70411533"
+   "sha256": "0f7b439478c6dadc173830011366e907558a3e1ef4df9d0f80d6f68f25de8ccc"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,66 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "d7c1f4cd0357024834da2dee3a7dc1c26fb72fe9b2c0ebb557668a3e1db18bb3"
+   "sha256": "b46555aaa2329a961db611f44cbb5dbe41353569f4fa32234a43a456170ea286"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 8,
-   "sha256": "cec0f85bddcbf3ba2115d5d9122bba549ad31c32c2f9bc5bfd4aaceb86896b40"
+   "kept": 2,
+   "sha256": "f52dd456ceb3455c13f6ce924be7ab117a02b44effce4ae00607d0c1c97c50a2"
   }
  ],
  "items": [
+  {
+   "title": "AtlasEdge tops out Leverkusen data center, breaks ground in Vienna",
+   "link": "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-01T18:00:38Z",
+   "first_seen": "2026-12-02T09:08:08Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
+   "link": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-01T17:17:05Z",
+   "first_seen": "2026-12-02T09:08:08Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "grid connection"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "Granite attracts $1.6 million backing from Danish sovereign investment fund",
    "link": "https://www.datacenterdynamics.com/en/news/granite-attracts-16-million-backing-from-danish-sovereign-investment-fund/",

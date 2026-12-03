@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-02T09:08:08Z",
+ "generated_at": "2026-12-03T13:35:16Z",
  "status": "ok",
  "counts": {
-  "items": 78,
-  "capex": 66,
-  "politics": 15,
+  "items": 81,
+  "capex": 69,
+  "politics": 16,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "8c5f621914a66fbfe5a054a58021e3b60253fa7cf0c4a69f0e6bdefa5777c07c"
+   "sha256": "c8713cef1aed127bd2a20a0360405936ba7ac28be346369dffb7960d37bcb756"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 55,
+   "entries": 56,
    "kept": 0,
-   "sha256": "2cebadb5110e6d5d8e63e5641846c4cb979e26ad3e52aca7e5c9c0f002b0abba"
+   "sha256": "59c28e71a7c6d3f7d3485a81506bd03d39ac74ab0291b689e1c6e28f533dd4bd"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 62,
+   "entries": 60,
    "kept": 0,
-   "sha256": "b0b115bb8e637da0e410213cb4d097ce13115ed5078e039d74839ffc6fc90537"
+   "sha256": "53ce8ed40c99daeef6cf47f4df44acc5b21685454d63b387f93eb1ff5689ec22"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "b47790d9ac9ca00efaa5ed68b869f17b418f5eaaf7b99ea2f71a6f58846dbf10"
+   "sha256": "6a4773d59b05af746fec60bac513012b2c40ebc3d886080ec4b6d5fa39957574"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -60,7 +60,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "f48c5be616fa1302bacd6dd303d94ad3657c64771f63deaf4e74d623a2d97ff6"
+   "sha256": "3dbe83c81edd0b73c21e21634fdcfe0b0123ea90e3aa608d9ed1ef87b53ff20a"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "328399931e68241bdfcbb210dfe1e36b88d6aedf12429585766c021226ada26e"
+   "sha256": "55562bce620fffa33549a3a03cadd1c9bb605ff59ee44576ad2c65ea3e5da1b7"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "0f7b439478c6dadc173830011366e907558a3e1ef4df9d0f80d6f68f25de8ccc"
+   "sha256": "0a73a87cbd3e762a03d958fd2779b736c621e0b04869405c372471f320153aea"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,97 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "b46555aaa2329a961db611f44cbb5dbe41353569f4fa32234a43a456170ea286"
+   "sha256": "f97d285ea99a3d8b5581d6f9f18426e8d79ac556574c73eb72ca0bb51c457136"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 2,
-   "sha256": "f52dd456ceb3455c13f6ce924be7ab117a02b44effce4ae00607d0c1c97c50a2"
+   "kept": 3,
+   "sha256": "8010bf7e82440e6eed4630c6b24deb0e69f5b0d381e5306e74d588173c14bc59"
   }
  ],
  "items": [
+  {
+   "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+   "link": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-03T12:26:12Z",
+   "first_seen": "2026-12-03T13:35:16Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion",
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+   "link": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-03T12:20:44Z",
+   "first_seen": "2026-12-03T13:35:16Z",
+   "lanes": [
+    "capex",
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion"
+    ],
+    "politics": [
+     "grid connection"
+    ]
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Brazil's Serpro to invest $536m in two new data centers by 2028",
+   "link": "https://www.datacenterdynamics.com/en/news/serpro-will-invest-3-billion-in-two-new-data-centers-by-2028/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-03T12:10:46Z",
+   "first_seen": "2026-12-03T13:35:16Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "expansion",
+     "funding",
+     "investment",
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "AtlasEdge tops out Leverkusen data center, breaks ground in Vienna",
    "link": "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/",

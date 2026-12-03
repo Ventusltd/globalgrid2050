@@ -1,27 +1,27 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-02T14:38:49Z",
- "run_at": "2026-12-02T15:05:09Z",
+ "generated_at": "2026-12-03T19:06:28Z",
+ "run_at": "2026-12-03T19:27:54Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-02T14:31:32Z",
+   "collected_at": "2026-12-03T19:01:56Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-02T14:35:48Z",
-   "items": 191,
+   "collected_at": "2026-12-03T19:06:13Z",
+   "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-02T14:38:49Z",
-   "items": 18,
+   "collected_at": "2026-12-03T19:06:28Z",
+   "items": 19,
    "note": ""
   },
   "reviewed": {
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-02T15:00:04Z",
+   "collected_at": "2026-12-03T19:21:57Z",
    "items": 200,
    "note": ""
   }
@@ -54,9 +54,9 @@
   "with_recent_news": 9,
   "with_official": 49,
   "with_archive": 157,
-  "with_possible_recent_news": 4,
+  "with_possible_recent_news": 6,
   "items": {
-   "recent_news": 19,
+   "recent_news": 21,
    "official": 121,
    "archive": 365
   },
@@ -128,7 +128,7 @@
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 1,
    "error": ""
@@ -148,7 +148,7 @@
    "id": "energy-storage-news",
    "url": "https://www.energy-storage.news",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 2,
    "error": ""
@@ -170,7 +170,7 @@
    "status": "ok",
    "requests": 4,
    "failures": 0,
-   "items": 79,
+   "items": 80,
    "error": ""
   },
   {
@@ -210,7 +210,7 @@
    "status": "ok",
    "requests": 54,
    "failures": 0,
-   "items": 0,
+   "items": 1,
    "error": ""
   },
   {
@@ -228,10 +228,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 54,
-   "failures": 34,
-   "items": 19,
-   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "requests": 34,
+   "failures": 31,
+   "items": 17,
+   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {
@@ -381,6 +381,22 @@
    ],
    "archive": [
     {
+     "title": "Botley West’s planning consent deadline extended",
+     "link": "https://www.solarpowerportal.co.uk/solar-projects/botley-west-s-planning-consent-deadline-extended",
+     "publisher": "Solar Power Portal",
+     "date": "2026-09-03",
+     "year": 2026,
+     "tier": "archive",
+     "event": null,
+     "obtained": "fetched",
+     "source": "trade",
+     "family": "trade",
+     "collected_at": "2026-12-03T19:06:13Z",
+     "confidence": "possible",
+     "freshness": "older",
+     "basis": "Solar Power Portal feed archive: alias phrase 'Botley West' in title; kept as uncertain: a distinctive name in a planning or energy headline, but no solar term"
+    },
+    {
      "title": "Exam phase nears end for 840MW UK solar park",
      "link": "https://www.renews.biz/solar/exam-phase-nears-end-for-840mw-uk-solar-park/",
      "publisher": "reNEWS",
@@ -443,22 +459,6 @@
      "confidence": "confirmed",
      "freshness": "older",
      "basis": "Solar Power Portal feed archive: alias phrase 'Botley West' in title with capacity '840MW'"
-    },
-    {
-     "title": "Plans in for 840MW UK solar site",
-     "link": "https://www.renews.biz/solar/plans-in-for-840mw-uk-solar-site/",
-     "publisher": "reNEWS",
-     "date": "2024-11-15",
-     "year": 2024,
-     "tier": "archive",
-     "event": null,
-     "obtained": "fetched",
-     "source": "trade",
-     "family": "trade",
-     "collected_at": "2026-11-16T13:52:14Z",
-     "confidence": "possible",
-     "freshness": "older",
-     "basis": "reNEWS search: alias phrase 'Botley West' in the summary with county 'Oxfordshire'; the headline does not name the project"
     }
    ],
    "planning_file": {
@@ -2815,7 +2815,24 @@
    "alias": "West Burton Solar Project",
    "alias_standing": "confirmed",
    "tier": "official",
-   "recent_news": [],
+   "recent_news": [
+    {
+     "title": "Island Green Power secures £476m solar financing",
+     "link": "https://www.renews.biz/solar/island-green-power-secures-476m-solar-financing/",
+     "publisher": "reNEWS",
+     "date": "2026-12-03",
+     "year": 2026,
+     "tier": "recent_news",
+     "event": "financial_close",
+     "obtained": "fetched",
+     "source": "trade",
+     "family": "trade",
+     "collected_at": "2026-12-03T19:06:13Z",
+     "confidence": "possible",
+     "freshness": "recent",
+     "basis": "reNEWS feed: alias phrase 'West Burton' in the summary with developer 'Island Green'; the headline does not name the project"
+    }
+   ],
    "official": [
     {
      "title": "West Burton Solar Project: Correction of errors, Planning Act 2008",
@@ -3327,7 +3344,24 @@
    "alias": "Beacon Fen Energy Park",
    "alias_standing": "confirmed",
    "tier": "official",
-   "recent_news": [],
+   "recent_news": [
+    {
+     "title": "Legal challenge to second solar farm dropped",
+     "link": "https://www.bbc.co.uk/news/articles/c6742weep1n9o",
+     "publisher": "BBC News",
+     "date": "2026-12-03",
+     "year": 2026,
+     "tier": "recent_news",
+     "event": "legal_challenge",
+     "obtained": "fetched",
+     "source": "index",
+     "family": "bbc",
+     "collected_at": "2026-12-03T19:06:28Z",
+     "confidence": "possible",
+     "freshness": "recent",
+     "basis": "BBC News RSS: 'solar' in title, name 'Beacon Fen' in feed summary; county feed"
+    }
+   ],
    "official": [
     {
      "title": "Beacon Fen Energy Park: decision (stage: Post-decision)",

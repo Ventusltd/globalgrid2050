@@ -32,7 +32,7 @@ This statement describes the intended use and maturity of the maintained platfor
 | Solar Design | PV strings, DC and AC collection and system design exploration. |
 | BESS Design | Storage configuration, connection and system exploration. |
 | Grid Connections | Evidence-based connection screening; location is not available capacity. |
-| Contracts | Educational and preliminary drafting tools, subject to qualified legal review. |
+| Contracts | Commercial intelligence (including PipelineNews), legislation, tender and contractual knowledge, and educational drafting tools subject to qualified legal review. |
 | Financial Models | Illustrative feasibility and scenario modelling, not investment advice. |
 | Marketplace | Future open discovery catalogue for energy applications and contributions; no commercial exchange at present. |
 | VEDIC | Application discovery, assembly, execution and orchestration. |
@@ -40,6 +40,14 @@ This statement describes the intended use and maturity of the maintained platfor
 | OpenSea | Worldwide data acquisition with traceable provenance and open licence evidence. |
 
 The browser is the common access surface. Modules should be independently usable and interoperable, with stable identities, documented inputs/outputs and explicit versioned interfaces. Reuse existing modules and source repositories rather than duplicating them. Preserve the distinction between observed data, derived values, estimates, unknowns and approved engineering outputs.
+
+## Commentary — 3 December 2026: Contracts and commercial intelligence
+
+PipelineNews belongs within the **Contracts** area of the 2050 architecture, understood broadly as Contracts and Commercial Intelligence. It connects awareness of the renewable-energy project pipeline with the knowledge required to understand how projects may be developed, procured and delivered. Over time that category could bring together project and market intelligence, legislation and regulation, tender and contract-award intelligence, employer's requirements, EPC contracting and risk allocation, and developer/supplier due diligence.
+
+PipelineNews should remain an independently maintained application, with its own source repository, release history and direct public navigation. Its conceptual placement under Contracts does not require changing the original graphic, moving its code, hiding its present homepage entry or merging application release cycles. GridAtlas supplies the geographic context; the Grid Engine and specialist design tools support preliminary technical exploration. Contracts connects those insights to the questions of specification, delivery and responsibility.
+
+The catalogue is an educational research resource, not a commercial marketplace, a tender service, a legal opinion or an approved engineering tool. Existing licence rights remain unchanged. Future commercial activity would require a separate explicit decision and appropriate professional review.
 
 ## Long-horizon programme
 

@@ -12,9 +12,11 @@ This statement describes the intended use and maturity of the maintained platfor
 
 ## Concept screenshot
 
-![Browser-served energy application ecosystem concept — GridAtlas, SatNav, Compass, Grid Engine, Cable Design, Protection, Solar Design, BESS Design, Grid Connections, Contracts, Financial Models, Marketplace, VEDIC and Kuiper](app-store-concept.png)
+![GlobalGrid2050 — Global Energy Application Ecosystem: GridAtlas, SatNav, Compass, Grid Engine, Cable Design, Protection, Solar Design, BESS Design, Grid Connections, Contracts, Financial Models, Marketplace, VEDIC, Kuiper and OpenSea](app-store-concept-clean.png)
 
-*Concept shared on 2 December 2026; cropped and rendered in monochrome to preserve the application diagram without publishing private conversation details. This is a design vision, not a screenshot of a deployed or validated application catalogue.*
+*Owner-supplied architecture concept screenshot, 3 December 2026; cropped and converted to monochrome for repository publication. Illustrative long-term architecture, not current deployed or validated functionality. Open research and education platform; not intended for commercial use at present.*
+
+[Earlier concept screenshot (2 December 2026)](app-store-concept.png) — retained for historical continuity.
 
 ## Architecture and responsibilities
 

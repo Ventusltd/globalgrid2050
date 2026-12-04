@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-04T09:13:12Z",
+ "generated_at": "2026-12-04T19:47:03Z",
  "status": "ok",
  "counts": {
-  "items": 83,
-  "capex": 70,
-  "politics": 17,
+  "items": 84,
+  "capex": 71,
+  "politics": 18,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "4fd75c58663389363e16f364633358188306dbc9f483895781d4aba67473bb92"
+   "sha256": "3dc4c7dedeeedf1130b694e9e2fc7e7de4b2d2a3f34d9525306803f772c16b66"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 51,
+   "entries": 54,
    "kept": 0,
-   "sha256": "72a70fcccd01a62eab06de52db70bb45f6e5b22733f7acdb210569dcb3304fb8"
+   "sha256": "e8e2cc3302f1b403bb50eec09e5af9501faf16ae4aefac1cb4b15f77d2b79724"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 61,
+   "entries": 62,
    "kept": 0,
-   "sha256": "429ebf667f717b71d905e5dfe42a0b69756c5747fe4fc84a77e6a4d184d87005"
+   "sha256": "15e3a484f36019a89c23906322e6726c76006cc81b18edbc3926cd2c92a13b01"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "3749207ad3b742e87e5808fb083336edf6beacc1342cf14342a55a1fee4f954e"
+   "sha256": "98f837784440d3d23dd41a996788ca5a6b7e7afd416c3f0d309854d885d25396"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -60,7 +60,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "3dbe83c81edd0b73c21e21634fdcfe0b0123ea90e3aa608d9ed1ef87b53ff20a"
+   "sha256": "0421f1f94e9f7f7c5e1ff4768225721419bb377bd5d88c6391b2c37cc62b9ce4"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "3f6166381ffb335950f1d5bad5b1df9ae076d7d91ec4d48726535afaf19d9429"
+   "sha256": "4fe9ebb61f740d9d2c69133605162aeecef6378e0b774437055c5d7dcc86628e"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,46 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "fe473f6d0b10e45b584709890ea69c8711b7ab72336bdc8233a37fe676672dca"
+   "sha256": "59ef0892ce21e85ec8e982aa93006dd3c02f8342866495d1c55d32d18836b2d6"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 4,
-   "sha256": "6bf118907ac7a066524a71c44d956de0e9ebac519e8357ef2894c8aed38f45ed"
+   "kept": 1,
+   "sha256": "39e8e0ea6323c4ef081a2825b27726f38ce8da4eaa334054a5a25aec36bbca99"
   }
  ],
  "items": [
+  {
+   "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
+   "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-04T19:37:25Z",
+   "first_seen": "2026-12-04T19:47:03Z",
+   "lanes": [
+    "capex",
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre",
+     "hyperscale"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": [
+     "planning"
+    ]
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
    "link": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",

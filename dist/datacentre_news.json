@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-03T13:35:16Z",
+ "generated_at": "2026-12-04T09:13:12Z",
  "status": "ok",
  "counts": {
-  "items": 81,
-  "capex": 69,
-  "politics": 16,
+  "items": 83,
+  "capex": 70,
+  "politics": 17,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "c8713cef1aed127bd2a20a0360405936ba7ac28be346369dffb7960d37bcb756"
+   "sha256": "4fd75c58663389363e16f364633358188306dbc9f483895781d4aba67473bb92"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 56,
+   "entries": 51,
    "kept": 0,
-   "sha256": "59c28e71a7c6d3f7d3485a81506bd03d39ac74ab0291b689e1c6e28f533dd4bd"
+   "sha256": "72a70fcccd01a62eab06de52db70bb45f6e5b22733f7acdb210569dcb3304fb8"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 60,
+   "entries": 61,
    "kept": 0,
-   "sha256": "53ce8ed40c99daeef6cf47f4df44acc5b21685454d63b387f93eb1ff5689ec22"
+   "sha256": "429ebf667f717b71d905e5dfe42a0b69756c5747fe4fc84a77e6a4d184d87005"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "6a4773d59b05af746fec60bac513012b2c40ebc3d886080ec4b6d5fa39957574"
+   "sha256": "3749207ad3b742e87e5808fb083336edf6beacc1342cf14342a55a1fee4f954e"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "55562bce620fffa33549a3a03cadd1c9bb605ff59ee44576ad2c65ea3e5da1b7"
+   "sha256": "2432f81ee5f3f16865d9c54a6ff6411e83b93d9d51028e0a35da30051ced1d5b"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "0a73a87cbd3e762a03d958fd2779b736c621e0b04869405c372471f320153aea"
+   "sha256": "3f6166381ffb335950f1d5bad5b1df9ae076d7d91ec4d48726535afaf19d9429"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,67 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "f97d285ea99a3d8b5581d6f9f18426e8d79ac556574c73eb72ca0bb51c457136"
+   "sha256": "fe473f6d0b10e45b584709890ea69c8711b7ab72336bdc8233a37fe676672dca"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 3,
-   "sha256": "8010bf7e82440e6eed4630c6b24deb0e69f5b0d381e5306e74d588173c14bc59"
+   "kept": 4,
+   "sha256": "6bf118907ac7a066524a71c44d956de0e9ebac519e8357ef2894c8aed38f45ed"
   }
  ],
  "items": [
+  {
+   "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+   "link": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-03T15:50:32Z",
+   "first_seen": "2026-12-04T09:13:12Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "funding",
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+   "link": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-03T15:09:30Z",
+   "first_seen": "2026-12-04T09:13:12Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
    "link": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",

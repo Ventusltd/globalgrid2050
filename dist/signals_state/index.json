@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "index",
- "generated_at": "2026-12-03T19:06:28Z",
+ "generated_at": "2026-12-04T14:07:28Z",
  "items": [
   {
    "repd_ref": "8007",
@@ -217,8 +217,8 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 34,
-   "failures": 31,
+   "requests": 12,
+   "failures": 12,
    "items": 17,
    "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
@@ -240,28 +240,28 @@
   {
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "status": "ok",
-   "entries": 31,
+   "entries": 30,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "status": "ok",
-   "entries": 19,
+   "entries": 25,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "status": "ok",
-   "entries": 56,
+   "entries": 52,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -270,7 +270,7 @@
    "entries": 42,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -279,52 +279,52 @@
    "entries": 61,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
    "status": "ok",
-   "entries": 27,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
    "status": "ok",
-   "entries": 42,
+   "entries": 33,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "status": "ok",
-   "entries": 30,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
    "status": "ok",
-   "entries": 32,
+   "entries": 31,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -333,7 +333,7 @@
    "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -342,7 +342,7 @@
    "entries": 19,
    "solar": 1,
    "kept": 1,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -351,7 +351,7 @@
    "entries": 22,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -360,61 +360,61 @@
    "entries": 24,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "status": "ok",
-   "entries": 39,
+   "entries": 40,
    "solar": 1,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
    "status": "ok",
-   "entries": 26,
+   "entries": 25,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/beds_bucks_and_herts/rss.xml",
    "status": "ok",
-   "entries": 23,
+   "entries": 22,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
    "status": "ok",
-   "entries": 19,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml",
    "status": "ok",
-   "entries": 34,
+   "entries": 33,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
    "status": "ok",
-   "entries": 24,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -423,16 +423,16 @@
    "entries": 27,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -441,7 +441,7 @@
    "entries": 19,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -450,16 +450,16 @@
    "entries": 24,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/tyne_and_wear/rss.xml",
    "status": "ok",
-   "entries": 17,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -468,16 +468,16 @@
    "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml",
    "status": "ok",
-   "entries": 22,
+   "entries": 21,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -495,43 +495,43 @@
    "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cumbria/rss.xml",
    "status": "ok",
-   "entries": 23,
+   "entries": 25,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/merseyside/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 22,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
    "status": "ok",
-   "entries": 27,
+   "entries": 28,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/stoke_and_staffordshire/rss.xml",
    "status": "ok",
-   "entries": 29,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -540,7 +540,7 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -549,7 +549,7 @@
    "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -558,7 +558,7 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -567,43 +567,43 @@
    "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml",
    "status": "ok",
-   "entries": 20,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
    "status": "ok",
-   "entries": 41,
+   "entries": 33,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/north_east_orkney_and_shetland/rss.xml",
    "status": "ok",
-   "entries": 33,
+   "entries": 31,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/gloucestershire/rss.xml",
    "status": "ok",
-   "entries": 42,
+   "entries": 41,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -612,16 +612,16 @@
    "entries": 17,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -630,25 +630,25 @@
    "entries": 5,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/coventry_and_warwickshire/rss.xml",
    "status": "ok",
-   "entries": 26,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "status": "ok",
-   "entries": 24,
+   "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -657,7 +657,7 @@
    "entries": 24,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -666,43 +666,43 @@
    "entries": 41,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/hampshire/rss.xml",
    "status": "ok",
-   "entries": 41,
+   "entries": 40,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
    "status": "ok",
-   "entries": 26,
+   "entries": 27,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/berkshire/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 27,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -711,7 +711,7 @@
    "entries": 23,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -720,7 +720,7 @@
    "entries": 25,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -747,7 +747,7 @@
    "entries": 20,
    "solar": 1,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -756,7 +756,7 @@
    "entries": 20,
    "solar": 0,
    "kept": 0,
-   "newest": "2026-12-03",
+   "newest": "2026-12-04",
    "error": ""
   },
   {
@@ -770,30 +770,30 @@
   }
  ],
  "gdelt": {
-  "requests": 34,
-  "answered": 3,
-  "cache_hits": 84,
-  "http_429": 31,
+  "requests": 12,
+  "answered": 0,
+  "cache_hits": 82,
+  "http_429": 12,
   "errors": 0,
-  "empty": 2,
-  "articles": 2,
+  "empty": 0,
+  "articles": 0,
   "stopped": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run",
-  "window": "since 2017",
+  "window": "",
   "error_samples": [
    "HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   ],
-  "not_asked": 120,
-  "refused_queries": 15,
+  "not_asked": 133,
+  "refused_queries": 6,
   "dropped": {
    "no title or link": 0,
    "excluded source": 0,
    "exclude phrase": 0,
-   "headline has neither the name nor solar": 33,
+   "headline has neither the name nor solar": 28,
    "headline says solar but neither the name nor the county": 13,
    "headline names another of the 200": 0
   },
-  "projects_asked": 78,
-  "projects_with_articles": 19,
+  "projects_asked": 73,
+  "projects_with_articles": 17,
   "projects_with_kept": 4,
   "projects_with_strong": 3,
   "domains": [
@@ -831,54 +831,6 @@
    ]
   ],
   "per_project": {
-   "17699": {
-    "phrase": "Whitestone",
-    "returned": 2,
-    "kept": 0,
-    "strong": 0
-   },
-   "9226": {
-    "phrase": "Alaw Môn",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "20768": {
-    "phrase": "Dupplin",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8181": {
-    "phrase": "Haunton",
-    "returned": 1,
-    "kept": 0,
-    "strong": 0
-   },
-   "8227": {
-    "phrase": "Jericho Covert",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8411": {
-    "phrase": "Fen Lane Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8494": {
-    "phrase": "Warren",
-    "returned": 4,
-    "kept": 0,
-    "strong": 0
-   },
-   "8501": {
-    "phrase": "Horton Wood",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
    "7887": {
     "phrase": "Hasland",
     "returned": 0,
@@ -1295,6 +1247,24 @@
    },
    "4968": {
     "phrase": "Desborough Airfield",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "17699": {
+    "phrase": "Whitestone",
+    "returned": 2,
+    "kept": 0,
+    "strong": 0
+   },
+   "9226": {
+    "phrase": "Alaw Môn",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "20768": {
+    "phrase": "Dupplin",
     "returned": 0,
     "kept": 0,
     "strong": 0

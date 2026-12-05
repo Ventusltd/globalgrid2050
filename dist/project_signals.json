@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-05T14:38:14Z",
- "run_at": "2026-12-05T15:06:09Z",
+ "generated_at": "2026-12-05T23:23:25Z",
+ "run_at": "2026-12-05T23:41:08Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-05T14:30:52Z",
+   "collected_at": "2026-12-05T23:18:50Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-05T14:35:09Z",
+   "collected_at": "2026-12-05T23:23:06Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-05T14:38:14Z",
+   "collected_at": "2026-12-05T23:23:25Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-05T14:59:34Z",
+   "collected_at": "2026-12-05T23:36:00Z",
    "items": 200,
    "note": ""
   }
@@ -61,9 +61,9 @@
    "archive": 365
   },
   "planning_file": {
-   "verified_direct": 57,
-   "unverified_direct": 15,
-   "register_search": 128,
+   "verified_direct": 62,
+   "unverified_direct": 9,
+   "register_search": 129,
    "register_finder": 0
   }
  },
@@ -138,7 +138,7 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 7,
    "error": ""
@@ -168,7 +168,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 49,
+   "requests": 4,
    "failures": 0,
    "items": 80,
    "error": ""
@@ -188,7 +188,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -198,7 +198,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 47,
+   "requests": 2,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -210,7 +210,7 @@
    "status": "ok",
    "requests": 54,
    "failures": 0,
-   "items": 1,
+   "items": 0,
    "error": ""
   },
   {
@@ -228,10 +228,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 54,
-   "failures": 40,
-   "items": 17,
-   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "requests": 29,
+   "failures": 25,
+   "items": 9,
+   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {
@@ -4875,13 +4875,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "EN010122",
     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010122",
     "kind": "pins_project",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },
@@ -5019,13 +5019,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "EN010101",
     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010101",
     "kind": "pins_project",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },
@@ -5147,13 +5147,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "EN010155",
     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010155",
     "kind": "pins_project",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },
@@ -5308,13 +5308,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "EN010153",
     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010153",
     "kind": "pins_project",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },
@@ -5701,13 +5701,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (unverified link)",
+    "label": "planning file (verified link)",
     "link_type": "direct",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "EN010135",
     "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010135",
     "kind": "pins_project",
-    "verified": false,
+    "verified": true,
     "note": ""
    }
   },
@@ -5902,14 +5902,14 @@
    ],
    "archive": [],
    "planning_file": {
-    "label": "planning file (unverified link)",
-    "link_type": "direct",
+    "label": "planning register search",
+    "link_type": "search",
     "authority": "Planning Inspectorate (national infrastructure)",
     "reference": "26/00440/FUL",
-    "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/26/00440/FUL",
-    "kind": "pins_project",
+    "url": "https://national-infrastructure-consenting.planninginspectorate.gov.uk/project-search",
+    "kind": "search_page",
     "verified": false,
-    "note": ""
+    "note": "Search the register for 26/00440/FUL. The direct link did not answer (HTTP 404)."
    }
   },
   "19975": {

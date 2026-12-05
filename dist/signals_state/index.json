@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "index",
- "generated_at": "2026-12-05T14:38:14Z",
+ "generated_at": "2026-12-05T23:23:25Z",
  "items": [
   {
    "repd_ref": "8007",
@@ -201,7 +201,7 @@
    "status": "ok",
    "requests": 54,
    "failures": 0,
-   "items": 1,
+   "items": 0,
    "error": ""
   },
   {
@@ -217,10 +217,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 54,
-   "failures": 40,
-   "items": 17,
-   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "requests": 29,
+   "failures": 25,
+   "items": 9,
+   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "coverage": {
@@ -240,7 +240,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 27,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -249,7 +249,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "status": "ok",
-   "entries": 30,
+   "entries": 31,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -285,7 +285,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -303,7 +303,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 26,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -340,8 +340,8 @@
    "url": "https://feeds.bbci.co.uk/news/england/lincolnshire/rss.xml",
    "status": "ok",
    "entries": 19,
-   "solar": 1,
-   "kept": 1,
+   "solar": 0,
+   "kept": 0,
    "newest": "2026-12-05",
    "error": ""
   },
@@ -366,8 +366,8 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "status": "ok",
-   "entries": 43,
-   "solar": 1,
+   "entries": 36,
+   "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
    "error": ""
@@ -375,7 +375,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
    "status": "ok",
-   "entries": 24,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -384,7 +384,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/beds_bucks_and_herts/rss.xml",
    "status": "ok",
-   "entries": 29,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -393,7 +393,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
    "status": "ok",
-   "entries": 25,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -411,7 +411,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
    "status": "ok",
-   "entries": 29,
+   "entries": 20,
    "solar": 1,
    "kept": 0,
    "newest": "2026-12-05",
@@ -429,7 +429,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
    "status": "ok",
-   "entries": 19,
+   "entries": 18,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -546,7 +546,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/tayside_and_central/rss.xml",
    "status": "ok",
-   "entries": 23,
+   "entries": 24,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -582,7 +582,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
    "status": "ok",
-   "entries": 31,
+   "entries": 32,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -600,7 +600,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/gloucestershire/rss.xml",
    "status": "ok",
-   "entries": 35,
+   "entries": 37,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -618,7 +618,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 22,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -645,7 +645,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "status": "ok",
-   "entries": 21,
+   "entries": 22,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -654,7 +654,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
    "status": "ok",
-   "entries": 26,
+   "entries": 24,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -690,7 +690,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
    "status": "ok",
-   "entries": 28,
+   "entries": 29,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -708,7 +708,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/shropshire/rss.xml",
    "status": "ok",
-   "entries": 23,
+   "entries": 20,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -717,7 +717,7 @@
   {
    "url": "https://feeds.bbci.co.uk/news/england/dorset/rss.xml",
    "status": "ok",
-   "entries": 26,
+   "entries": 27,
    "solar": 0,
    "kept": 0,
    "newest": "2026-12-05",
@@ -770,37 +770,33 @@
   }
  ],
  "gdelt": {
-  "requests": 54,
-  "answered": 14,
-  "cache_hits": 78,
-  "http_429": 40,
+  "requests": 29,
+  "answered": 4,
+  "cache_hits": 81,
+  "http_429": 25,
   "errors": 0,
-  "empty": 14,
+  "empty": 4,
   "articles": 0,
-  "stopped": "time budget for GDELT reached; the rest are asked on later runs",
+  "stopped": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run",
   "window": "since 2017",
   "error_samples": [
    "HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   ],
-  "not_asked": 114,
-  "refused_queries": 19,
+  "not_asked": 128,
+  "refused_queries": 11,
   "dropped": {
    "no title or link": 0,
    "excluded source": 0,
    "exclude phrase": 0,
-   "headline has neither the name nor solar": 21,
-   "headline says solar but neither the name nor the county": 11,
+   "headline has neither the name nor solar": 9,
+   "headline says solar but neither the name nor the county": 9,
    "headline names another of the 200": 0
   },
-  "projects_asked": 80,
-  "projects_with_articles": 15,
-  "projects_with_kept": 4,
-  "projects_with_strong": 3,
+  "projects_asked": 71,
+  "projects_with_articles": 10,
+  "projects_with_kept": 2,
+  "projects_with_strong": 2,
   "domains": [
-   [
-    "edp24.co.uk",
-    5
-   ],
    [
     "heraldseries.co.uk",
     3
@@ -808,14 +804,6 @@
    [
     "oxfordmail.co.uk",
     3
-   ],
-   [
-    "eveningnews24.co.uk",
-    2
-   ],
-   [
-    "lynnnews.co.uk",
-    1
    ],
    [
     "northwichguardian.co.uk",
@@ -831,146 +819,14 @@
    ]
   ],
   "per_project": {
-   "9809": {
-    "phrase": "Gate Burton",
+   "6341": {
+    "phrase": "Milltown Airfield",
     "returned": 0,
     "kept": 0,
     "strong": 0
    },
-   "16063": {
-    "phrase": "Lime Down",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "12285": {
-    "phrase": "Hagshaw",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "11022": {
-    "phrase": "Mere Flats",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "14293": {
-    "phrase": "Houston Solar PV Farm and Energy Storage Facility",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "18477": {
-    "phrase": "Craigo Glenskinno",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "6012": {
-    "phrase": "Kells",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "9014": {
-    "phrase": "Soay Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8131": {
-    "phrase": "Skeeby",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "6383": {
-    "phrase": "Randolph",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "9586": {
-    "phrase": "Little Hale Fen",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "10523": {
-    "phrase": "Middle Road Farm Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "13969": {
-    "phrase": "Middle Road Farm Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "15149": {
-    "phrase": "Great North Road Solar and Biodiversity Park",
-    "returned": 1,
-    "kept": 0,
-    "strong": 0
-   },
-   "15866": {
-    "phrase": "Meridian Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "14806": {
-    "phrase": "One Earth",
-    "returned": 2,
-    "kept": 0,
-    "strong": 0
-   },
-   "7188": {
-    "phrase": "Sunnica",
-    "returned": 1,
-    "kept": 0,
-    "strong": 0
-   },
-   "12281": {
-    "phrase": "Tillbridge",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "15793": {
-    "phrase": "Green Hill Solar Farm",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "17494": {
-    "phrase": "East Pye",
-    "returned": 8,
-    "kept": 3,
-    "strong": 0
-   },
-   "17560": {
-    "phrase": "Droves",
-    "returned": 10,
-    "kept": 5,
-    "strong": 2
-   },
-   "15000": {
-    "phrase": "Peartree Hill",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8529": {
-    "phrase": "Burtree Lane",
-    "returned": 0,
-    "kept": 0,
-    "strong": 0
-   },
-   "8843": {
-    "phrase": "Moreton Lane",
+   "10800": {
+    "phrase": "Tregonning",
     "returned": 0,
     "kept": 0,
     "strong": 0
@@ -1307,6 +1163,84 @@
    },
    "20021": {
     "phrase": "Brailsford",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "9809": {
+    "phrase": "Gate Burton",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "16063": {
+    "phrase": "Lime Down",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "14293": {
+    "phrase": "Houston Solar PV Farm and Energy Storage Facility",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "12285": {
+    "phrase": "Hagshaw",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "18477": {
+    "phrase": "Craigo Glenskinno",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "11022": {
+    "phrase": "Mere Flats",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "8131": {
+    "phrase": "Skeeby",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "6012": {
+    "phrase": "Kells",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "6383": {
+    "phrase": "Randolph",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "9014": {
+    "phrase": "Soay Solar Farm",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "9586": {
+    "phrase": "Little Hale Fen",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "10523": {
+    "phrase": "Middle Road Farm Solar Farm",
+    "returned": 0,
+    "kept": 0,
+    "strong": 0
+   },
+   "13969": {
+    "phrase": "Middle Road Farm Solar Farm",
     "returned": 0,
     "kept": 0,
     "strong": 0

@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-12-05T14:35:09Z",
+ "generated_at": "2026-12-05T23:23:06Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -2011,7 +2011,7 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 7,
    "error": "",
@@ -2039,8 +2039,8 @@
      "newest": "2026-12-05"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": []
   },
@@ -2116,7 +2116,7 @@
      "url": "https://www.current-news.co.uk/?s=solar+farm",
      "status": "not search results (0 of 23 links say solar)",
      "content_type": "text/html",
-     "bytes": 518118,
+     "bytes": 515923,
      "results": 23,
      "dated": 0,
      "summaries": 0,
@@ -2148,7 +2148,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 49,
+   "requests": 4,
    "failures": 0,
    "items": 80,
    "error": "",
@@ -2176,8 +2176,8 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": []
   },
@@ -2234,7 +2234,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2262,8 +2262,8 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": []
   },
@@ -2271,7 +2271,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 47,
+   "requests": 2,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2297,8 +2297,8 @@
      "error": "refused by robots.txt"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
    "notes": []
   }

@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-12-05T00:03:28Z",
+ "generated_at": "2026-12-05T14:35:09Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -720,7 +720,7 @@
    "publisher": "reNEWS",
    "date": "2026-12-03",
    "family": "trade",
-   "basis": "reNEWS feed: alias phrase 'West Burton' in the summary with developer 'Island Green'; the headline does not name the project",
+   "basis": "reNEWS search: alias phrase 'West Burton' in the summary with developer 'Island Green'; the headline does not name the project",
    "confidence": "uncertain"
   },
   {
@@ -2011,7 +2011,7 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 7,
    "error": "",
@@ -2036,11 +2036,11 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-12-04"
+     "newest": "2026-12-05"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2116,12 +2116,12 @@
      "url": "https://www.current-news.co.uk/?s=solar+farm",
      "status": "not search results (0 of 23 links say solar)",
      "content_type": "text/html",
-     "bytes": 515851,
+     "bytes": 518118,
      "results": 23,
-     "dated": 1,
+     "dated": 0,
      "summaries": 0,
      "relevant": 0,
-     "sample": "ChargePoint reports improvements in Q3 financial results"
+     "sample": "Zapmap: UK cumulative public EV charger installations exceed 128,000"
     },
     {
      "route": "wp_search",
@@ -2148,7 +2148,7 @@
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 4,
+   "requests": 49,
    "failures": 0,
    "items": 80,
    "error": "",
@@ -2176,8 +2176,8 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2208,7 +2208,7 @@
      "url": "https://www.planningresource.co.uk/search?q=solar+farm",
      "status": "not search results (0 of 8 links say solar)",
      "content_type": "text/html",
-     "bytes": 42422,
+     "bytes": 41713,
      "results": 8,
      "dated": 0,
      "summaries": 0,
@@ -2234,7 +2234,7 @@
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2262,8 +2262,8 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   },
@@ -2271,7 +2271,7 @@
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 2,
+   "requests": 47,
    "failures": 0,
    "items": 0,
    "error": "",
@@ -2297,8 +2297,8 @@
      "error": "refused by robots.txt"
     }
    ],
-   "searched": 0,
-   "cached": 45,
+   "searched": 45,
+   "cached": 0,
    "skipped": 0,
    "notes": []
   }

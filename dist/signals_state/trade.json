@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-12-04T14:07:18Z",
+ "generated_at": "2026-12-05T00:03:28Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -2090,7 +2090,7 @@
    "requests": 7,
    "failures": 0,
    "items": 0,
-   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 22 links say solar); wp_search not JSON",
+   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 23 links say solar); wp_search not JSON",
    "route": "",
    "routes": [
     {
@@ -2114,14 +2114,14 @@
     {
      "route": "html",
      "url": "https://www.current-news.co.uk/?s=solar+farm",
-     "status": "not search results (0 of 22 links say solar)",
+     "status": "not search results (0 of 23 links say solar)",
      "content_type": "text/html",
-     "bytes": 517374,
-     "results": 22,
-     "dated": 0,
+     "bytes": 515851,
+     "results": 23,
+     "dated": 1,
      "summaries": 0,
      "relevant": 0,
-     "sample": "UK electric car share hits 34% in November, its highest since the ZEV mandate began"
+     "sample": "ChargePoint reports improvements in Q3 financial results"
     },
     {
      "route": "wp_search",
@@ -2208,7 +2208,7 @@
      "url": "https://www.planningresource.co.uk/search?q=solar+farm",
      "status": "not search results (0 of 8 links say solar)",
      "content_type": "text/html",
-     "bytes": 41713,
+     "bytes": 42422,
      "results": 8,
      "dated": 0,
      "summaries": 0,
@@ -2259,7 +2259,7 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-12-03"
+     "newest": "2026-12-04"
     }
    ],
    "searched": 0,

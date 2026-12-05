@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-04T14:07:28Z",
- "run_at": "2026-12-04T14:19:33Z",
+ "generated_at": "2026-12-05T00:03:42Z",
+ "run_at": "2026-12-05T00:31:10Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-04T14:03:01Z",
+   "collected_at": "2026-12-04T23:59:10Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-04T14:07:18Z",
+   "collected_at": "2026-12-05T00:03:28Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-04T14:07:28Z",
+   "collected_at": "2026-12-05T00:03:42Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-04T14:13:34Z",
+   "collected_at": "2026-12-05T00:25:08Z",
    "items": 200,
    "note": ""
   }
@@ -56,7 +56,7 @@
   "with_archive": 157,
   "with_possible_recent_news": 6,
   "items": {
-   "recent_news": 20,
+   "recent_news": 19,
    "official": 121,
    "archive": 365
   },
@@ -161,7 +161,7 @@
    "requests": 7,
    "failures": 0,
    "items": 0,
-   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 22 links say solar); wp_search not JSON"
+   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 23 links say solar); wp_search not JSON"
   },
   {
    "team": "trade",
@@ -228,10 +228,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 12,
-   "failures": 12,
+   "requests": 53,
+   "failures": 38,
    "items": 17,
-   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {
@@ -2489,22 +2489,6 @@
      "confidence": "possible",
      "freshness": "recent",
      "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
-    },
-    {
-     "title": "MP warns Norfolk facing a wall of solar farms across A47",
-     "link": "https://www.eveningnews24.co.uk/news/26523813.mp-warns-norfolk-facing-wall-solar-farms-across-a47/",
-     "publisher": "eveningnews24.co.uk",
-     "date": "2026-09-05",
-     "year": 2026,
-     "tier": "recent_news",
-     "event": null,
-     "obtained": "fetched",
-     "source": "index",
-     "family": "regional",
-     "collected_at": "2026-11-16T13:53:58Z",
-     "confidence": "possible",
-     "freshness": "recent",
-     "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
     }
    ],
    "official": [
@@ -2526,6 +2510,22 @@
     }
    ],
    "archive": [
+    {
+     "title": "MP warns Norfolk facing a wall of solar farms across A47",
+     "link": "https://www.eveningnews24.co.uk/news/26523813.mp-warns-norfolk-facing-wall-solar-farms-across-a47/",
+     "publisher": "eveningnews24.co.uk",
+     "date": "2026-09-05",
+     "year": 2026,
+     "tier": "archive",
+     "event": null,
+     "obtained": "fetched",
+     "source": "index",
+     "family": "regional",
+     "collected_at": "2026-11-16T13:53:58Z",
+     "confidence": "possible",
+     "freshness": "older",
+     "basis": "GDELT index, UK sources: phrase 'East Pye' and 'solar' in the article text per GDELT; headline says solar and Norfolk but not the name"
+    },
     {
      "title": "Norfolk solar summit planned amid solar farm applications",
      "link": "https://www.edp24.co.uk/news/26514613.norfolk-solar-summit-planned-amid-solar-farm-applications/",
@@ -2589,22 +2589,6 @@
      "confidence": "confirmed",
      "freshness": "older",
      "basis": "reNEWS search: alias phrase 'East Pye' in title with the full alias"
-    },
-    {
-     "title": "Consultation launched on updated plans for East Pye Solar",
-     "link": "https://www.dissexpress.co.uk/news/second-consultation-launched-over-plans-for-massive-solar-9422528",
-     "publisher": "Diss Express",
-     "date": "2025-06-23",
-     "year": 2025,
-     "tier": "archive",
-     "event": null,
-     "obtained": "reviewed",
-     "source": "reviewed",
-     "family": "regional",
-     "collected_at": "2026-11-14T12:00:00Z",
-     "confidence": "confirmed",
-     "freshness": "older",
-     "basis": "reviewed 2026-11-14"
     }
    ],
    "planning_file": {

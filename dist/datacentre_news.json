@@ -1,10 +1,10 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-04T19:47:03Z",
+ "generated_at": "2026-12-05T14:29:30Z",
  "status": "ok",
  "counts": {
-  "items": 84,
-  "capex": 71,
+  "items": 85,
+  "capex": 72,
   "politics": 18,
   "with_register_site": 1,
   "feeds_ok": 9,
@@ -28,7 +28,7 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "3dc4c7dedeeedf1130b694e9e2fc7e7de4b2d2a3f34d9525306803f772c16b66"
+   "sha256": "c8af2c50a2a97655e6d77553345631fca45c412022577fcabd6d4ad66b222fe5"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -36,7 +36,7 @@
    "status": "ok",
    "entries": 54,
    "kept": 0,
-   "sha256": "e8e2cc3302f1b403bb50eec09e5af9501faf16ae4aefac1cb4b15f77d2b79724"
+   "sha256": "2c8e55e4cda42c43c5af5244bee0d3016081c5a896b0c926e21f6b169f255f28"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "15e3a484f36019a89c23906322e6726c76006cc81b18edbc3926cd2c92a13b01"
+   "sha256": "69e80f50157ba1e1b970e9adeec223528e7d08ea2ffa94edf1fd2263a869059d"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "98f837784440d3d23dd41a996788ca5a6b7e7afd416c3f0d309854d885d25396"
+   "sha256": "c74bbf8febc0d4b2aa9f1e446d42207d867c0484ffe42af7f096e4a1546f77d3"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "4fe9ebb61f740d9d2c69133605162aeecef6378e0b774437055c5d7dcc86628e"
+   "sha256": "bef6344a3a75b135d66db51112e6cf4e40676f28f3f80eeda53d59a440612bfe"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,44 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "59ef0892ce21e85ec8e982aa93006dd3c02f8342866495d1c55d32d18836b2d6"
+   "sha256": "e0738582e7c30d29513734a11e765d2537e3436bb1f29016519147af0496dc80"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 1,
-   "sha256": "39e8e0ea6323c4ef081a2825b27726f38ce8da4eaa334054a5a25aec36bbca99"
+   "kept": 2,
+   "sha256": "622e0996cc8beb8c79933e3efbc8397fac20cc8fc9b6162c5840ab03828fc4b2"
   }
  ],
  "items": [
+  {
+   "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+   "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-05T06:00:38Z",
+   "first_seen": "2026-12-05T14:29:30Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "compute"
+    ],
+    "capex": [
+     "billion",
+     "expansion",
+     "funding"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
    "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",

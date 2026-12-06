@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-05T23:23:25Z",
- "run_at": "2026-12-05T23:41:08Z",
+ "generated_at": "2026-12-06T14:38:49Z",
+ "run_at": "2026-12-06T14:50:35Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-05T23:18:50Z",
+   "collected_at": "2026-12-06T14:31:47Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-05T23:23:06Z",
+   "collected_at": "2026-12-06T14:36:03Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-05T23:23:25Z",
+   "collected_at": "2026-12-06T14:38:49Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-05T23:36:00Z",
+   "collected_at": "2026-12-06T14:45:25Z",
    "items": 200,
    "note": ""
   }
@@ -61,8 +61,8 @@
    "archive": 365
   },
   "planning_file": {
-   "verified_direct": 62,
-   "unverified_direct": 9,
+   "verified_direct": 61,
+   "unverified_direct": 10,
    "register_search": 129,
    "register_finder": 0
   }
@@ -127,11 +127,11 @@
    "team": "trade",
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
-   "status": "ok",
-   "requests": 3,
+   "status": "partial",
+   "requests": 7,
    "failures": 0,
    "items": 1,
-   "error": ""
+   "error": "no search route usable: wp_posts HTTP 403; wp_rss HTTP 403; wp_rss HTTP 403; html HTTP 403; wp_search HTTP 403"
   },
   {
    "team": "trade",
@@ -148,7 +148,7 @@
    "id": "energy-storage-news",
    "url": "https://www.energy-storage.news",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 2,
    "error": ""
@@ -228,8 +228,8 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 29,
-   "failures": 25,
+   "requests": 14,
+   "failures": 13,
    "items": 9,
    "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
@@ -11125,13 +11125,13 @@
     }
    ],
    "planning_file": {
-    "label": "planning file (verified link)",
+    "label": "planning file (unverified link)",
     "link_type": "direct",
     "authority": "Thurrock",
     "reference": "21/00077/FUL",
     "url": "https://regs.thurrock.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=QN50FLQGFP500",
     "kind": "application",
-    "verified": true,
+    "verified": false,
     "note": ""
    }
   },

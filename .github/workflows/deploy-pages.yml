@@ -59,6 +59,7 @@ on:
       # energy-transition-simulator/ (v1 202609280014 on 28 September). It was not
       # listed, so its first push deployed nothing and served 404. Listed now.
       - 'energy-transition-simulator/**'
+      - 'scripts/check_grid_explorer_releases.py'
       - 'ventus/**'
       - 'why_ventusltd_building_globalgrid2050/**'
       # A new PipelineNews release is a directory under uk_renewables_pipeline.
@@ -151,6 +152,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      - name: Verify protected Grid Explorer releases
+        run: python3 scripts/check_grid_explorer_releases.py
       - name: Record deployed commit
         id: source
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

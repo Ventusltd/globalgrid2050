@@ -1,6 +1,6 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-06T14:30:46Z",
+ "generated_at": "2026-12-06T23:27:06Z",
  "status": "ok",
  "counts": {
   "items": 85,
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "2513570b787770b591d84d5d6b6292f9d40bee55189579e764c400e53a7c0246"
+   "sha256": "f72f9235179b2d876c255114ce8be62cd2fc32a3f14d86ee649a4ba2cb927a98"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 54,
+   "entries": 55,
    "kept": 0,
-   "sha256": "4b64c4c483990fc37c07605f04c1acec9ccd73db0f0ccdfa9d797e7f9338e512"
+   "sha256": "2adf44aec56f112c0ec6590820b116307d88d00c7ac253c55da3075e12c98c91"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "ae27bc952a4b4317f8cfaf4dc2cd9d15a11f8aa4731d35bf547151892e198446"
+   "sha256": "d1b05252f668441db0d6cee6f9f77c2d28714336ee4c73666b70319829224bcd"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "043e5c710dcd9ef9764706301cfabc40c56c61d0d7d14f5a0a6a87bd68fe05c0"
+   "sha256": "4ef04e8ad04b68fdef3cd179ed5f8fd3ea3fdc1ee27d6e2db7c7eaedee5279d8"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "bef6344a3a75b135d66db51112e6cf4e40676f28f3f80eeda53d59a440612bfe"
+   "sha256": "01ae582bcb552ea15bd41ed0125de87416ab5f9cafbb6f175d882ecaeeac6b46"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,7 +84,7 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "a5f49dd66dc5b72c76ef0e4a7caee91332d95de0e616a1fcd25c26ce3b3ca43b"
+   "sha256": "307f7378f7060cea906c13095fc814e041a7ab392d3fd374222170255e859b64"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",

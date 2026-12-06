@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-12-06T14:36:03Z",
+ "generated_at": "2026-12-06T23:32:30Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -1973,42 +1973,24 @@
   {
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
-   "status": "partial",
-   "requests": 7,
+   "status": "ok",
+   "requests": 48,
    "failures": 0,
    "items": 1,
-   "error": "no search route usable: wp_posts HTTP 403; wp_rss HTTP 403; wp_rss HTTP 403; html HTTP 403; wp_search HTTP 403",
-   "route": "",
+   "error": "",
+   "route": "wp_posts /wp-json/wp/v2/posts?search={q}&per_page=20&orderby=relevance&_fields=title,link,date,excerpt",
    "routes": [
     {
      "route": "wp_posts",
      "url": "https://www.pv-tech.org/wp-json/wp/v2/posts?search=solar+farm&per_page=20&orderby=relevance&_fields=title,link,date,excerpt",
-     "status": "failed",
-     "error": "HTTP 403"
-    },
-    {
-     "route": "wp_rss",
-     "url": "https://www.pv-tech.org/?s=solar+farm&feed=rss2",
-     "status": "failed",
-     "error": "HTTP 403"
-    },
-    {
-     "route": "wp_rss",
-     "url": "https://www.pv-tech.org/feed/?s=solar+farm",
-     "status": "failed",
-     "error": "HTTP 403"
-    },
-    {
-     "route": "html",
-     "url": "https://www.pv-tech.org/?s=solar+farm",
-     "status": "failed",
-     "error": "HTTP 403"
-    },
-    {
-     "route": "wp_search",
-     "url": "https://www.pv-tech.org/wp-json/wp/v2/search?search=solar+farm&per_page=20",
-     "status": "failed",
-     "error": "HTTP 403"
+     "status": "ok",
+     "content_type": "application/json",
+     "bytes": 8664,
+     "results": 20,
+     "dated": 20,
+     "summaries": 20,
+     "relevant": 20,
+     "sample": "Southern Power starts commercial operations at second phase of Millers Branch solar farm, signs seven-party VPPA"
     }
    ],
    "feeds": [
@@ -2020,7 +2002,7 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 0,
+   "searched": 45,
    "cached": 0,
    "skipped": 0,
    "notes": []
@@ -2066,7 +2048,7 @@
    "id": "energy-storage-news",
    "url": "https://www.energy-storage.news",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 2,
    "error": "",
@@ -2094,10 +2076,12 @@
      "newest": "2026-12-04"
     }
    ],
-   "searched": 45,
-   "cached": 0,
+   "searched": 0,
+   "cached": 45,
    "skipped": 0,
-   "notes": []
+   "notes": [
+    "robots.txt www.energy-storage.news: HTTP 403 (treated as no rules)"
+   ]
   },
   {
    "id": "current",
@@ -2189,7 +2173,7 @@
      "status": "ok",
      "entries": 30,
      "matched": 1,
-     "newest": "2026-12-04"
+     "newest": "2026-12-06"
     }
    ],
    "searched": 0,

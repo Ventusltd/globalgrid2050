@@ -51,6 +51,23 @@
     {
       "path": "energy-transition-simulator/202610290235",
       "tree": "33022570ae451124e85643d8b03ef7d72e11f17f"
+    },
+    {
+      "path": "energy-transition-simulator/202612062324",
+      "tree": "24cb7c180b0973187bff646eab857ff649ee999d"
     }
-  ]
+  ],
+  "new_release": {
+    "path": "energy-transition-simulator/202612062324",
+    "parent": "202609282123",
+    "merged_in": "f8b040f8f300674eca35373cc7097b68981266b0",
+    "change": "GridAtlas data base moved to https://gridatlas.globalgrid2050.com/atlas/releases/202608300453-atlas-v9/data in six places; pylons-real.js shows a failed line load in plain words. Every other file identical to 202609282123.",
+    "pointer": {
+      "latest_previous": "202609282123",
+      "latest_current": "202612062324",
+      "homepage_previous": "202609282123",
+      "homepage_proposed": "202612062324 (globalgrid2050 PR #255, not merged)"
+    },
+    "evidence": "Headless Chromium 390x844, network routed locally: September build 0 lines and 0 pylons when the old address fails; new build loads 6227/2935/4106 lines and draws towers each === a GridAtlas vertex; plain message when GridAtlas is unreachable. Not yet seen on a physical phone or in WebKit."
+  }
 }

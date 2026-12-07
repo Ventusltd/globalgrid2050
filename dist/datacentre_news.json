@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-06T23:27:06Z",
+ "generated_at": "2026-12-07T17:12:55Z",
  "status": "ok",
  "counts": {
-  "items": 85,
-  "capex": 72,
-  "politics": 18,
+  "items": 91,
+  "capex": 77,
+  "politics": 19,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "f72f9235179b2d876c255114ce8be62cd2fc32a3f14d86ee649a4ba2cb927a98"
+   "sha256": "bba1e912b98dd95744342c5f81ba69fed5462f4fe913a6d108ac39ece757fcac"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 55,
+   "entries": 50,
    "kept": 0,
-   "sha256": "2adf44aec56f112c0ec6590820b116307d88d00c7ac253c55da3075e12c98c91"
+   "sha256": "368f240f3238772af622ff147f515bf36a489b140957e68f91065296c916d25c"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "d1b05252f668441db0d6cee6f9f77c2d28714336ee4c73666b70319829224bcd"
+   "sha256": "c7fdb1bccdceb52c4e8a1befaa0b4021c5ddb31bd53534ca2a6dedeaac3c5655"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "4ef04e8ad04b68fdef3cd179ed5f8fd3ea3fdc1ee27d6e2db7c7eaedee5279d8"
+   "sha256": "4c484ed067dcc5bfec69e0482833c04f19ccd38ffce25d5572ee7293fa2b8ece"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "2432f81ee5f3f16865d9c54a6ff6411e83b93d9d51028e0a35da30051ced1d5b"
+   "sha256": "b200e8394b3c6a489d4d1f9e621859e72a21d7c837dc0d46c9b55e7981b80a9b"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "01ae582bcb552ea15bd41ed0125de87416ab5f9cafbb6f175d882ecaeeac6b46"
+   "sha256": "7752a8a213a56bca4dc1aac997efa89e08912d363a121809ea341a47517fa934"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,186 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "307f7378f7060cea906c13095fc814e041a7ab392d3fd374222170255e859b64"
+   "sha256": "da55306e9df7a02ad1f0be805bcb69ea752644748fee1bbec98cf8ee85745ae1"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 2,
-   "sha256": "c34e4378f665a55aaefe699b38c24cf4aa94b1c931619a7fcd24dc9ce3ed88e0"
+   "kept": 6,
+   "sha256": "b58d928e4776c2c45d20a467137308ac622c6cd8ef1759ac243029ed50c1a2a7"
   }
  ],
  "items": [
+  {
+   "title": "NTT Data turns to debt and equity markets to fund data center projects",
+   "link": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T16:52:54Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre",
+     "register site"
+    ],
+    "capex": [
+     "build",
+     "funding"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-b4860bec5692de28",
+     "name": "NTT",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-c449e8a62b5e4be1",
+     "name": "NTT Slough",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-d2ac826706ed0eef",
+     "name": "NTT London 1",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    }
+   ],
+   "site_matches": 3
+  },
+  {
+   "title": "Koç to acquire majority stake in data center cooling company Güntner",
+   "link": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T15:50:33Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Nebius adds ex-Vantage duo to data center leadership team",
+   "link": "https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T15:39:29Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "expansion"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+   "link": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T15:15:28Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining",
+   "link": "https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T14:23:24Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "UK gov’t to purchase £146.8m worth of chips from Fractile, Lumai, and Olix for AI supercomputer",
+   "link": "https://www.datacenterdynamics.com/en/news/uk-govt-to-purchase-1468m-worth-of-chips-from-fractile-lumai-and-olix-for-ai-supercomputer/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T11:39:12Z",
+   "first_seen": "2026-12-07T17:12:55Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "compute"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
    "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",

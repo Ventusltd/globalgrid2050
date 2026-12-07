@@ -10,3 +10,7 @@ A new dated release, 202612062324, was added (PR #254, merge f8b040f8) as a chil
 ## Appended 7 December 2026: 202612070054 (candidate)
 
 202612070054 is a dated child of 202612062324, which is unchanged. It fixes walk mode's bugs from GE-WALK-STUDY.md. It also lets Drone View open the walk at a place and heading (walk=1, bearing) and offers a way back (back, estate hosts only). Its tree identity is appended to protected-releases.json. latest/ and the homepage still open 202612062324; promoting the candidate is a separate, tested step.
+
+## Appended 7 December 2026: 202612070220 (candidate)
+
+202612070220 is a dated child of 202612070054, which is unchanged. Only mod/walk-fps.js and mod/substations.js differ. It continues the walk-mode work: the walker stops by the clock after a lifted or cancelled touch, the eye stays at 1.7 m at every look angle, leaving first person returns to the view walked in from, designs, table models, substation fences and pylon legs are solid, and a line under the cross gives the nearest pylon and substation with voltage, straight-line distance and direction. One behaviour is narrower and declared: on a tall phone the look now stops at about 62 degrees from straight down (65 on 430x932) instead of 55, because below that MapLibre 4 can only lift the camera, not tilt it; the nearest ground in view moves from 1.58 m to 1.65 m ahead. Its tree identity is appended to protected-releases.json. latest/ and the homepage still open 202612062324.

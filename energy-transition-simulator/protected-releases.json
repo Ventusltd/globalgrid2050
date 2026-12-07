@@ -55,6 +55,10 @@
     {
       "path": "energy-transition-simulator/202612062324",
       "tree": "24cb7c180b0973187bff646eab857ff649ee999d"
+    },
+    {
+      "path": "energy-transition-simulator/202612070054",
+      "tree": "a1360ddfab9ed5e3e9705237d169ef6459ac1491"
     }
   ],
   "new_release": {
@@ -69,5 +73,16 @@
       "homepage_proposed": "202612062324 (globalgrid2050 PR #255, not merged)"
     },
     "evidence": "Headless Chromium 390x844, network routed locally: September build 0 lines and 0 pylons when the old address fails; new build loads 6227/2935/4106 lines and draws towers each === a GridAtlas vertex; plain message when GridAtlas is unreachable. Not yet seen on a physical phone or in WebKit."
+  },
+  "walk_fix_release": {
+    "path": "energy-transition-simulator/202612070054",
+    "parent": "202612062324",
+    "status": "candidate",
+    "change": "Walk mode fixes from GE-WALK-STUDY (TF4's control fixes, TF20's unknown ground, GE1's loop, view buttons, info, handlers, joystick cancel) and walk=1, bearing and a checked back link for Drone View's Walk here. Every other file is identical to 202612062324.",
+    "pointer": {
+      "latest": "202612062324 (unchanged)",
+      "homepage": "202612062324 (unchanged)"
+    },
+    "evidence": "Headless Chromium 390x844 with touch, network routed locally, the same probes against 202612062324 (brun run 6, GE1): the candidate passes A, B, C, D, E and G, and the served build shows each fault. walk=1 and back: brun run 7. Not seen in WebKit or on a physical phone."
   }
 }

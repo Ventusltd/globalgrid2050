@@ -1,0 +1,14 @@
+# Homepage restore point V180
+
+Source domain main: ed931eb (PR #259 merged after the measurement run; it changed only energy-transition-simulator/ files, no homepage file). This restore point follows homepage_v179 (PR #255). It supersedes draft PR #257's V180, which was never merged; the snapshot is the same root.
+Previous owner bundle: b02484f818eb3e9d6b5494c274814b8236283a0e (PR #255's pin, still the pin on main).
+Snapshot: homepage_v180.html, the root that scripts/import_homepage_owner.py assembles from the prior pin b02484f (all seven hashes verified from raw.githubusercontent.com).
+Prior owner pin retained in homepage_v180-owner.json (byte for byte the catalogue/homepage-owner.json on main).
+Restore-point measurement workflow: https://github.com/Ventusltd/globalgrid2050/actions/runs/47740461684 (dispatched on main 1c917b24 at 03:09:54Z, before this edit: success).
+Folder file count before change: 326 files.
+Lines: 73; words: 4490; characters: 71516; bytes: 71532.
+SHA-256: 696d7c1e1cd8395131a3fec23eb6a3598c88b92075c283f9c2a5e2c4db269f13.
+Intention: owner addendum 60 (7 December 2026: a designed, frozen version of Drone View published by 04:00Z). Drone View (section 14) gets its next version, Drone View 5, release 20261207-drone-view-5: generation 202612070246-a6ce9a7 (Drone View tree of cosmic 9f1d886), made live at https://code.globalgrid2050.com/explore-code/pilot/ by the pointer commit cosmic 5e6c11a (fast deploy 03:13:57Z; the served build.json read back by GitHub's runners in Chromium and WebKit at 03:19Z), promoted with releases.py and a reason. Drone View 4 (20261206-drone-view-4, listed by draft PR #257's owner commit a5d2182, which this pin includes) and the 5 and 6 December releases are retained. Every other section, link and release unchanged.
+Owner bundle: ab444a6bc84adc6d59d51eaefa94d2669c835d2f (homepage commit ab444a6 on top of a5d2182, on top of b02484f). Seven files rehashed; two changed against the prior pin (index.html from a5d2182's sentence, data/homepage.json), five unchanged. Importer run against the new pin: all seven hashes verified; assembled root 73 lines, 71720 bytes, SHA-256 cee5bbfb60b692b254d8c9d6891dad265f03b9506a639bffc353d398d7d2a2ce (the same root as #257's, because index.html did not change in ab444a6); homepage-shell/data/homepage.json SHA-256 24052c5291b17daa18a048068661465e7949cc97ca8255b074c529fe6db5c6a9.
+Not done here: exact served-byte verification after Pages deploys (this machine's proxy refuses globalgrid2050.com, and its page-fetch tool needs an approval nobody could give tonight) and a browser check of the homepage. For the merger: after the deploy, compare the served root's SHA-256 with cee5bbfb... and homepage-shell/data/homepage.json with 24052c52....
+Rollback: restore homepage_v180-owner.json as catalogue/homepage-owner.json (or revert this commit), deploy through the existing importer and Pages process, compare the root with homepage_v180.html.

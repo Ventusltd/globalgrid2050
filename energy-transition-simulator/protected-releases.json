@@ -1,0 +1,56 @@
+{
+  "schema": "grid-explorer.immutable-release-trees.v1",
+  "baseline_commit": "bec6cdd6af5aa0fa7a8c7abaf3a1f57dfbe851bc",
+  "operative_release": "202609282123",
+  "candidate_release": "202610290235",
+  "releases": [
+    {
+      "path": "energy-transition-simulator/202609280014",
+      "tree": "29ca16a0bf94db79b5c941d0611bc6b5f01641e4"
+    },
+    {
+      "path": "energy-transition-simulator/202609280103",
+      "tree": "b73eeac4743de494e3c9b9ca1edc61ebd1489a61"
+    },
+    {
+      "path": "energy-transition-simulator/202609280202",
+      "tree": "cd992faf52070d2b6eb55e316a89bbe35817b91d"
+    },
+    {
+      "path": "energy-transition-simulator/202609280259",
+      "tree": "02b0c210055a453da17bce220376ccdeecdd7120"
+    },
+    {
+      "path": "energy-transition-simulator/202609280340",
+      "tree": "7944180bca6f87abf7abfe9695cddba8db986d94"
+    },
+    {
+      "path": "energy-transition-simulator/202609281150",
+      "tree": "9d58564be40d09aad8a5be1bc80782d703893974"
+    },
+    {
+      "path": "energy-transition-simulator/202609281221",
+      "tree": "eb29d834377845e71812657200d9b22112955999"
+    },
+    {
+      "path": "energy-transition-simulator/202609281243",
+      "tree": "52fd5704358bed5eaa09d55881dda9f7017b277d"
+    },
+    {
+      "path": "energy-transition-simulator/202609281254",
+      "tree": "29433998e2f670c6bdf57fd5349307f0d288d1a4"
+    },
+    {
+      "path": "energy-transition-simulator/202609281316",
+      "tree": "29433998e2f670c6bdf57fd5349307f0d288d1a4"
+    },
+    {
+      "path": "energy-transition-simulator/202609282123",
+      "tree": "9ff4a832e9940e677de2e64365c5ec8c949746bf"
+    },
+    {
+      "path": "energy-transition-simulator/202610290235",
+      "tree": "33022570ae451124e85643d8b03ef7d72e11f17f"
+    }
+  ]
+}

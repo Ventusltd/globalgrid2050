@@ -1,0 +1,33 @@
+name: Grid Explorer immutable releases
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preserve-grid-explorer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/check_grid_explorer_releases.py
+      - name: Refuse changes to any previously published dated directory
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+          base = os.environ["BASE"]
+          rows = subprocess.check_output(["git", "ls-tree", base + ":energy-transition-simulator"], text=True).splitlines()
+          for row in rows:
+              meta, name = row.split("\t", 1)
+              if not re.fullmatch(r"\d{12}", name):
+                  continue
+              old = meta.split()[2]
+              p = subprocess.run(["git", "rev-parse", "HEAD:energy-transition-simulator/" + name], text=True, capture_output=True)
+              if p.returncode or p.stdout.strip() != old:
+                  raise SystemExit("Previously published release changed: " + name)
+          PY

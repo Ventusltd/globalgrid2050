@@ -1,24 +1,24 @@
 {
  "schema": "globalgrid2050.news.pipeline-headlines.v1",
- "generated_at": "2026-12-06T22:55:12Z",
+ "generated_at": "2026-12-07T16:07:01Z",
  "status": "partial",
  "counts": {
-  "items": 149,
+  "items": 151,
   "with_possible_match": 3,
   "feeds_ok": 67,
   "feeds_failed": 2,
   "by_category": {
-   "planning_decision": 9,
+   "planning_decision": 10,
    "consent": 5,
    "refusal": 2,
    "dco": 6,
-   "finance": 30,
+   "finance": 29,
    "construction": 7,
    "energisation": 2,
    "grid": 5,
    "policy": 26,
-   "datacentre": 36,
-   "other": 21
+   "datacentre": 37,
+   "other": 22
   }
  },
  "limits": {
@@ -31,25 +31,25 @@
    "url": "https://feeds.bbci.co.uk/news/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 31,
+   "entries": 34,
    "kept": 0,
-   "newest": "2026-12-06T21:45:56Z"
+   "newest": "2026-12-07T15:56:57Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 31,
+   "entries": 26,
    "kept": 0,
-   "newest": "2026-12-06T20:36:16Z"
+   "newest": "2026-12-07T15:03:35Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 55,
-   "kept": 1,
-   "newest": "2026-12-06T18:46:09Z"
+   "entries": 50,
+   "kept": 0,
+   "newest": "2026-12-07T15:36:27Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -57,23 +57,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "newest": "2026-12-06T10:17:43Z"
+   "newest": "2026-12-07T10:47:52Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "source": "BBC News",
    "status": "ok",
    "entries": 42,
-   "kept": 0,
-   "newest": "2026-12-06T09:49:06Z"
+   "kept": 2,
+   "newest": "2026-12-07T15:56:02Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
    "entries": 62,
-   "kept": 1,
-   "newest": "2026-12-06T15:00:43Z"
+   "kept": 0,
+   "newest": "2026-12-07T15:03:35Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
@@ -81,95 +81,95 @@
    "status": "ok",
    "entries": 24,
    "kept": 0,
-   "newest": "2026-12-06T21:31:26Z"
+   "newest": "2026-12-07T16:04:58Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 36,
+   "entries": 33,
    "kept": 0,
-   "newest": "2026-12-06T20:19:00Z"
+   "newest": "2026-12-07T15:37:19Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 31,
+   "entries": 34,
    "kept": 0,
-   "newest": "2026-12-06T21:46:44Z"
+   "newest": "2026-12-07T15:57:22Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 35,
+   "entries": 41,
    "kept": 0,
-   "newest": "2026-12-06T20:16:47Z"
+   "newest": "2026-12-07T14:58:21Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 28,
+   "entries": 27,
    "kept": 0,
-   "newest": "2026-12-06T19:15:41Z"
+   "newest": "2026-12-07T13:59:19Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/lincolnshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 19,
+   "entries": 22,
    "kept": 0,
-   "newest": "2026-12-06T21:16:34Z"
+   "newest": "2026-12-07T15:18:48Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
    "source": "BBC News",
    "status": "ok",
    "entries": 22,
-   "kept": 3,
-   "newest": "2026-12-06T18:49:44Z"
+   "kept": 2,
+   "newest": "2026-12-07T10:19:06Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/suffolk/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 18,
+   "entries": 23,
    "kept": 1,
-   "newest": "2026-12-06T07:47:43Z"
+   "newest": "2026-12-07T15:12:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 23,
+   "entries": 21,
    "kept": 1,
-   "newest": "2026-12-06T12:03:42Z"
+   "newest": "2026-12-07T15:29:32Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 35,
+   "entries": 40,
    "kept": 0,
-   "newest": "2026-12-06T22:13:53Z"
+   "newest": "2026-12-07T15:52:04Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 24,
+   "entries": 25,
    "kept": 0,
-   "newest": "2026-12-06T16:58:04Z"
+   "newest": "2026-12-07T13:01:28Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/essex/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 20,
+   "entries": 21,
    "kept": 1,
-   "newest": "2026-12-06T22:13:53Z"
+   "newest": "2026-12-07T14:43:07Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
@@ -177,15 +177,15 @@
    "status": "ok",
    "entries": 19,
    "kept": 0,
-   "newest": "2026-12-06T22:13:53Z"
+   "newest": "2026-12-07T16:04:58Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 19,
+   "entries": 23,
    "kept": 0,
-   "newest": "2026-12-06T18:07:32Z"
+   "newest": "2026-12-07T15:15:18Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
@@ -193,15 +193,15 @@
    "status": "ok",
    "entries": 17,
    "kept": 0,
-   "newest": "2026-12-06T07:05:44Z"
+   "newest": "2026-12-07T14:53:50Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/somerset/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 36,
+   "entries": 38,
    "kept": 0,
-   "newest": "2026-12-06T14:15:52Z"
+   "newest": "2026-12-07T16:02:56Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/gloucestershire/rss.xml",
@@ -209,7 +209,7 @@
    "status": "ok",
    "entries": 37,
    "kept": 0,
-   "newest": "2026-12-06T12:28:37Z"
+   "newest": "2026-12-07T13:00:49Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/wiltshire/rss.xml",
@@ -217,7 +217,7 @@
    "status": "ok",
    "entries": 32,
    "kept": 0,
-   "newest": "2026-12-06T16:27:09Z"
+   "newest": "2026-12-07T16:02:56Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/york_and_north_yorkshire/rss.xml",
@@ -225,7 +225,7 @@
    "status": "ok",
    "entries": 19,
    "kept": 0,
-   "newest": "2026-12-06T14:12:21Z"
+   "newest": "2026-12-07T15:08:18Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/humberside/rss.xml",
@@ -233,15 +233,15 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-12-06T19:42:03Z"
+   "newest": "2026-12-07T06:05:00Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/northamptonshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 17,
+   "entries": 20,
    "kept": 0,
-   "newest": "2026-12-06T22:13:53Z"
+   "newest": "2026-12-07T16:00:04Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
@@ -249,23 +249,23 @@
    "status": "ok",
    "entries": 22,
    "kept": 0,
-   "newest": "2026-12-06T22:13:53Z"
+   "newest": "2026-12-07T15:00:24Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/hereford_and_worcester/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 24,
+   "entries": 29,
    "kept": 0,
-   "newest": "2026-12-06T14:06:13Z"
+   "newest": "2026-12-07T15:47:37Z"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/england/shropshire/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 19,
+   "entries": 22,
    "kept": 0,
-   "newest": "2026-12-06T07:10:13Z"
+   "newest": "2026-12-07T15:01:10Z"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=planning-inspectorate",
@@ -297,7 +297,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-12-05T09:00:03Z"
+   "newest": "2026-12-07T14:58:57Z"
   },
   {
    "url": "https://www.energy-storage.news/feed/",
@@ -305,7 +305,7 @@
    "status": "ok",
    "entries": 300,
    "kept": 4,
-   "newest": "2026-12-04T16:01:05Z"
+   "newest": "2026-12-07T12:57:58Z"
   },
   {
    "url": "https://www.pv-tech.org/feed/",
@@ -313,7 +313,7 @@
    "status": "ok",
    "entries": 300,
    "kept": 1,
-   "newest": "2026-12-04T12:40:10Z"
+   "newest": "2026-12-07T15:05:30Z"
   },
   {
    "url": "https://feeds.feedburner.com/Renews-RenewableEnergyNews",
@@ -321,7 +321,7 @@
    "status": "ok",
    "entries": 30,
    "kept": 1,
-   "newest": "2026-12-06T19:52:41Z"
+   "newest": "2026-12-07T14:15:54Z"
   },
   {
    "url": "https://www.offshorewind.biz/feed/",
@@ -335,7 +335,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-12-06T14:01:00Z"
+   "newest": "2026-12-07T14:00:27Z"
   },
   {
    "url": "https://www.theguardian.com/environment/windpower/rss",
@@ -351,7 +351,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-12-04T13:31:00Z"
+   "newest": "2026-12-07T11:47:00Z"
   },
   {
    "url": "https://www.constructionenquirer.com/feed/",
@@ -367,31 +367,31 @@
    "status": "ok",
    "entries": 20,
    "kept": 1,
-   "newest": "2026-12-04T12:58:35Z"
+   "newest": "2026-12-07T12:42:13Z"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 0,
-   "newest": "2026-12-06T11:00:36Z"
+   "kept": 1,
+   "newest": "2026-12-07T16:00:00Z"
   },
   {
    "url": "https://datacentrereview.com/feed/",
    "source": "Data Centre Review",
    "status": "ok",
    "entries": 20,
-   "kept": 2,
-   "newest": "2026-12-04T08:00:00Z"
+   "kept": 1,
+   "newest": "2026-12-07T08:00:00Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/technology/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 11,
+   "entries": 20,
    "kept": 1,
-   "newest": "2026-12-06T22:46:00Z"
+   "newest": "2026-12-07T15:57:11Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/markets/news.rss",
@@ -399,15 +399,15 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-12-06T22:12:43Z"
+   "newest": "2026-12-07T16:00:52Z"
   },
   {
    "url": "https://www.bloomberg.com/feeds/industries/news.rss",
    "source": "Bloomberg",
    "status": "ok",
-   "entries": 5,
+   "entries": 20,
    "kept": 0,
-   "newest": "2026-12-06T21:45:09Z"
+   "newest": "2026-12-07T14:49:34Z"
   },
   {
    "url": "https://www.pv-magazine.com/feed/",
@@ -415,7 +415,7 @@
    "status": "ok",
    "entries": 10,
    "kept": 0,
-   "newest": "2026-12-05T10:00:00Z"
+   "newest": "2026-12-07T12:54:02Z"
   },
   {
    "url": "https://www.bankofengland.co.uk/rss/news",
@@ -423,7 +423,7 @@
    "status": "ok",
    "entries": 50,
    "kept": 5,
-   "newest": "2026-12-04T12:00:00Z"
+   "newest": "2026-12-07T08:30:00Z"
   },
   {
    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
@@ -439,23 +439,23 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "newest": "2026-12-04T17:18:00Z"
+   "newest": "2026-12-07T14:53:37Z"
   },
   {
    "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
    "source": "CNBC Economy",
    "status": "ok",
    "entries": 30,
-   "kept": 7,
-   "newest": "2026-12-06T15:06:45Z"
+   "kept": 6,
+   "newest": "2026-12-07T00:52:54Z"
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
    "source": "Wall Street Journal Markets",
    "status": "ok",
    "entries": 61,
-   "kept": 0,
-   "newest": "2026-12-06T21:16:00Z"
+   "kept": 1,
+   "newest": "2026-12-07T16:04:00Z"
   },
   {
    "url": "https://www.deloitte.com/ch/en/about/press-room.html",
@@ -484,8 +484,8 @@
    "source": "SWI swissinfo.ch",
    "status": "ok",
    "entries": 30,
-   "kept": 0,
-   "newest": "2026-12-06T12:40:00Z"
+   "kept": 1,
+   "newest": "2026-12-07T13:35:32Z"
   },
   {
    "url": "https://www.dnv.com/energy/news/",
@@ -499,7 +499,7 @@
    "url": "https://www.dnv.com/news/",
    "source": "DNV",
    "status": "ok",
-   "entries": 9,
+   "entries": 10,
    "kept": 0,
    "newest": null
   },
@@ -577,6 +577,66 @@
   }
  ],
  "items": [
+  {
+   "title": "Why are data centres such a big deal in Scotland?",
+   "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+   "source": "BBC News",
+   "date": "2026-12-07T15:56:02Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "datacentre",
+   "technology": null,
+   "possible_match": null
+  },
+  {
+   "title": "Hedge Funds That Piled Into AI Stocks Face Fallout",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/hedge-funds-that-piled-into-ai-stocks-face-fallout-video",
+   "source": "Bloomberg",
+   "date": "2026-12-07T15:44:18Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "datacentre",
+   "technology": null,
+   "possible_match": null
+  },
+  {
+   "title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+   "link": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T15:15:28Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "datacentre",
+   "technology": null,
+   "possible_match": null
+  },
+  {
+   "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
+   "link": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
+   "source": "Wall Street Journal Markets",
+   "date": "2026-12-07T13:00:00Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "finance",
+   "technology": null,
+   "possible_match": null
+  },
+  {
+   "title": "‘Court fines clean energy boss for refusing to demolish pool and garage built without planning permission’",
+   "link": "https://www.planningresource.co.uk/article/1977026/court-fines-clean-energy-boss-refusing-demolish-pool-garage-built-without-planning-permission",
+   "source": "Planning Resource",
+   "date": "2026-12-07T12:42:13Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "planning_decision",
+   "technology": null,
+   "possible_match": null
+  },
+  {
+   "title": "Swiss Senate debates the electricity agreement with the EU",
+   "link": "https://www.swissinfo.ch/eng/foreign-affairs/the-council-of-states-is-debating-the-electricity-agreement-with-the-eu-today-monday/92498496",
+   "source": "SWI swissinfo.ch",
+   "date": "2026-12-07T09:19:56Z",
+   "first_seen": "2026-12-07T16:07:01Z",
+   "category": "other",
+   "technology": null,
+   "possible_match": null
+  },
   {
    "title": "Investors Look Beyond AI Stocks for 2027",
    "link": "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video",
@@ -785,26 +845,6 @@
    "first_seen": "2026-12-04T09:00:17Z",
    "category": "planning_decision",
    "technology": "solar",
-   "possible_match": null
-  },
-  {
-   "title": "Largest ByteDance Data Center Outside China Faces Loan Delay",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
-   "source": "Bloomberg",
-   "date": "2026-12-03T13:06:01Z",
-   "first_seen": "2026-12-04T09:00:17Z",
-   "category": "datacentre",
-   "technology": null,
-   "possible_match": null
-  },
-  {
-   "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
-   "link": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
-   "source": "DatacenterDynamics",
-   "date": "2026-12-03T12:20:44Z",
-   "first_seen": "2026-12-03T12:51:29Z",
-   "category": "datacentre",
-   "technology": null,
    "possible_match": null
   },
   {
@@ -1906,26 +1946,6 @@
    "link": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html",
    "source": "CNBC Economy",
    "date": "2026-11-09T21:03:55Z",
-   "first_seen": "2026-11-21T21:09:36Z",
-   "category": "finance",
-   "technology": null,
-   "possible_match": null
-  },
-  {
-   "title": "China wholesale inflation hits highest in more than four years as consumer measure slows",
-   "link": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
-   "source": "CNBC Economy",
-   "date": "2026-11-09T02:50:22Z",
-   "first_seen": "2026-11-21T21:09:36Z",
-   "category": "finance",
-   "technology": null,
-   "possible_match": null
-  },
-  {
-   "title": "Bank of England hikes interest rate for the first time since Iran war, warns inflation will near 5%",
-   "link": "https://www.cnbc.com/2026/11/05/interest-rates-inflation-uk.html",
-   "source": "CNBC Economy",
-   "date": "2026-11-05T16:01:47Z",
    "first_seen": "2026-11-21T21:09:36Z",
    "category": "finance",
    "technology": null,

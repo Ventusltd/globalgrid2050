@@ -17,7 +17,8 @@
 // pitch: on a tall phone the look stops at the steepest pitch MapLibre's zoom limit allows at 1.7 m, instead of the
 // camera rising to 2.1 m (TF4); leaving brings back the view walked in from, over where you walked to (TF7), instead of
 // a fixed zoom 18.5 and pitch 70; designs, tables.js tables, substation fences (from outside) and pylon legs are solid
-// too (GE-WALK-STUDY bug 11), and the word under the cross says which one stopped you.
+// too (GE-WALK-STUDY bug 11), and the word under the cross says which one stopped you; under the cross, the nearest
+// pylon and substation with voltage, straight-line distance and direction (no names).
 (function () {
   'use strict';
   const EYE = 1.7, EYE_MIN = 1.2, WALK = 1.4, RUN = 6, R = 0.35;   // m, m/s (1.4 m/s: a preferred adult walking pace), m body radius
@@ -209,30 +210,44 @@
         nearestHtml(t);
       if (html !== hudText) { hudText = html; hudEl.innerHTML = html; }
     }
-    // The nearest pylon and substation on the map, how far in a straight line and which way (WALK-2, after TF7's finding:
-    // nothing in the walk named or pointed to them). From what is drawn: pylons-real.js's towers, and substations.js's
-    // compounds when Substations is on. Voltage only, never a name (both modules read no names). A tower's position is
-    // assumed at a mapped line vertex or estimated (infill), as the pylon layer says; a substation sits at its GridAtlas
-    // point. Nothing drawn near: nothing said (never a 0 m). Worked out at most once a second.
+    // The nearest pylon and substation, how far in a straight line and which way (WALK-2, after TF7's finding: nothing in
+    // the walk named or pointed to them). Pylons: every tower pylons-real.js places on the GridAtlas lines within 3 km (not
+    // only the ones drawn, which in first person are those in view). Substations: substations.js's compounds when
+    // Substations is on (those within 2.5 km). Voltage only, never a name (both modules read no names). A tower's position
+    // is assumed at a mapped line vertex or estimated (infill), as the pylon layer says; a substation sits at its GridAtlas
+    // point. Nothing near: nothing said (never a 0 m). Worked out at most once a second.
     const WAYS = ['ahead', 'ahead-right', 'right', 'behind-right', 'behind', 'behind-left', 'left', 'ahead-left'];
     let nearAt = -1e9, nearText = '';
     const kvWords = kv => Array.isArray(kv) ? (kv.length ? kv.slice(0, 2).join('/') + ' kV' : 'voltage not mapped') : kv != null ? kv + ' kV' : 'voltage not mapped';
-    function nearestOf(list) {
-      const m = mPerDeg(lat); let best = null;
-      for (const b of list) { const dx = (b.lon - lon) * m.x, dy = (b.lat - lat) * m.y, d = Math.hypot(dx, dy); if (!best || d < best.d) best = { b, d, dx, dy }; }
+    function where(best) {
       if (!best) return null;
       const rel = ((Math.atan2(best.dx, best.dy) * 180 / Math.PI - yaw) % 360 + 360) % 360;
-      best.way = best.d < 3 ? 'here' : WAYS[Math.round(rel / 45) % 8];
-      best.far = best.d < 1000 ? Math.round(best.d) + ' m' : (best.d / 1000).toFixed(1) + ' km';
+      // within 3 m: here (standing under the tower, or at the substation's point), not a distance
+      best.where = best.d < 3 ? 'here' : (best.d < 1000 ? Math.round(best.d) + ' m' : (best.d / 1000).toFixed(1) + ' km') + ' ' + WAYS[Math.round(rel / 45) % 8];
       return best;
+    }
+    function nearestOf(list, far) {
+      const m = mPerDeg(lat); let best = null;
+      for (const b of list) { const dx = (b.lon - lon) * m.x, dy = (b.lat - lat) * m.y, d = Math.hypot(dx, dy); if (d <= far && (!best || d < best.d)) best = { b, d, dx, dy }; }
+      return where(best);
+    }
+    function nearestTower(far) {
+      // only once the substation footprints have arrived: towersOf caches each line's towers, and before the footprints
+      // it would keep towers that the pylon layer drops inside a fence
+      const P = window.__pylonsReal; if (!P || !P.lines || !P.towersOf || !P.fps || !P.fps()) return null;
+      const m = mPerDeg(lat), rx = far / m.x, ry = far / m.y, near = [];
+      for (const kv of Object.keys(P.lines)) (P.lines[kv] || []).forEach((ln, li) => {
+        const bb = ln.bbox; if (lon < bb[0] - rx || lon > bb[2] + rx || lat < bb[1] - ry || lat > bb[3] + ry) return;
+        for (const t of P.towersOf(kv, li)) near.push(t);
+      });
+      return nearestOf(near, far);
     }
     function nearestHtml(t) {
       if (t - nearAt < 1000) return nearText; nearAt = t;
-      const parts = [], P = window.__pylonsReal && window.__pylonsReal.live;
-      const p = P && P.size ? nearestOf(P.values()) : null;
-      if (p) parts.push(`nearest pylon ${kvWords(p.b.kv)}, ${p.far} ${p.way} (${p.b.est ? 'estimated position' : 'assumed at a mapped vertex'})`);
-      const s = nearestOf(SIM.blocks.filter(b => b.substation !== undefined && b.f));
-      if (s) parts.push(`nearest substation ${kvWords(s.b.kv)}, ${s.far} ${s.way}`);
+      const parts = [], p = nearestTower(3000);
+      if (p) parts.push(`nearest pylon ${kvWords(p.b.kv)}, ${p.where} (${p.b.est ? 'estimated position' : 'assumed at a mapped vertex'})`);
+      const s = nearestOf(SIM.blocks.filter(b => b.substation !== undefined && b.f), 3000);
+      if (s) parts.push(`nearest substation ${kvWords(s.b.kv)}, ${s.where}`);
       nearText = parts.length ? `<div style="font-size:11px;opacity:.85;margin-top:2px">${parts.join(' · ')} · straight-line distances</div>` : '';
       return nearText;
     }

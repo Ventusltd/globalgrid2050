@@ -51,6 +51,38 @@
     {
       "path": "energy-transition-simulator/202610290235",
       "tree": "33022570ae451124e85643d8b03ef7d72e11f17f"
+    },
+    {
+      "path": "energy-transition-simulator/202612062324",
+      "tree": "24cb7c180b0973187bff646eab857ff649ee999d"
+    },
+    {
+      "path": "energy-transition-simulator/202612070054",
+      "tree": "6c3d305c248aaf107fc11fba57dd76de3ebe92a2"
     }
-  ]
+  ],
+  "new_release": {
+    "path": "energy-transition-simulator/202612062324",
+    "parent": "202609282123",
+    "merged_in": "f8b040f8f300674eca35373cc7097b68981266b0",
+    "change": "GridAtlas data base moved to https://gridatlas.globalgrid2050.com/atlas/releases/202608300453-atlas-v9/data in six places; pylons-real.js shows a failed line load in plain words. Every other file identical to 202609282123.",
+    "pointer": {
+      "latest_previous": "202609282123",
+      "latest_current": "202612062324",
+      "homepage_previous": "202609282123",
+      "homepage_proposed": "202612062324 (globalgrid2050 PR #255, not merged)"
+    },
+    "evidence": "Headless Chromium 390x844, network routed locally: September build 0 lines and 0 pylons when the old address fails; new build loads 6227/2935/4106 lines and draws towers each === a GridAtlas vertex; plain message when GridAtlas is unreachable. Not yet seen on a physical phone or in WebKit."
+  },
+  "walk_fix_release": {
+    "path": "energy-transition-simulator/202612070054",
+    "parent": "202612062324",
+    "status": "candidate",
+    "change": "Walk mode fixes from GE-WALK-STUDY (TF4's control fixes, TF20's unknown ground, GE1's loop, view buttons, info, handlers, joystick cancel) and walk=1, bearing and a checked back link for Drone View's Walk here. Every other file is identical to 202612062324.",
+    "pointer": {
+      "latest": "202612062324 (unchanged)",
+      "homepage": "202612062324 (unchanged)"
+    },
+    "evidence": "Headless Chromium 390x844 with touch, network routed locally, the same probes against 202612062324 (brun run 6, GE1): the candidate passes A, B, C, D, E and G, and the served build shows each fault. walk=1 and back: brun run 7. Not seen in WebKit or on a physical phone."
+  }
 }

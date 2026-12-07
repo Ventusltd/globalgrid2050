@@ -63,6 +63,10 @@
     {
       "path": "energy-transition-simulator/202612070220",
       "tree": "c11bd6c1f777804489f80fdad8bb5ee200c3d305"
+    },
+    {
+      "path": "energy-transition-simulator/202612070939",
+      "tree": "d354fd5fd7159444f9cbd927967cf940acb6c1bf"
     }
   ],
   "new_release": {
@@ -99,5 +103,16 @@
       "homepage": "202612062324 (unchanged)"
     },
     "evidence": "Node, real walk-fps.js on stand-in maps: TF4's walk controls 14/14 at 60, 20 and uneven frames (202612070054 12/14); TF7's navigation 13/13 (202612070054 12/13); WALK-2's solids 9/9 and nearest 6/6; TF20's unknown ground 10/10. Headless Chromium 390x844 with touch, network routed locally, the same probes against 202612070054: see the pull request. Not seen in WebKit or on a physical phone."
+  },
+  "glide_label_release": {
+    "path": "energy-transition-simulator/202612070939",
+    "parent": "202612070220",
+    "status": "candidate",
+    "change": "Words only (the owner, 7 December 2026: \"4. Glide\"): the bar's Walk button, a 10 m/s glide over the map, reads \"Glide\"; its Controls help (\"Glide (1), Drone (2), Map (3)\"), View menu item (\"Glide (1)\"), speed line (\"glide · 10 m/s · 36 km/h\"), the rows-from-satellite hint, first person's help (\"V, or Glide, Drone or Map, to leave\") and the LiDAR arrival line (\"Arrived (Glide)\") name it so. Its id and mode key stay walk, with the same speed, view, key 1 and joystick; first person (View > First person, or V) and Drone View's Walk here (walk=1) keep their names and behaviour. Only overlay.html, mod/menu-bar.js, mod/walk-fps.js and mod/lidar-stream.js differ from 202612070220, each by words and comments only.",
+    "pointer": {
+      "latest": "202612062324 (unchanged)",
+      "homepage": "202612062324 (unchanged)"
+    },
+    "evidence": "Words-only check: undoing an explicit list of replacements in the four files gives 202612070220's bytes back exactly; the other 124 files are byte-identical. Node, TF7's harness, one session on both builds: every mode, lit button, camera number and first-person state identical at 60, 20 and 2 frames a second, and walk=1 lands in first person with Glide not lit (17/17 at each rate); WALK-2's and TF4's walk tests the same on both builds (controls 14/14, solids 9/9, nearest 8/8, navigation 13/13). Headless Chromium 390x844 with touch, network routed locally, against 202612070220: see the pull request. Not seen in WebKit or on a physical phone."
   }
 }

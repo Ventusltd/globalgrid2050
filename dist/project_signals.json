@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-06T23:34:06Z",
- "run_at": "2026-12-06T23:55:00Z",
+ "generated_at": "2026-12-07T17:19:29Z",
+ "run_at": "2026-12-07T17:47:02Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-06T23:28:13Z",
+   "collected_at": "2026-12-07T17:14:58Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-06T23:32:30Z",
+   "collected_at": "2026-12-07T17:19:16Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-06T23:34:06Z",
+   "collected_at": "2026-12-07T17:19:29Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-06T23:49:44Z",
+   "collected_at": "2026-12-07T17:41:05Z",
    "items": 200,
    "note": ""
   }
@@ -56,7 +56,7 @@
   "with_archive": 157,
   "with_possible_recent_news": 6,
   "items": {
-   "recent_news": 19,
+   "recent_news": 18,
    "official": 121,
    "archive": 365
   },
@@ -128,7 +128,7 @@
    "id": "pv-tech",
    "url": "https://www.pv-tech.org",
    "status": "ok",
-   "requests": 48,
+   "requests": 3,
    "failures": 0,
    "items": 1,
    "error": ""
@@ -228,10 +228,10 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 40,
-   "failures": 32,
+   "requests": 50,
+   "failures": 36,
    "items": 1,
-   "error": "HTTP 429 on 6 queries running, each retried once; GDELT left alone for the rest of this run; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
+   "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
  "projects": {
@@ -311,22 +311,6 @@
      "confidence": "possible",
      "freshness": "recent",
      "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name"
-    },
-    {
-     "title": "Oxfordshire solar farm campaigners furious at decision delay",
-     "link": "https://www.oxfordmail.co.uk/news/26523432.oxfordshire-solar-farm-campaigners-furious-decision-delay/",
-     "publisher": "oxfordmail.co.uk",
-     "date": "2026-09-07",
-     "year": 2026,
-     "tier": "recent_news",
-     "event": null,
-     "obtained": "fetched",
-     "source": "index",
-     "family": "regional",
-     "collected_at": "2026-11-16T13:53:58Z",
-     "confidence": "possible",
-     "freshness": "recent",
-     "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name"
     }
    ],
    "official": [
@@ -364,6 +348,22 @@
     }
    ],
    "archive": [
+    {
+     "title": "Oxfordshire solar farm campaigners furious at decision delay",
+     "link": "https://www.oxfordmail.co.uk/news/26523432.oxfordshire-solar-farm-campaigners-furious-decision-delay/",
+     "publisher": "oxfordmail.co.uk",
+     "date": "2026-09-07",
+     "year": 2026,
+     "tier": "archive",
+     "event": null,
+     "obtained": "fetched",
+     "source": "index",
+     "family": "regional",
+     "collected_at": "2026-11-16T13:53:58Z",
+     "confidence": "possible",
+     "freshness": "older",
+     "basis": "GDELT index, UK sources: phrase 'Botley West' and 'solar' in the article text per GDELT; headline says solar and Oxfordshire but not the name"
+    },
     {
      "title": "Solar farm almost as big as Heathrow proposed in Oxfordshire",
      "link": "https://www.heraldseries.co.uk/news/26522785.solar-farm-almost-big-heathrow-proposed-oxfordshire/",
@@ -427,22 +427,6 @@
      "confidence": "possible",
      "freshness": "older",
      "basis": "reNEWS search: alias phrase 'Botley West' in the summary with county 'Oxfordshire'; the headline does not name the project"
-    },
-    {
-     "title": "‘UK’s largest’ solar PV power plant enters pre-examination phase",
-     "link": "https://www.solarpowerportal.co.uk/solar-pv/-uk-s-largest-solar-pv-power-plant-enters-pre-examination-phase",
-     "publisher": "Solar Power Portal",
-     "date": "2024-12-17",
-     "year": 2024,
-     "tier": "archive",
-     "event": null,
-     "obtained": "fetched",
-     "source": "trade",
-     "family": "trade",
-     "collected_at": "2026-11-16T13:52:14Z",
-     "confidence": "possible",
-     "freshness": "older",
-     "basis": "Solar Power Portal feed archive: alias phrase 'Botley West' in the summary with developer 'Photovolt'; the headline does not name the project"
     }
    ],
    "planning_file": {
@@ -565,7 +549,7 @@
      "family": "official",
      "collected_at": "2026-11-15T21:53:55Z",
      "confidence": "confirmed",
-     "freshness": "recent",
+     "freshness": "older",
      "basis": "GOV.UK search for \"Springwell Solar Farm\": alias 'Springwell Solar Farm' in the title"
     },
     {

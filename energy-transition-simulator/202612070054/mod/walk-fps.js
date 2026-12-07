@@ -4,15 +4,16 @@
 // the wireframe tables (satellite rows, mapped rows, built blocks) are solid: you stop at a table.
 // Plain script: attaches to window.SIM { map, blocks, addBlock, removeWhere, repaint, info }. Toggle: "FPS" button or V.
 // Limits (MapLibre 4): pitch tops out at 85 degrees, so the view can look to 5 degrees below the horizon, not above it.
-// Build 202612070054 (dated child of 202612062324, which is unchanged): TF4's three control fixes (letGo on enter, leave
-// and blur; the eye eased by the clock; run hysteresis at the joystick rim), plus GE1's: one animation loop only (leave
+// Build 202612070054 (dated child of 202612062324, which is unchanged): TF4's control fixes (letGo on enter, leave
+// and blur; the eye eased by the clock; run hysteresis at the joystick rim; an eye floor of 1.2 m on a step up; the real
+// eye height said when the map cannot come down to 1.7 m), plus GE1's: one animation loop only (leave
 // then enter in one go ran two, at double speed); ground not known (terrain tile not loaded) is said, never shown as
 // 0 m; Walk, Drone and Map (buttons, menu items, keys 1 to 3) leave first person first; the live numbers sit under the
 // crosshair instead of rewriting #info every frame; two-finger pitch and double-tap zoom are off while walking, and
 // every map handler is put back as it was found; a lost pointer capture lets the joystick go.
 (function () {
   'use strict';
-  const EYE = 1.7, WALK = 1.4, RUN = 6, R = 0.35;           // m, m/s (1.4 m/s: a preferred adult walking pace), m body radius
+  const EYE = 1.7, EYE_MIN = 1.2, WALK = 1.4, RUN = 6, R = 0.35;   // m, m/s (1.4 m/s: a preferred adult walking pace), m body radius
   const PMIN = 55, PMAX = 85;                                // camera pitch range, degrees from straight down
   const A = 6378137, E2 = 0.00669437999014;                  // WGS84
   const mPerDeg = lat => { const s = Math.sin(lat * Math.PI / 180), w = 1 - E2 * s * s;
@@ -81,6 +82,9 @@
       // smooth the step over rough terrain: a quarter of the way each 1/60 s, by the clock, so the eye stays at the same
       // height on a slope at 60, 20 or uneven frames (it was a quarter per frame: 1.43 m running uphill at 20 a second)
       eyeZ = eyeZ == null ? want : eyeZ + (want - eyeZ) * (1 - Math.pow(0.75, (dt || 1 / 60) * 60));
+      // never lower than 1.2 m above the ground under the eye (TF4): a step up (a kerb, a bank, a wall in a LiDAR ground)
+      // lifts the eye to 1.2 m at once, then it eases to 1.7 m, instead of dipping into the bank (0.2 m at 60 frames)
+      if (eyeZ < g + EYE_MIN) eyeZ = g + EYE_MIN;
       const p = pitch * Math.PI / 180, b = yaw * Math.PI / 180, m = mPerDeg(lat);
       let d = EYE / Math.cos(p), cLo = lon, cLa = lat;
       for (let i = 0; i < 2; i++) {                                               // centre ground height differs from the eye's
@@ -131,8 +135,13 @@
       if (t - hudAt < 250) return; hudAt = t;
       const sp = Math.hypot(vx, vy), hd = Math.round((yaw % 360 + 360) % 360);
       const gtxt = groundKnown ? `ground ${lastG.toFixed(1)} m (open terrain tiles, an estimate)` : 'ground height unknown (terrain not loaded here)';
+      // the real eye height, when the map cannot put the camera at 1.7 m: MapLibre's zoom stops at 24, so on a tall phone
+      // looking steeply down the camera sits farther back (TF4: 2.08 m at pitch 55 on 390x844). Said, not hidden.
+      let etxt = '';
+      try { const cp = groundKnown && map.transform.getCameraPosition ? map.transform.getCameraPosition() : null;
+        const e = cp ? cp.altitude - lastG : null; if (e != null && isFinite(e) && Math.abs(e - EYE) > 0.1) etxt = ` · eye ${e.toFixed(1)} m (nearest the map allows)`; } catch (x) { etxt = ''; }
       const html = '<div style="font-size:18px;line-height:18px">+</div>' + (t - stopped < 800 ? '<div>table</div>' : '') +
-        `<div style="font-size:11px;opacity:.85;margin-top:4px">${sp.toFixed(1)} m/s · heading ${hd}° · ${gtxt}</div>`;
+        `<div style="font-size:11px;opacity:.85;margin-top:4px">${sp.toFixed(1)} m/s · heading ${hd}° · ${gtxt}${etxt}</div>`;
       if (html !== hudText) { hudText = html; hudEl.innerHTML = html; }
     }
     function say() {

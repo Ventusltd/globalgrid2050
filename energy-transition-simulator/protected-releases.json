@@ -59,6 +59,10 @@
     {
       "path": "energy-transition-simulator/202612070054",
       "tree": "6c3d305c248aaf107fc11fba57dd76de3ebe92a2"
+    },
+    {
+      "path": "energy-transition-simulator/202612070220",
+      "tree": "c11bd6c1f777804489f80fdad8bb5ee200c3d305"
     }
   ],
   "new_release": {
@@ -84,5 +88,16 @@
       "homepage": "202612062324 (unchanged)"
     },
     "evidence": "Headless Chromium 390x844 with touch, network routed locally, the same probes against 202612062324 (brun run 6, GE1): the candidate passes A, B, C, D, E and G, and the served build shows each fault. walk=1 and back: brun run 7. Not seen in WebKit or on a physical phone."
+  },
+  "walk_round2_release": {
+    "path": "energy-transition-simulator/202612070220",
+    "parent": "202612070054",
+    "status": "candidate",
+    "change": "Walk mode, second round (WALK-2 with TF4 and TF7): stopping by the clock after a lifted or cancelled touch; the eye held at 1.7 m at every look angle (the look stops where MapLibre's zoom limit would lift the camera); leaving first person returns to the view walked in from; designs, tables.js tables, substation fences (from outside) and pylon legs are solid; a nearest pylon and substation line (voltage, straight-line distance, direction, no names). Only mod/walk-fps.js and mod/substations.js differ from 202612070054.",
+    "pointer": {
+      "latest": "202612062324 (unchanged)",
+      "homepage": "202612062324 (unchanged)"
+    },
+    "evidence": "Node, real walk-fps.js on stand-in maps: TF4's walk controls 14/14 at 60, 20 and uneven frames (202612070054 12/14); TF7's navigation 13/13 (202612070054 12/13); WALK-2's solids 9/9 and nearest 6/6; TF20's unknown ground 10/10. Headless Chromium 390x844 with touch, network routed locally, the same probes against 202612070054: see the pull request. Not seen in WebKit or on a physical phone."
   }
 }

@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-08T05:43:05Z",
+ "generated_at": "2026-12-08T22:28:26Z",
  "status": "ok",
  "counts": {
-  "items": 92,
-  "capex": 78,
-  "politics": 20,
+  "items": 96,
+  "capex": 81,
+  "politics": 21,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "34c03fd540e75139aef17dfc732569483a80c9c792a8cd08778beae6ba65458f"
+   "sha256": "bddba473c995d2baeec9e8654e7b6b8256f36eacdb8890c1b0c080544caa2b54"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 51,
+   "entries": 48,
    "kept": 0,
-   "sha256": "119b5b7537726c5663a5aff85aea7abdb04fb657969f7369ae2129456a55b7c3"
+   "sha256": "17653242396156ef0d69a4e243ed2c9e1de18f04ca09bce4ed47339bf16f441a"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,15 +44,15 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "8e340f33795fd5dab9ca5c86a4c7ea1894d8e7cb053da549dc137a805a8e2a42"
+   "sha256": "482694398fa46c7f393613f2dd5d6b1efa5dba6f87783b0fcb15ca9a11db58cb"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 42,
+   "entries": 40,
    "kept": 0,
-   "sha256": "260b54e74668aaa758b18870a153ca93cd1b0fc256753a26f8d5f527f2cbf57e"
+   "sha256": "f57614e9bef2ba9979fe45dc85ef05a5612d903ba1816dc22114d24a427ce2a1"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "b200e8394b3c6a489d4d1f9e621859e72a21d7c837dc0d46c9b55e7981b80a9b"
+   "sha256": "140a4362d12d52f98fdfcba189bce39dc4a66c16a5621d8acb5adbf594511a0d"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "bc67ca012c29ed603f95f6da70ab968e7582dc54d88961c15020067aaae81347"
+   "sha256": "52973bdaae18a59b7d9556c4b41c55f8934802352d647f8eed6f95f5f1d43519"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,137 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "98e95766722b2ad58ac617c80323ffd028493090719b7a88bc7f0ef5a257c277"
+   "sha256": "6a4d81276958ee2f6ee65c3b602fa003f9b18df352f7396616de58d90f61d011"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 6,
-   "sha256": "75b64e533f39f155a8082de775cc088b589d35d1784707e9bbac97293fb3b7e4"
+   "kept": 5,
+   "sha256": "863b80a8a7fde0b19da621288f70b12b22cae310c9c28961110eee8e1fed68fd"
   }
  ],
  "items": [
+  {
+   "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+   "link": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-08T15:00:46Z",
+   "first_seen": "2026-12-08T22:28:26Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "DayOne plans €5bn data center near former coal power station in Portugal",
+   "link": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-08T12:02:00Z",
+   "first_seen": "2026-12-08T22:28:26Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion",
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Emerald AI secures investment from NTT Docomo",
+   "link": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-08T11:57:03Z",
+   "first_seen": "2026-12-08T22:28:26Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "register site"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-b4860bec5692de28",
+     "name": "NTT",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-c449e8a62b5e4be1",
+     "name": "NTT Slough",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-d2ac826706ed0eef",
+     "name": "NTT London 1",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    }
+   ],
+   "site_matches": 3
+  },
+  {
+   "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+   "link": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-08T08:39:42Z",
+   "first_seen": "2026-12-08T22:28:26Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "Building the intelligent data center",
    "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",

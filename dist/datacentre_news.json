@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-07T17:12:55Z",
+ "generated_at": "2026-12-08T05:43:05Z",
  "status": "ok",
  "counts": {
-  "items": 91,
-  "capex": 77,
-  "politics": 19,
+  "items": 92,
+  "capex": 78,
+  "politics": 20,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,15 +28,15 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "bba1e912b98dd95744342c5f81ba69fed5462f4fe913a6d108ac39ece757fcac"
+   "sha256": "34c03fd540e75139aef17dfc732569483a80c9c792a8cd08778beae6ba65458f"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 50,
+   "entries": 51,
    "kept": 0,
-   "sha256": "368f240f3238772af622ff147f515bf36a489b140957e68f91065296c916d25c"
+   "sha256": "119b5b7537726c5663a5aff85aea7abdb04fb657969f7369ae2129456a55b7c3"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -44,7 +44,7 @@
    "status": "ok",
    "entries": 62,
    "kept": 0,
-   "sha256": "c7fdb1bccdceb52c4e8a1befaa0b4021c5ddb31bd53534ca2a6dedeaac3c5655"
+   "sha256": "8e340f33795fd5dab9ca5c86a4c7ea1894d8e7cb053da549dc137a805a8e2a42"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "4c484ed067dcc5bfec69e0482833c04f19ccd38ffce25d5572ee7293fa2b8ece"
+   "sha256": "260b54e74668aaa758b18870a153ca93cd1b0fc256753a26f8d5f527f2cbf57e"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "7752a8a213a56bca4dc1aac997efa89e08912d363a121809ea341a47517fa934"
+   "sha256": "bc67ca012c29ed603f95f6da70ab968e7582dc54d88961c15020067aaae81347"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,7 +84,7 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "da55306e9df7a02ad1f0be805bcb69ea752644748fee1bbec98cf8ee85745ae1"
+   "sha256": "98e95766722b2ad58ac617c80323ffd028493090719b7a88bc7f0ef5a257c277"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
@@ -92,10 +92,34 @@
    "status": "ok",
    "entries": 20,
    "kept": 6,
-   "sha256": "b58d928e4776c2c45d20a467137308ac622c6cd8ef1759ac243029ed50c1a2a7"
+   "sha256": "75b64e533f39f155a8082de775cc088b589d35d1784707e9bbac97293fb3b7e4"
   }
  ],
  "items": [
+  {
+   "title": "Building the intelligent data center",
+   "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-07T17:19:55Z",
+   "first_seen": "2026-12-08T05:43:05Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "NTT Data turns to debt and equity markets to fund data center projects",
    "link": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
@@ -193,13 +217,14 @@
    "site_matches": 0
   },
   {
-   "title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+   "title": "Norwegian state administrator voids planning permit for GreenScale's €2.4bn Tonstad data center",
    "link": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
    "source": "DatacenterDynamics",
-   "date": "2026-12-07T15:15:28Z",
+   "date": "2026-12-07T15:15:00Z",
    "first_seen": "2026-12-07T17:12:55Z",
    "lanes": [
-    "capex"
+    "capex",
+    "politics"
    ],
    "matched_terms": {
     "datacentre": [
@@ -208,7 +233,9 @@
     "capex": [
      "billion"
     ],
-    "politics": []
+    "politics": [
+     "planning"
+    ]
    },
    "capex_basis": "financing",
    "pinned": false,

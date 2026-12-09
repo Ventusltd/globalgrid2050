@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-09T02:50:46Z",
- "run_at": "2026-12-09T03:19:00Z",
+ "generated_at": "2026-12-09T19:14:38Z",
+ "run_at": "2026-12-09T19:41:21Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-09T02:46:11Z",
+   "collected_at": "2026-12-09T19:07:11Z",
    "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-09T02:50:29Z",
+   "collected_at": "2026-12-09T19:11:27Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-09T02:50:46Z",
+   "collected_at": "2026-12-09T19:14:38Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-09T03:12:22Z",
+   "collected_at": "2026-12-09T19:35:52Z",
    "items": 200,
    "note": ""
   }
@@ -138,7 +138,7 @@
    "id": "pv-magazine",
    "url": "https://www.pv-magazine.com",
    "status": "ok",
-   "requests": 3,
+   "requests": 48,
    "failures": 0,
    "items": 7,
    "error": ""
@@ -161,14 +161,14 @@
    "requests": 7,
    "failures": 0,
    "items": 0,
-   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 22 links say solar); wp_search not JSON"
+   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 20 links say solar); wp_search not JSON"
   },
   {
    "team": "trade",
    "id": "renews",
    "url": "https://renews.biz",
    "status": "ok",
-   "requests": 4,
+   "requests": 49,
    "failures": 0,
    "items": 80,
    "error": ""
@@ -187,18 +187,18 @@
    "team": "trade",
    "id": "construction-enquirer",
    "url": "https://www.constructionenquirer.com",
-   "status": "ok",
-   "requests": 3,
+   "status": "failed",
+   "requests": 1,
    "failures": 0,
    "items": 0,
-   "error": ""
+   "error": "no search route usable: wp_posts refused by robots.txt; wp_rss refused by robots.txt; wp_rss refused by robots.txt; html refused by robots.txt; wp_search refused by robots.txt"
   },
   {
    "team": "trade",
    "id": "solar-energy-uk",
    "url": "https://solarenergyuk.org",
    "status": "ok",
-   "requests": 2,
+   "requests": 47,
    "failures": 0,
    "items": 0,
    "error": ""
@@ -228,9 +228,9 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 47,
+   "requests": 51,
    "failures": 40,
-   "items": 1,
+   "items": 0,
    "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
  ],
@@ -7167,7 +7167,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S21/1018",
-    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
+    "url": "https://www.southkesteven.gov.uk/",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S21/1018."
@@ -8380,7 +8380,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S20/1433",
-    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
+    "url": "https://www.southkesteven.gov.uk/",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S20/1433."

@@ -72,7 +72,7 @@ jobs:
           Source domain main: 0ccf568cba309c175fd329c7c377a83ffc50baef.
           Prior owner: {prior['commit']}.
           Exact pre-edit public HTTPS bytes matched assembled prior pin.
-          Folder entries before change: {count} (including directories).
+          Folder entries before change: {count} (including directories).\n          Preflight run: https://github.com/Ventusltd/globalgrid2050/actions/runs/{__import__('os').environ['GITHUB_RUN_ID']}.
           Lines: {len(text.splitlines())}; words: {len(text.split())}; characters: {len(text)}; bytes: {len(data)}.
           SHA-256: {hashlib.sha256(data).hexdigest()}.
           Intention: add Grid Constraints V1 as section 15 only; preserve all prior catalogue entities and view items.
@@ -85,8 +85,7 @@ jobs:
           grep -q 'id="grid-constraints"' index.html
           sha256sum index.html homepage-shell/data/homepage.json
           git restore -- index.html
-          git add -- catalogue/homepage-owner.json homepage_versions/homepage_v181.html homepage_versions/homepage_v181-owner.json homepage_versions/homepage_v181.md
-          git rm -- .github/workflows/gc50-homepage-preflight.yml
+          git add --sparse -- catalogue/homepage-owner.json homepage_versions/homepage_v181.html homepage_versions/homepage_v181-owner.json homepage_versions/homepage_v181.md
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Homepage: pin verified Grid Constraints section with V181 restore point'

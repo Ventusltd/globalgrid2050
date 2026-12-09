@@ -1,0 +1,53 @@
+name: GC50 canonical homepage served verification
+on:
+  push:
+    branches: [engineering/gc50-homepage-served-v181]
+permissions:
+  contents: read
+jobs:
+  served:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify exact live root and seven-file composition
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 25); do
+            if curl --fail --silent --show-error --location --max-time 15 "https://globalgrid2050.com/?gc50-v181=$GITHUB_RUN_ID-$attempt" -o /tmp/gc50-root.html && echo "46f4062202917d6d27edfea765eac6bf2f1d93ba871231f951e30f029cd5fc94  /tmp/gc50-root.html" | sha256sum -c; then
+              break
+            fi
+            if [ "$attempt" = 25 ]; then exit 1; fi
+            sleep 12
+          done
+          curl --fail --silent --show-error --location --max-time 30 "https://globalgrid2050.com/homepage-shell/data/homepage.json?gc50=$GITHUB_RUN_ID" -o /tmp/gc50-catalogue.json
+          echo "f476d15af7bce47875d2efdba3d6573d97a0e74a9c34e760e426371515d7f74e  /tmp/gc50-catalogue.json" | sha256sum -c
+          grep -q 'id="grid-constraints"' /tmp/gc50-root.html
+          grep -q 'https://ventusltd.github.io/grid-constraints/' /tmp/gc50-root.html
+          curl --fail --silent --show-error --location --max-time 30 https://ventusltd.github.io/grid-constraints/ -o /tmp/gc50-dashboard.html
+          echo "06464d2fa8b65f22a89c1bcbdf266bba06130aa68fdacb57a3ec935c16ec9f6d  /tmp/gc50-dashboard.html" | sha256sum -c
+          echo "Exact live root, catalogue and dashboard PASS"
+      - name: Browser verify section 15 on phone and desktop
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/gc50" playwright@1.65.0
+          "$RUNNER_TEMP/gc50/node_modules/.bin/playwright" install --with-deps chromium webkit
+          PW="$RUNNER_TEMP/gc50/node_modules/playwright" node <<'JS'
+          const {chromium,webkit}=require(process.env.PW);
+          const assert=require('node:assert/strict');
+          (async()=>{for(const engine of [chromium,webkit]){
+            const browser=await engine.launch();
+            try{for(const viewport of [{width:390,height:844},{width:844,height:390},{width:1280,height:800}]){
+              const page=await browser.newPage({viewport});
+              await page.goto('https://globalgrid2050.com/',{waitUntil:'domcontentloaded'});
+              const section=page.locator('#grid-constraints');
+              await section.locator('summary').click();
+              const link=section.getByRole('link',{name:/Open Grid Constraints/});
+              assert.equal(await link.getAttribute('href'),'https://ventusltd.github.io/grid-constraints/');
+              await link.waitFor({state:'visible'});
+              await page.goto(await link.getAttribute('href'));
+              await page.getByRole('heading',{name:'Grid Constraints',exact:true}).waitFor();
+              console.log(engine.name(),viewport,'PASS');
+              await page.close();
+            }}finally{await browser.close()}
+          }})().catch(e=>{console.error(e);process.exit(1)})
+          JS

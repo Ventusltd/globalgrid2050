@@ -1,7 +1,7 @@
 {
  "schema": "project-signals-part.v1",
  "team": "trade",
- "generated_at": "2026-12-08T05:46:03Z",
+ "generated_at": "2026-12-09T02:50:29Z",
  "items": [
   {
    "repd_ref": "12588",
@@ -2073,7 +2073,7 @@
      "status": "ok",
      "entries": 300,
      "matched": 0,
-     "newest": "2026-12-07"
+     "newest": "2026-12-08"
     }
    ],
    "searched": 0,
@@ -2090,7 +2090,7 @@
    "requests": 7,
    "failures": 0,
    "items": 0,
-   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 23 links say solar); wp_search not JSON",
+   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 22 links say solar); wp_search not JSON",
    "route": "",
    "routes": [
     {
@@ -2114,14 +2114,14 @@
     {
      "route": "html",
      "url": "https://www.current-news.co.uk/?s=solar+farm",
-     "status": "not search results (0 of 23 links say solar)",
+     "status": "not search results (0 of 22 links say solar)",
      "content_type": "text/html",
-     "bytes": 514046,
-     "results": 23,
-     "dated": 0,
+     "bytes": 516170,
+     "results": 22,
+     "dated": 3,
      "summaries": 0,
      "relevant": 0,
-     "sample": "November EV sales up in Germany, Norway stays steady"
+     "sample": "US public EV charging network to triple by 2030, Environmental Defense Fund finds"
     },
     {
      "route": "wp_search",
@@ -2172,8 +2172,8 @@
      "url": "https://feeds.feedburner.com/Renews-RenewableEnergyNews",
      "status": "ok",
      "entries": 30,
-     "matched": 1,
-     "newest": "2026-12-07"
+     "matched": 0,
+     "newest": "2026-12-08"
     }
    ],
    "searched": 0,
@@ -2222,7 +2222,7 @@
      "status": "ok",
      "entries": 20,
      "matched": 0,
-     "newest": "2026-12-07"
+     "newest": "2026-12-08"
     }
    ],
    "searched": 0,
@@ -2259,7 +2259,7 @@
      "status": "ok",
      "entries": 10,
      "matched": 0,
-     "newest": "2026-12-07"
+     "newest": "2026-12-08"
     }
    ],
    "searched": 0,

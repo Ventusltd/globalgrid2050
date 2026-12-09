@@ -1,26 +1,26 @@
 {
  "schema": "project-signals.v2",
- "generated_at": "2026-12-08T05:46:17Z",
- "run_at": "2026-12-08T06:12:57Z",
+ "generated_at": "2026-12-09T02:50:46Z",
+ "run_at": "2026-12-09T03:19:00Z",
  "stale": false,
  "scope": "200 largest Solar Photovoltaics rows, REPD October 2026",
  "recent_days": 90,
  "parts": {
   "official": {
    "status": "ok",
-   "collected_at": "2026-12-08T05:44:32Z",
-   "items": 80,
+   "collected_at": "2026-12-09T02:46:11Z",
+   "items": 109,
    "note": ""
   },
   "trade": {
    "status": "ok",
-   "collected_at": "2026-12-08T05:46:03Z",
+   "collected_at": "2026-12-09T02:50:29Z",
    "items": 192,
    "note": ""
   },
   "index": {
    "status": "ok",
-   "collected_at": "2026-12-08T05:46:17Z",
+   "collected_at": "2026-12-09T02:50:46Z",
    "items": 19,
    "note": ""
   },
@@ -32,7 +32,7 @@
   },
   "planning": {
    "status": "ok",
-   "collected_at": "2026-12-08T06:07:47Z",
+   "collected_at": "2026-12-09T03:12:22Z",
    "items": 200,
    "note": ""
   }
@@ -77,7 +77,7 @@
   "title gate": 0
  },
  "downgraded": {
-  "alias without recorded evidence": 8,
+  "alias without recorded evidence": 11,
   "weak alias without a second term": 4,
   "title gate": 199,
   "shared link that names no project": 0
@@ -97,21 +97,21 @@
    "team": "official",
    "id": "govuk-search",
    "url": "https://www.gov.uk/api/search.json",
-   "status": "partial",
+   "status": "ok",
    "requests": 236,
-   "failures": 176,
-   "items": 44,
-   "error": "URLError:"
+   "failures": 0,
+   "items": 53,
+   "error": ""
   },
   {
    "team": "official",
    "id": "ecu-case",
    "url": "https://www.energyconsents.scot/ApplicationDetails.aspx?cr=<reference>",
-   "status": "failed",
+   "status": "ok",
    "requests": 20,
-   "failures": 20,
-   "items": 0,
-   "error": "URLError:"
+   "failures": 0,
+   "items": 20,
+   "error": ""
   },
   {
    "team": "trade",
@@ -161,7 +161,7 @@
    "requests": 7,
    "failures": 0,
    "items": 0,
-   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 23 links say solar); wp_search not JSON"
+   "error": "no search route usable: wp_posts not JSON; wp_rss DTD or entity declaration rejected; wp_rss DTD or entity declaration rejected; html not search results (0 of 22 links say solar); wp_search not JSON"
   },
   {
    "team": "trade",
@@ -228,8 +228,8 @@
    "id": "gdelt-doc",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc",
    "status": "partial",
-   "requests": 52,
-   "failures": 38,
+   "requests": 47,
+   "failures": 40,
    "items": 1,
    "error": "time budget for GDELT reached; the rest are asked on later runs; HTTP 429: Please limit requests to one every 5 seconds or contact (address removed) for larger queries. All high-traffic users sho"
   }
@@ -7167,7 +7167,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S21/1018",
-    "url": "https://www.southkesteven.gov.uk/",
+    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S21/1018."
@@ -8380,7 +8380,7 @@
     "link_type": "search",
     "authority": "South Kesteven",
     "reference": "S20/1433",
-    "url": "https://www.southkesteven.gov.uk/",
+    "url": "https://pa.southkesteven.gov.uk/online-applications/search.do?action=simple&searchType=Application",
     "kind": "search_page",
     "verified": false,
     "note": "Search the register for S20/1433."

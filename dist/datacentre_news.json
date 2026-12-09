@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-08T22:28:26Z",
+ "generated_at": "2026-12-09T19:06:47Z",
  "status": "ok",
  "counts": {
-  "items": 96,
-  "capex": 81,
-  "politics": 21,
+  "items": 100,
+  "capex": 84,
+  "politics": 22,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -26,9 +26,9 @@
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 21,
+   "entries": 20,
    "kept": 0,
-   "sha256": "bddba473c995d2baeec9e8654e7b6b8256f36eacdb8890c1b0c080544caa2b54"
+   "sha256": "e1191a4b06ddea82e46a892c3d98005ff2d202c331f5c699bf9b2ae0b331a264"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -36,15 +36,15 @@
    "status": "ok",
    "entries": 48,
    "kept": 0,
-   "sha256": "17653242396156ef0d69a4e243ed2c9e1de18f04ca09bce4ed47339bf16f441a"
+   "sha256": "9d14882180cb0f93c278c024cb955ddb4a39c1db3542c837d6da5bfadeb768c9"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 62,
+   "entries": 61,
    "kept": 0,
-   "sha256": "482694398fa46c7f393613f2dd5d6b1efa5dba6f87783b0fcb15ca9a11db58cb"
+   "sha256": "69b15be044ed1d98439d31bae169506a8dc9f0eda6cf01e601a1c0c459859783"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 40,
    "kept": 0,
-   "sha256": "f57614e9bef2ba9979fe45dc85ef05a5612d903ba1816dc22114d24a427ce2a1"
+   "sha256": "233d7ed3bbe7530cee4daa136ad48d9a76601e47bafba21c3098e6823a209d06"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -60,7 +60,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "0421f1f94e9f7f7c5e1ff4768225721419bb377bd5d88c6391b2c37cc62b9ce4"
+   "sha256": "8cb91f2733455f671c64646b9ddf3d7eb6edbd596b6e16e14f0e4bcf05f0ee10"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "140a4362d12d52f98fdfcba189bce39dc4a66c16a5621d8acb5adbf594511a0d"
+   "sha256": "45da5db753ee7c35a49d866cbc59ed4a0e3a583fe2b840ad338c87bd7605248a"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "52973bdaae18a59b7d9556c4b41c55f8934802352d647f8eed6f95f5f1d43519"
+   "sha256": "e8d9adbd9bee3377d65df40035637d7a2f20b36384dd929de2780349fd1f3508"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,115 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "6a4d81276958ee2f6ee65c3b602fa003f9b18df352f7396616de58d90f61d011"
+   "sha256": "71f56ce66447bf259fcc97956bcea4e0b84945460f1c9ffa03c9787acbd2c53b"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 5,
-   "sha256": "863b80a8a7fde0b19da621288f70b12b22cae310c9c28961110eee8e1fed68fd"
+   "kept": 4,
+   "sha256": "ae706e09b4a35338d56af26e97f758d0dc5beff320d127aabc2d9eb6eccb1695"
   }
  ],
  "items": [
+  {
+   "title": "Data Center Coalition adds community conditions for membership",
+   "link": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-09T17:00:40Z",
+   "first_seen": "2026-12-09T19:06:47Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
+   "link": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-09T16:34:18Z",
+   "first_seen": "2026-12-09T19:06:47Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+   "link": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-09T12:17:03Z",
+   "first_seen": "2026-12-09T19:06:47Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Plans progress for 1GW AI data center campus in Southern Italy",
+   "link": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-09T12:02:25Z",
+   "first_seen": "2026-12-09T19:06:47Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre",
+     "hyperscale"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
   {
    "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
    "link": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",

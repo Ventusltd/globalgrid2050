@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-09T19:06:47Z",
+ "generated_at": "2026-12-10T21:00:03Z",
  "status": "ok",
  "counts": {
-  "items": 100,
-  "capex": 84,
-  "politics": 22,
+  "items": 106,
+  "capex": 89,
+  "politics": 25,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -26,33 +26,33 @@
    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 20,
+   "entries": 21,
    "kept": 0,
-   "sha256": "e1191a4b06ddea82e46a892c3d98005ff2d202c331f5c699bf9b2ae0b331a264"
+   "sha256": "95841b70c6c1957751f33a1e1cc6d7da685487069f445ace44f6d8684a9676a7"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 48,
+   "entries": 51,
    "kept": 0,
-   "sha256": "9d14882180cb0f93c278c024cb955ddb4a39c1db3542c837d6da5bfadeb768c9"
+   "sha256": "3ce3d7b809e44a919e61c47276248eda6f531c8dff22855a8093385fc5c049f9"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 61,
+   "entries": 62,
    "kept": 0,
-   "sha256": "69b15be044ed1d98439d31bae169506a8dc9f0eda6cf01e601a1c0c459859783"
+   "sha256": "ba20849226ad0f7982d51519fb07f86a366b81b96e615e03ca9d98051b37cff1"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 40,
+   "entries": 42,
    "kept": 0,
-   "sha256": "233d7ed3bbe7530cee4daa136ad48d9a76601e47bafba21c3098e6823a209d06"
+   "sha256": "3f359ea2dc24c3f003a6654d89798ce8376387747c214c6474c8c4d28ea7beb6"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -60,7 +60,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "8cb91f2733455f671c64646b9ddf3d7eb6edbd596b6e16e14f0e4bcf05f0ee10"
+   "sha256": "ac708761039a69b0d40e27b5fbc0c7e2fd022cab05df930c8d0f17cc2c9d9910"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "45da5db753ee7c35a49d866cbc59ed4a0e3a583fe2b840ad338c87bd7605248a"
+   "sha256": "11ac3739d0b41ce4a9926b145d8a0834d50412cb1d712ee3dbb8fee308d7d469"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "e8d9adbd9bee3377d65df40035637d7a2f20b36384dd929de2780349fd1f3508"
+   "sha256": "b0a7c5c046f9c308b2caa8f1ed6d5a8eb66bcb1ca5e10a90ff92eb31059fb3d0"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,183 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "71f56ce66447bf259fcc97956bcea4e0b84945460f1c9ffa03c9787acbd2c53b"
+   "sha256": "65d0137db15331bf15ed2047904cb98c10055e99ec041d1afdfff7a5afa71fd3"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 4,
-   "sha256": "ae706e09b4a35338d56af26e97f758d0dc5beff320d127aabc2d9eb6eccb1695"
+   "kept": 6,
+   "sha256": "34e34dba43c22d2075d9ea618dda66aec5b8ebffb80884b47ec26b0a05741809"
   }
  ],
  "items": [
+  {
+   "title": "Scotland opens consultation on rules to limit large-scale data centers",
+   "link": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T16:54:14Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "capex",
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "billion"
+    ],
+    "politics": [
+     "consultation"
+    ]
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "AirJoule installs waste heat-to-water system at Data4 data center near Paris",
+   "link": "https://www.datacenterdynamics.com/en/news/airjoule-installs-waste-heat-to-water-system-at-data4-data-center-near-paris/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T16:14:00Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "GoMining pays $7m for 17MW Texas data center",
+   "link": "https://www.datacenterdynamics.com/en/news/gomining-pays-7m-for-17mw-texas-data-center/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T11:32:38Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
+   "link": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T11:26:47Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
+   "link": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T10:58:50Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "capex",
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": [
+     "grid connection"
+    ]
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
+   "link": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-10T10:27:00Z",
+   "first_seen": "2026-12-10T21:00:03Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "register site"
+    ],
+    "capex": [
+     "build"
+    ],
+    "politics": []
+   },
+   "capex_basis": "build",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-040ed031c3acf5bd",
+     "name": "Cobalt Park Data Centres",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Nscale"
+    },
+    {
+     "id": "dcuk-1bcb8c057e992e2f",
+     "name": "Nscale sovereign AI data centre, Loughton",
+     "status": "announced",
+     "matched_on": "operator",
+     "matched_text": "Nscale"
+    }
+   ],
+   "site_matches": 2
+  },
   {
    "title": "Data Center Coalition adds community conditions for membership",
    "link": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",

@@ -1,11 +1,11 @@
 {
  "schema": "globalgrid2050.news.datacentre-capex-politics.v1",
- "generated_at": "2026-12-10T21:00:03Z",
+ "generated_at": "2026-12-11T22:06:27Z",
  "status": "ok",
  "counts": {
-  "items": 106,
-  "capex": 89,
-  "politics": 25,
+  "items": 111,
+  "capex": 93,
+  "politics": 26,
   "with_register_site": 1,
   "feeds_ok": 9,
   "feeds_failed": 0
@@ -28,23 +28,23 @@
    "status": "ok",
    "entries": 21,
    "kept": 0,
-   "sha256": "95841b70c6c1957751f33a1e1cc6d7da685487069f445ace44f6d8684a9676a7"
+   "sha256": "84392210448f82e38fd5d47b8c7482b17ee9bbd31c7f0799b115b7c6f6267e6b"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 51,
+   "entries": 54,
    "kept": 0,
-   "sha256": "3ce3d7b809e44a919e61c47276248eda6f531c8dff22855a8093385fc5c049f9"
+   "sha256": "1a150039b30ff3e312b433c4c8d98decc47f1438b01a6a21bd1f010efabdecee"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
    "source": "BBC News",
    "status": "ok",
-   "entries": 62,
+   "entries": 60,
    "kept": 0,
-   "sha256": "ba20849226ad0f7982d51519fb07f86a366b81b96e615e03ca9d98051b37cff1"
+   "sha256": "acf666e9228eb4f8d6fb33f2e05f74ba47aec2d533ca2ad343693149511a5847"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -52,7 +52,7 @@
    "status": "ok",
    "entries": 42,
    "kept": 0,
-   "sha256": "3f359ea2dc24c3f003a6654d89798ce8376387747c214c6474c8c4d28ea7beb6"
+   "sha256": "fc7d9fcc59cbff60a5ca078a673cf5b39d1c43af2130b499422f87068be254c5"
   },
   {
    "url": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",
@@ -68,7 +68,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "11ac3739d0b41ce4a9926b145d8a0834d50412cb1d712ee3dbb8fee308d7d469"
+   "sha256": "4c45402a46d06dccde781757074f0d0313a2efec3bc9c56d53f562c9abdbec77"
   },
   {
    "url": "https://www.gov.uk/search/news-and-communications.atom?keywords=data+centre",
@@ -76,7 +76,7 @@
    "status": "ok",
    "entries": 20,
    "kept": 0,
-   "sha256": "b0a7c5c046f9c308b2caa8f1ed6d5a8eb66bcb1ca5e10a90ff92eb31059fb3d0"
+   "sha256": "97120c7c89f574d0c508f7cfcf0503ade7d2700b4f6f16ae835677ea62918798"
   },
   {
    "url": "https://bills.parliament.uk/rss/allbills.rss",
@@ -84,18 +84,220 @@
    "status": "ok",
    "entries": 50,
    "kept": 0,
-   "sha256": "65d0137db15331bf15ed2047904cb98c10055e99ec041d1afdfff7a5afa71fd3"
+   "sha256": "48b5173a766a5a108d3c00184033bcefa3f4e268d02ba7dd811d7043023fe4ed"
   },
   {
    "url": "https://www.datacenterdynamics.com/rss/",
    "source": "DatacenterDynamics",
    "status": "ok",
    "entries": 20,
-   "kept": 6,
-   "sha256": "34e34dba43c22d2075d9ea618dda66aec5b8ebffb80884b47ec26b0a05741809"
+   "kept": 5,
+   "sha256": "5a49d796f3608193209768653424aa4033bd905e2029cf241b6f910072d3ac45"
   }
  ],
  "items": [
+  {
+   "title": "Data center project in Reșița, Romania, canceled",
+   "link": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-11T16:44:38Z",
+   "first_seen": "2026-12-11T22:06:27Z",
+   "lanes": [
+    "politics"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [],
+    "politics": [
+     "water"
+    ]
+   },
+   "capex_basis": null,
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "ZutaCore extends Series C funding - adds NTT and Mitsubishi as investors",
+   "link": "https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-11T16:32:59Z",
+   "first_seen": "2026-12-11T22:06:27Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "register site"
+    ],
+    "capex": [
+     "funding",
+     "investment",
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-b4860bec5692de28",
+     "name": "NTT",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-c449e8a62b5e4be1",
+     "name": "NTT Slough",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    },
+    {
+     "id": "dcuk-d2ac826706ed0eef",
+     "name": "NTT London 1",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "NTT"
+    }
+   ],
+   "site_matches": 3
+  },
+  {
+   "title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+   "link": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-11T16:16:16Z",
+   "first_seen": "2026-12-11T22:06:27Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "register site"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-29e49f45914bc2c5",
+     "name": "Digital Realty London LON3",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Digital Realty"
+    },
+    {
+     "id": "dcuk-3014993333eb3657",
+     "name": "Digital Realty LGW14",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Digital Realty"
+    },
+    {
+     "id": "dcuk-30dde6ed3ce62989",
+     "name": "Digital Realty LGW16",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Digital Realty"
+    },
+    {
+     "id": "dcuk-46551c50eb1d835a",
+     "name": "Digital Realty LHR20",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Digital Realty"
+    },
+    {
+     "id": "dcuk-54c71f2b15537563",
+     "name": "Digital Realty LHR13",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "Digital Realty"
+    }
+   ],
+   "site_matches": 8
+  },
+  {
+   "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+   "link": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-11T15:48:44Z",
+   "first_seen": "2026-12-11T22:06:27Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "investment"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [],
+   "site_matches": 0
+  },
+  {
+   "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+   "link": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+   "source": "DatacenterDynamics",
+   "date": "2026-12-11T12:05:26Z",
+   "first_seen": "2026-12-11T22:06:27Z",
+   "lanes": [
+    "capex"
+   ],
+   "matched_terms": {
+    "datacentre": [
+     "data centre"
+    ],
+    "capex": [
+     "million"
+    ],
+    "politics": []
+   },
+   "capex_basis": "financing",
+   "pinned": false,
+   "sites": [],
+   "operator_sites": [
+    {
+     "id": "dcuk-e2a1f0a6f8829be4",
+     "name": "AWS Swindon Data Centre",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "AWS"
+    },
+    {
+     "id": "dcuk-e828557f93d8168d",
+     "name": "AWS Didcot Data Centre",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "AWS"
+    },
+    {
+     "id": "dcuk-eb71b9ee8627052a",
+     "name": "AWS Bracknell Data Centre",
+     "status": "operational",
+     "matched_on": "operator",
+     "matched_text": "AWS"
+    }
+   ],
+   "site_matches": 3
+  },
   {
    "title": "Scotland opens consultation on rules to limit large-scale data centers",
    "link": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",

@@ -1966,3 +1966,7 @@ To roll back, restore the prior owner pin through the importer and Pages, then v
 ## V160 — before Pipeline News V9.57 promotion
 
 Preserves the previous V9.56 homepage reconstructed from the verified seven-file owner bundle at d91a4b131cf06ace060626ccaaa2e23855573e6f. Snapshot `homepage_v160.html`, metrics `homepage_v160-metrics.json`. Only Pipeline News launch and catalogue archive change. To roll back restore the previous owner pin from 577233737689e1289c89436d76ae50a272fb3677. The previous public bytes were not independently measured in this session.
+
+## V182 - before GridAtlas V9.216.11 (202612121636) homepage promotion
+
+Restore point `homepage_v182.html`, notes `homepage_v182.md`, prior owner pin `homepage_v182-owner.json` (`d5876aa8342997bceebfa1622a9308c6ee24e13e`). Source main `6fa82da0fe542fef7e79e339dc3ac7ed4628814b`. Pre-edit restore check [49000277284](https://github.com/Ventusltd/globalgrid2050/actions/runs/49000277284) passed. The snapshot is the importer's assembly of the prior pin; the public bytes were not independently measured in this session. GridAtlas V9.216 (4 December preview) stays reader-visible as an older-version row. Rollback: restore `homepage_v182-owner.json` as `catalogue/homepage-owner.json`.
